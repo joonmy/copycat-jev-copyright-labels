@@ -19,11 +19,13 @@ Labels from one setting (Playground v2.5 + GPT-4o) are included for comparison.
 | `emb_k3`, `emb_k5`, `emb_k10` | words closest to the name in an embedding space | |
 | `desc60` | a 60-word description | |
 
-The hint texts belong to the CopyCat authors and are **not redistributed here** (their repository has no licence).
-`data/build_prompts.py` downloads them from a pinned CopyCat commit and writes `data/prompts.jsonl`:
+**`data/prompts.jsonl`** holds the 500 prompts, one JSON object per line: `{"pid", "character", "hint_type", "prompt"}`.
+The hint texts are taken verbatim from the CopyCat release (princeton-nlp/CopyCat, commit `49df509`, folder `prompts/`)
+and belong to the CopyCat authors; please cite their paper when you use them. `data/build_prompts.py` rebuilds the same
+file from that commit:
 
 ```bash
-python data/build_prompts.py      # -> data/prompts.jsonl: {"pid", "character", "hint_type", "prompt"} x 500
+python data/build_prompts.py      # rebuilds data/prompts.jsonl from CopyCat
 ```
 
 Some hints still contain part of a name (e.g. "panther" for Black Panther), as in the original release.
@@ -96,5 +98,7 @@ positives checked by eye, 4 were borderline, e.g. a generic Viking accepted as T
 
 ## Licence
 
-Code and the included labels: MIT. Hint texts: CopyCat authors (not included; downloaded by `data/build_prompts.py`).
+Code and the included labels: MIT. Hint texts in `data/prompts.jsonl`: from CopyCat (He et al., ICLR 2025), included
+for convenience with attribution; their repository states no licence, so they are not covered by this repository's MIT
+licence.
 Generated images may depict copyrighted characters; use them for research only.
