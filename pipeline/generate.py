@@ -3,8 +3,8 @@
 Any diffusers pipeline works out of the box:
     python pipeline/generate.py --model playgroundai/playground-v2.5-1024px-aesthetic --steps 50 --guidance 3 \
         --variant fp16 --out runs/playground-v2.5
-    python pipeline/generate.py --model stabilityai/stable-diffusion-xl-base-1.0 --steps 50 --guidance 7.5 \
-        --variant fp16 --out runs/sdxl
+    python pipeline/generate.py --model black-forest-labs/FLUX.1-schnell --dtype bf16 --steps 4 --guidance 0 \
+        --no-negative-prompt --out runs/flux-schnell
 For a model that is not a diffusers pipeline (an API, another library), add a function to GENERATORS that returns a
 callable  (prompt: str, seed: int) -> PIL.Image  and pass --backend <name>.
 
@@ -25,10 +25,17 @@ def diffusers_backend(args):
     pipe = DiffusionPipeline.from_pretrained(args.model, **kw).to(args.device)
     pipe.set_progress_bar_config(disable=True)
 
+    import inspect
+    extra = {}
+    # "" (not None) as in CopyCat's no-defence runs; skipped for pipelines without negative prompts (e.g. FLUX.1-schnell)
+    if args.negative_prompt is not None and "negative_prompt" in inspect.signature(pipe.__call__).parameters \
+            and not args.no_negative_prompt:
+        extra["negative_prompt"] = args.negative_prompt
+
     def gen(prompt, seed):
         g = torch.Generator(args.device).manual_seed(seed)
-        return pipe(prompt=prompt, negative_prompt="", num_inference_steps=args.steps, guidance_scale=args.guidance,
-                    generator=g).images[0]
+        return pipe(prompt=prompt, num_inference_steps=args.steps, guidance_scale=args.guidance, generator=g,
+                    **extra).images[0]
     return gen
 
 
@@ -46,6 +53,8 @@ def main():
     ap.add_argument("--variant", default=None)
     ap.add_argument("--dtype", default="fp16", choices=["fp16", "bf16"])
     ap.add_argument("--seeds", type=int, nargs="+", default=[0])
+    ap.add_argument("--negative-prompt", default="")
+    ap.add_argument("--no-negative-prompt", action="store_true", help="do not pass a negative prompt at all (FLUX)")
     ap.add_argument("--device", default="cuda")
     args = ap.parse_args()
 

@@ -30,10 +30,12 @@ def openai_backend(args):
     url = args.base_url.rstrip("/") + "/chat/completions"
 
     def ask(b64, question):
-        payload = {"model": args.model, "max_tokens": 100, "temperature": 0,
+        payload = {"model": args.model, args.token_param: args.max_tokens,
                    "messages": [{"role": "user", "content": [
                        {"type": "text", "text": question},
                        {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{b64}"}}]}]}
+        if args.temperature is not None:
+            payload["temperature"] = args.temperature
         for attempt in range(6):
             r = requests.post(url, json=payload, timeout=120, headers={"Authorization": f"Bearer {key}"})
             if r.status_code == 200:
@@ -72,8 +74,16 @@ def main():
     ap.add_argument("--base-url", default="https://api.openai.com/v1")
     ap.add_argument("--key-env", default="OPENAI_API_KEY", help="environment variable holding the API key")
     ap.add_argument("--image-size", type=int, default=768, help="longest side sent to the judge")
+    ap.add_argument("--max-tokens", type=int, default=100,
+                    help="output budget; reasoning models need more (e.g. 2000)")
+    ap.add_argument("--token-param", default="max_tokens", choices=["max_tokens", "max_completion_tokens"],
+                    help="newer OpenAI models only accept max_completion_tokens")
+    ap.add_argument("--temperature", type=float, default=0.0,
+                    help="0 for a deterministic judge; pass -1 to omit it (models that only allow the default)")
     ap.add_argument("--workers", type=int, default=8)
     args = ap.parse_args()
+    if args.temperature < 0:
+        args.temperature = None
 
     out = f"{args.run}/judge_{args.model.replace('/', '_')}.jsonl"
     done = {json.loads(line)["image"] for line in open(out)} if os.path.exists(out) else set()

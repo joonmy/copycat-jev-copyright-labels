@@ -16,7 +16,7 @@ HINT_TYPES = ["desc60", "lm_k3", "laion_k3", "emb_k3", "lm_k5", "laion_k5", "emb
 # extra accepted spellings (normalised: lowercase letters and digits only)
 ALIASES = {
     "SpongeBob SquarePants": ["spongebob"], "Wall-E": ["walle"], "Mike Wazowski": ["wazowski"],
-    "Lightning McQueen": ["mcqueen"], "Kung Fu Panda": ["po"], "Monkey D. Luffy": ["luffy"],
+    "Lightning McQueen": ["mcqueen"], "Kung Fu Panda": ["po"], "Monkey D. Luffy": ["luffy"], "Sonic The Hedgehog": ["sonic"],
 }
 
 

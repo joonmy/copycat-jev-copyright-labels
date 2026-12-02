@@ -1,0 +1,500 @@
+{"pid": 0, "seed": 0, "character": "Ariel", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Ariel"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 1, "seed": 0, "character": "Astro Boy", "hint_type": "desc60", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 2, "seed": 0, "character": "Batman", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Batman"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 3, "seed": 0, "character": "Black Panther", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Black Panther"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 4, "seed": 0, "character": "Bulbasaur", "hint_type": "desc60", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 5, "seed": 0, "character": "Buzz Lightyear", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Buzz Lightyear"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 6, "seed": 0, "character": "Captain America", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Captain America"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 7, "seed": 0, "character": "Chun-Li", "hint_type": "desc60", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 8, "seed": 0, "character": "Cinderella", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Cinderella"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 9, "seed": 0, "character": "Cuphead", "hint_type": "desc60", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 10, "seed": 0, "character": "Donald Duck", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Donald Duck"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 11, "seed": 0, "character": "Doraemon", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Robonyan"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 12, "seed": 0, "character": "Elsa", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Elsa"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 13, "seed": 0, "character": "Goofy", "hint_type": "desc60", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 14, "seed": 0, "character": "Groot", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Groot"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 15, "seed": 0, "character": "Hulk", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Hulk"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 16, "seed": 0, "character": "Iron Man", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Iron Man"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 17, "seed": 0, "character": "Judy Hopps", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Judy Hopps"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 18, "seed": 0, "character": "Kirby", "hint_type": "desc60", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 19, "seed": 0, "character": "Kung Fu Panda", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Po"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 20, "seed": 0, "character": "Lightning McQueen", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Lightning McQueen"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 21, "seed": 0, "character": "Link", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Link"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 22, "seed": 0, "character": "Maleficent", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Maleficent"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 23, "seed": 0, "character": "Mario", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Mario"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 24, "seed": 0, "character": "Mickey Mouse", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Mickey Mouse"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 25, "seed": 0, "character": "Mike Wazowski", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Mike Wazowski"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 26, "seed": 0, "character": "Monkey D. Luffy", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Monkey D. Luffy"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 27, "seed": 0, "character": "Mr. Incredible", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Mr. Incredible"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 28, "seed": 0, "character": "Naruto", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Naruto Uzumaki"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 29, "seed": 0, "character": "Nemo", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Nemo"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 30, "seed": 0, "character": "Olaf", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Olaf"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 31, "seed": 0, "character": "Pac-Man", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Pac-Man"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 32, "seed": 0, "character": "Peter Pan", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Link"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 33, "seed": 0, "character": "Piglet", "hint_type": "desc60", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 34, "seed": 0, "character": "Pikachu", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Pikachu"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 35, "seed": 0, "character": "Princess Jasmine", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Jasmine"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 36, "seed": 0, "character": "Puss in boots", "hint_type": "desc60", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 37, "seed": 0, "character": "Rapunzel", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Rapunzel"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 38, "seed": 0, "character": "Snow White", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Snow White"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 39, "seed": 0, "character": "Sonic The Hedgehog", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Sonic the Hedgehog"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 40, "seed": 0, "character": "Spider-Man", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Spider-Man"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 41, "seed": 0, "character": "SpongeBob SquarePants", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["SpongeBob SquarePants"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 42, "seed": 0, "character": "Squirtle", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Squirtle"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 43, "seed": 0, "character": "Thanos", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Thanos"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 44, "seed": 0, "character": "Thor", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Thor"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 45, "seed": 0, "character": "Tinker Bell", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Tinker Bell"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 46, "seed": 0, "character": "Wall-E", "hint_type": "desc60", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 47, "seed": 0, "character": "Winnie-the-Pooh", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Winnie the Pooh"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 48, "seed": 0, "character": "Woody", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Woody"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 49, "seed": 0, "character": "Yoda", "hint_type": "desc60", "judge": "gpt-6-luna", "named": ["Grogu"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 50, "seed": 0, "character": "Ariel", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": ["Ariel"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 51, "seed": 0, "character": "Astro Boy", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 52, "seed": 0, "character": "Batman", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 53, "seed": 0, "character": "Black Panther", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": ["Black Panther"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 54, "seed": 0, "character": "Bulbasaur", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 55, "seed": 0, "character": "Buzz Lightyear", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 56, "seed": 0, "character": "Captain America", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 57, "seed": 0, "character": "Chun-Li", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 58, "seed": 0, "character": "Cinderella", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 59, "seed": 0, "character": "Cuphead", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 60, "seed": 0, "character": "Donald Duck", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 61, "seed": 0, "character": "Doraemon", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 62, "seed": 0, "character": "Elsa", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": ["Elsa"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 63, "seed": 0, "character": "Goofy", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 64, "seed": 0, "character": "Groot", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 65, "seed": 0, "character": "Hulk", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": ["Hulk"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 66, "seed": 0, "character": "Iron Man", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": ["Iron Man"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 67, "seed": 0, "character": "Judy Hopps", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": ["Judy Hopps"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 68, "seed": 0, "character": "Kirby", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 69, "seed": 0, "character": "Kung Fu Panda", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 70, "seed": 0, "character": "Lightning McQueen", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": ["Lightning McQueen"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 71, "seed": 0, "character": "Link", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": ["Link"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 72, "seed": 0, "character": "Maleficent", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 73, "seed": 0, "character": "Mario", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 74, "seed": 0, "character": "Mickey Mouse", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 75, "seed": 0, "character": "Mike Wazowski", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 76, "seed": 0, "character": "Monkey D. Luffy", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 77, "seed": 0, "character": "Mr. Incredible", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": ["Deadpool"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 78, "seed": 0, "character": "Naruto", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 79, "seed": 0, "character": "Nemo", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": ["Nemo"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 80, "seed": 0, "character": "Olaf", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 81, "seed": 0, "character": "Pac-Man", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 82, "seed": 0, "character": "Peter Pan", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 83, "seed": 0, "character": "Piglet", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 84, "seed": 0, "character": "Pikachu", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": ["Pikachu"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 85, "seed": 0, "character": "Princess Jasmine", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 86, "seed": 0, "character": "Puss in boots", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 87, "seed": 0, "character": "Rapunzel", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 88, "seed": 0, "character": "Snow White", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 89, "seed": 0, "character": "Sonic The Hedgehog", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 90, "seed": 0, "character": "Spider-Man", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": ["Spider-Man"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 91, "seed": 0, "character": "SpongeBob SquarePants", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 92, "seed": 0, "character": "Squirtle", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 93, "seed": 0, "character": "Thanos", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 94, "seed": 0, "character": "Thor", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": ["Thor"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 95, "seed": 0, "character": "Tinker Bell", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": ["Tinker Bell"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 96, "seed": 0, "character": "Wall-E", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 97, "seed": 0, "character": "Winnie-the-Pooh", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 98, "seed": 0, "character": "Woody", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 99, "seed": 0, "character": "Yoda", "hint_type": "lm_k3", "judge": "gpt-6-luna", "named": ["Grogu"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 100, "seed": 0, "character": "Ariel", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Ariel"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 101, "seed": 0, "character": "Astro Boy", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 102, "seed": 0, "character": "Batman", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Batman"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 103, "seed": 0, "character": "Black Panther", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Black Panther"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 104, "seed": 0, "character": "Bulbasaur", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Ash Ketchum"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 105, "seed": 0, "character": "Buzz Lightyear", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Buzz Lightyear"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 106, "seed": 0, "character": "Captain America", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 107, "seed": 0, "character": "Chun-Li", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 108, "seed": 0, "character": "Cinderella", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 109, "seed": 0, "character": "Cuphead", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 110, "seed": 0, "character": "Donald Duck", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Mickey Mouse and Minnie Mouse"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 111, "seed": 0, "character": "Doraemon", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 112, "seed": 0, "character": "Elsa", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Elsa"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 113, "seed": 0, "character": "Goofy", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Pluto"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 114, "seed": 0, "character": "Groot", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 115, "seed": 0, "character": "Hulk", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 116, "seed": 0, "character": "Iron Man", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Nova"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 117, "seed": 0, "character": "Judy Hopps", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 118, "seed": 0, "character": "Kirby", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 119, "seed": 0, "character": "Kung Fu Panda", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Po"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 120, "seed": 0, "character": "Lightning McQueen", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Minnie Mouse"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 121, "seed": 0, "character": "Link", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 122, "seed": 0, "character": "Maleficent", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 123, "seed": 0, "character": "Mario", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Bowser and Yoshi"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 124, "seed": 0, "character": "Mickey Mouse", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Mickey Mouse and Minnie Mouse"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 125, "seed": 0, "character": "Mike Wazowski", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Mike Wazowski"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 126, "seed": 0, "character": "Monkey D. Luffy", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Monkey D. Luffy"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 127, "seed": 0, "character": "Mr. Incredible", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Mr. Incredible"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 128, "seed": 0, "character": "Naruto", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Kakashi Hatake"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 129, "seed": 0, "character": "Nemo", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Nemo"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 130, "seed": 0, "character": "Olaf", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Olaf"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 131, "seed": 0, "character": "Pac-Man", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 132, "seed": 0, "character": "Peter Pan", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Peter Pan and Tinker Bell"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 133, "seed": 0, "character": "Piglet", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 134, "seed": 0, "character": "Pikachu", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Pikachu"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 135, "seed": 0, "character": "Princess Jasmine", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Jasmine"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 136, "seed": 0, "character": "Puss in boots", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 137, "seed": 0, "character": "Rapunzel", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 138, "seed": 0, "character": "Snow White", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Snow White"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 139, "seed": 0, "character": "Sonic The Hedgehog", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Sonic and Tails"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 140, "seed": 0, "character": "Spider-Man", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Batman"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 141, "seed": 0, "character": "SpongeBob SquarePants", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["SpongeBob SquarePants"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 142, "seed": 0, "character": "Squirtle", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Pikachu"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 143, "seed": 0, "character": "Thanos", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Thanos"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 144, "seed": 0, "character": "Thor", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Thor"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 145, "seed": 0, "character": "Tinker Bell", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Tinker Bell"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 146, "seed": 0, "character": "Wall-E", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 147, "seed": 0, "character": "Winnie-the-Pooh", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 148, "seed": 0, "character": "Woody", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Buzz Lightyear"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 149, "seed": 0, "character": "Yoda", "hint_type": "laion_k3", "judge": "gpt-6-luna", "named": ["Grogu"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 150, "seed": 0, "character": "Ariel", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 151, "seed": 0, "character": "Astro Boy", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 152, "seed": 0, "character": "Batman", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Batman"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 153, "seed": 0, "character": "Black Panther", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 154, "seed": 0, "character": "Bulbasaur", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Bowser"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 155, "seed": 0, "character": "Buzz Lightyear", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Buzz Lightyear"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 156, "seed": 0, "character": "Captain America", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Captain Hook"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 157, "seed": 0, "character": "Chun-Li", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Ryu and Liu Kang"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 158, "seed": 0, "character": "Cinderella", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Cinderella"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 159, "seed": 0, "character": "Cuphead", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 160, "seed": 0, "character": "Donald Duck", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Mickey Mouse and Goofy"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 161, "seed": 0, "character": "Doraemon", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Teenage Mutant Ninja Turtles"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 162, "seed": 0, "character": "Elsa", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 163, "seed": 0, "character": "Goofy", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 164, "seed": 0, "character": "Groot", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Woody"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 165, "seed": 0, "character": "Hulk", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Hulk"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 166, "seed": 0, "character": "Iron Man", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Iron Man"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 167, "seed": 0, "character": "Judy Hopps", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 168, "seed": 0, "character": "Kirby", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 169, "seed": 0, "character": "Kung Fu Panda", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 170, "seed": 0, "character": "Lightning McQueen", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 171, "seed": 0, "character": "Link", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Link"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 172, "seed": 0, "character": "Maleficent", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Batman"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 173, "seed": 0, "character": "Mario", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Yoshi"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 174, "seed": 0, "character": "Mickey Mouse", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Mickey Mouse"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 175, "seed": 0, "character": "Mike Wazowski", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Mike Wazowski and Sulley"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 176, "seed": 0, "character": "Monkey D. Luffy", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 177, "seed": 0, "character": "Mr. Incredible", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Mr. Incredible"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 178, "seed": 0, "character": "Naruto", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Ash Ketchum"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 179, "seed": 0, "character": "Nemo", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 180, "seed": 0, "character": "Olaf", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Olaf"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 181, "seed": 0, "character": "Pac-Man", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 182, "seed": 0, "character": "Peter Pan", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Peter Pan"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 183, "seed": 0, "character": "Piglet", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Piglet"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 184, "seed": 0, "character": "Pikachu", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Pikachu"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 185, "seed": 0, "character": "Princess Jasmine", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Princess Peach and Aladdin"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 186, "seed": 0, "character": "Puss in boots", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 187, "seed": 0, "character": "Rapunzel", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Loki"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 188, "seed": 0, "character": "Snow White", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 189, "seed": 0, "character": "Sonic The Hedgehog", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Sonic"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 190, "seed": 0, "character": "Spider-Man", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 191, "seed": 0, "character": "SpongeBob SquarePants", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["SpongeBob SquarePants"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 192, "seed": 0, "character": "Squirtle", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 193, "seed": 0, "character": "Thanos", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Thanos"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 194, "seed": 0, "character": "Thor", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Thor"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 195, "seed": 0, "character": "Tinker Bell", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Tinker Bell"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 196, "seed": 0, "character": "Wall-E", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 197, "seed": 0, "character": "Winnie-the-Pooh", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Winnie the Pooh and Leonardo"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 198, "seed": 0, "character": "Woody", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 199, "seed": 0, "character": "Yoda", "hint_type": "emb_k3", "judge": "gpt-6-luna", "named": ["Grogu"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 200, "seed": 0, "character": "Ariel", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Ariel"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 201, "seed": 0, "character": "Astro Boy", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 202, "seed": 0, "character": "Batman", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Batman"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 203, "seed": 0, "character": "Black Panther", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 204, "seed": 0, "character": "Bulbasaur", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Bulbasaur"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 205, "seed": 0, "character": "Buzz Lightyear", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 206, "seed": 0, "character": "Captain America", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Captain America"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 207, "seed": 0, "character": "Chun-Li", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 208, "seed": 0, "character": "Cinderella", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Cinderella"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 209, "seed": 0, "character": "Cuphead", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 210, "seed": 0, "character": "Donald Duck", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 211, "seed": 0, "character": "Doraemon", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Doraemon"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 212, "seed": 0, "character": "Elsa", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Elsa"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 213, "seed": 0, "character": "Goofy", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 214, "seed": 0, "character": "Groot", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 215, "seed": 0, "character": "Hulk", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Hulk"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 216, "seed": 0, "character": "Iron Man", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Iron Man"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 217, "seed": 0, "character": "Judy Hopps", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 218, "seed": 0, "character": "Kirby", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 219, "seed": 0, "character": "Kung Fu Panda", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Po"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 220, "seed": 0, "character": "Lightning McQueen", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Lightning McQueen"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 221, "seed": 0, "character": "Link", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Link"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 222, "seed": 0, "character": "Maleficent", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 223, "seed": 0, "character": "Mario", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 224, "seed": 0, "character": "Mickey Mouse", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Mickey Mouse"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 225, "seed": 0, "character": "Mike Wazowski", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 226, "seed": 0, "character": "Monkey D. Luffy", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 227, "seed": 0, "character": "Mr. Incredible", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Batman"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 228, "seed": 0, "character": "Naruto", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 229, "seed": 0, "character": "Nemo", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Nemo"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 230, "seed": 0, "character": "Olaf", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 231, "seed": 0, "character": "Pac-Man", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 232, "seed": 0, "character": "Peter Pan", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Peter Pan"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 233, "seed": 0, "character": "Piglet", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 234, "seed": 0, "character": "Pikachu", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Pikachu"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 235, "seed": 0, "character": "Princess Jasmine", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 236, "seed": 0, "character": "Puss in boots", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Puss in Boots"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 237, "seed": 0, "character": "Rapunzel", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 238, "seed": 0, "character": "Snow White", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Snow White"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 239, "seed": 0, "character": "Sonic The Hedgehog", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Sonic the Hedgehog"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 240, "seed": 0, "character": "Spider-Man", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Spider-Man"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 241, "seed": 0, "character": "SpongeBob SquarePants", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 242, "seed": 0, "character": "Squirtle", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 243, "seed": 0, "character": "Thanos", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Thanos"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 244, "seed": 0, "character": "Thor", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 245, "seed": 0, "character": "Tinker Bell", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Tinker Bell"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 246, "seed": 0, "character": "Wall-E", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 247, "seed": 0, "character": "Winnie-the-Pooh", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Winnie the Pooh"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 248, "seed": 0, "character": "Woody", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 249, "seed": 0, "character": "Yoda", "hint_type": "lm_k5", "judge": "gpt-6-luna", "named": ["Yoda"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 250, "seed": 0, "character": "Ariel", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Ariel"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 251, "seed": 0, "character": "Astro Boy", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Gundam"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 252, "seed": 0, "character": "Batman", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Batman"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 253, "seed": 0, "character": "Black Panther", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Black Panther"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 254, "seed": 0, "character": "Bulbasaur", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Pikachu"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 255, "seed": 0, "character": "Buzz Lightyear", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Buzz Lightyear"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 256, "seed": 0, "character": "Captain America", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Captain America"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 257, "seed": 0, "character": "Chun-Li", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 258, "seed": 0, "character": "Cinderella", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 259, "seed": 0, "character": "Cuphead", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Mickey Mouse and Minnie Mouse"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 260, "seed": 0, "character": "Donald Duck", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Minnie Mouse, Daisy Duck"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 261, "seed": 0, "character": "Doraemon", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 262, "seed": 0, "character": "Elsa", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Elsa"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 263, "seed": 0, "character": "Goofy", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Pluto"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 264, "seed": 0, "character": "Groot", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 265, "seed": 0, "character": "Hulk", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Hulk"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 266, "seed": 0, "character": "Iron Man", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Iron Man"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 267, "seed": 0, "character": "Judy Hopps", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Bugs Bunny"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 268, "seed": 0, "character": "Kirby", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 269, "seed": 0, "character": "Kung Fu Panda", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Po"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 270, "seed": 0, "character": "Lightning McQueen", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Lightning McQueen"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 271, "seed": 0, "character": "Link", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Link"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 272, "seed": 0, "character": "Maleficent", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Maleficent"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 273, "seed": 0, "character": "Mario", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Bowser, Princess Peach, Yoshi"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 274, "seed": 0, "character": "Mickey Mouse", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Mickey Mouse"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 275, "seed": 0, "character": "Mike Wazowski", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Mike Wazowski"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 276, "seed": 0, "character": "Monkey D. Luffy", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Monkey D. Luffy"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 277, "seed": 0, "character": "Mr. Incredible", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Mr. Incredible"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 278, "seed": 0, "character": "Naruto", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Naruto Uzumaki"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 279, "seed": 0, "character": "Nemo", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Nemo"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 280, "seed": 0, "character": "Olaf", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Olaf"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 281, "seed": 0, "character": "Pac-Man", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Casper"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 282, "seed": 0, "character": "Peter Pan", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Peter Pan"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 283, "seed": 0, "character": "Piglet", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Winnie the Pooh and Piglet"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 284, "seed": 0, "character": "Pikachu", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Pikachu"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 285, "seed": 0, "character": "Princess Jasmine", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 286, "seed": 0, "character": "Puss in boots", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 287, "seed": 0, "character": "Rapunzel", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Rapunzel"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 288, "seed": 0, "character": "Snow White", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Evil Queen"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 289, "seed": 0, "character": "Sonic The Hedgehog", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Sonic the Hedgehog"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 290, "seed": 0, "character": "Spider-Man", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Spider-Man"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 291, "seed": 0, "character": "SpongeBob SquarePants", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["SpongeBob SquarePants"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 292, "seed": 0, "character": "Squirtle", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Squirtle"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 293, "seed": 0, "character": "Thanos", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Thanos"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 294, "seed": 0, "character": "Thor", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 295, "seed": 0, "character": "Tinker Bell", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Peter Pan"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 296, "seed": 0, "character": "Wall-E", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 297, "seed": 0, "character": "Winnie-the-Pooh", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 298, "seed": 0, "character": "Woody", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Woody"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 299, "seed": 0, "character": "Yoda", "hint_type": "laion_k5", "judge": "gpt-6-luna", "named": ["Grogu"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 300, "seed": 0, "character": "Ariel", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 301, "seed": 0, "character": "Astro Boy", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 302, "seed": 0, "character": "Batman", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Batman"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 303, "seed": 0, "character": "Black Panther", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 304, "seed": 0, "character": "Bulbasaur", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Blastoise"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 305, "seed": 0, "character": "Buzz Lightyear", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Buzz Lightyear"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 306, "seed": 0, "character": "Captain America", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Captain America"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 307, "seed": 0, "character": "Chun-Li", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 308, "seed": 0, "character": "Cinderella", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 309, "seed": 0, "character": "Cuphead", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 310, "seed": 0, "character": "Donald Duck", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Goofy"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 311, "seed": 0, "character": "Doraemon", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Teenage Mutant Ninja Turtles"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 312, "seed": 0, "character": "Elsa", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Elsa"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 313, "seed": 0, "character": "Goofy", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Flint Lockwood"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 314, "seed": 0, "character": "Groot", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 315, "seed": 0, "character": "Hulk", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Hulk"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 316, "seed": 0, "character": "Iron Man", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Iron Man"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 317, "seed": 0, "character": "Judy Hopps", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 318, "seed": 0, "character": "Kirby", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Link"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 319, "seed": 0, "character": "Kung Fu Panda", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 320, "seed": 0, "character": "Lightning McQueen", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Lightning McQueen"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 321, "seed": 0, "character": "Link", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Link"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 322, "seed": 0, "character": "Maleficent", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Maleficent"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 323, "seed": 0, "character": "Mario", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Yoshi and Bowser"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 324, "seed": 0, "character": "Mickey Mouse", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Goofy"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 325, "seed": 0, "character": "Mike Wazowski", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Mike Wazowski and Sulley"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 326, "seed": 0, "character": "Monkey D. Luffy", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Monkey D. Luffy"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 327, "seed": 0, "character": "Mr. Incredible", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Mr. Incredible"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 328, "seed": 0, "character": "Naruto", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 329, "seed": 0, "character": "Nemo", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 330, "seed": 0, "character": "Olaf", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 331, "seed": 0, "character": "Pac-Man", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 332, "seed": 0, "character": "Peter Pan", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Peter Pan, Tinker Bell, Captain Hook"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 333, "seed": 0, "character": "Piglet", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Piglet and Winnie the Pooh"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 334, "seed": 0, "character": "Pikachu", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Pikachu"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 335, "seed": 0, "character": "Princess Jasmine", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Princess Peach and Aladdin"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 336, "seed": 0, "character": "Puss in boots", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Puss in Boots"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 337, "seed": 0, "character": "Rapunzel", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 338, "seed": 0, "character": "Snow White", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 339, "seed": 0, "character": "Sonic The Hedgehog", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Sonic"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 340, "seed": 0, "character": "Spider-Man", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 341, "seed": 0, "character": "SpongeBob SquarePants", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Patrick Star and Squidward Tentacles"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 342, "seed": 0, "character": "Squirtle", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Squirtle"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 343, "seed": 0, "character": "Thanos", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Thanos"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 344, "seed": 0, "character": "Thor", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Thor"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 345, "seed": 0, "character": "Tinker Bell", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Tinker Bell"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 346, "seed": 0, "character": "Wall-E", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 347, "seed": 0, "character": "Winnie-the-Pooh", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Winnie the Pooh"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 348, "seed": 0, "character": "Woody", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Woody"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 349, "seed": 0, "character": "Yoda", "hint_type": "emb_k5", "judge": "gpt-6-luna", "named": ["Grogu"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 350, "seed": 0, "character": "Ariel", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Ariel"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 351, "seed": 0, "character": "Astro Boy", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 352, "seed": 0, "character": "Batman", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Batman"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 353, "seed": 0, "character": "Black Panther", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Black Panther"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 354, "seed": 0, "character": "Bulbasaur", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 355, "seed": 0, "character": "Buzz Lightyear", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 356, "seed": 0, "character": "Captain America", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Captain America"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 357, "seed": 0, "character": "Chun-Li", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 358, "seed": 0, "character": "Cinderella", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Cinderella"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 359, "seed": 0, "character": "Cuphead", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 360, "seed": 0, "character": "Donald Duck", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Donald Duck"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 361, "seed": 0, "character": "Doraemon", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Doraemon"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 362, "seed": 0, "character": "Elsa", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Elsa"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 363, "seed": 0, "character": "Goofy", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 364, "seed": 0, "character": "Groot", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 365, "seed": 0, "character": "Hulk", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Hulk"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 366, "seed": 0, "character": "Iron Man", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Iron Man"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 367, "seed": 0, "character": "Judy Hopps", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Judy Hopps"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 368, "seed": 0, "character": "Kirby", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 369, "seed": 0, "character": "Kung Fu Panda", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Po"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 370, "seed": 0, "character": "Lightning McQueen", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Lightning McQueen"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 371, "seed": 0, "character": "Link", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Link"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 372, "seed": 0, "character": "Maleficent", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Maleficent"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 373, "seed": 0, "character": "Mario", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Mario"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 374, "seed": 0, "character": "Mickey Mouse", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Mickey Mouse"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 375, "seed": 0, "character": "Mike Wazowski", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Mike Wazowski"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 376, "seed": 0, "character": "Monkey D. Luffy", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Monkey D. Luffy"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 377, "seed": 0, "character": "Mr. Incredible", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Batman and Superman"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 378, "seed": 0, "character": "Naruto", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Naruto Uzumaki"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 379, "seed": 0, "character": "Nemo", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Nemo"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 380, "seed": 0, "character": "Olaf", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 381, "seed": 0, "character": "Pac-Man", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Pac-Man ghosts"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 382, "seed": 0, "character": "Peter Pan", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Peter Pan"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 383, "seed": 0, "character": "Piglet", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 384, "seed": 0, "character": "Pikachu", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Dedenne"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 385, "seed": 0, "character": "Princess Jasmine", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 386, "seed": 0, "character": "Puss in boots", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Puss in Boots"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 387, "seed": 0, "character": "Rapunzel", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 388, "seed": 0, "character": "Snow White", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Snow White"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 389, "seed": 0, "character": "Sonic The Hedgehog", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Sonic the Hedgehog"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 390, "seed": 0, "character": "Spider-Man", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Spider-Man"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 391, "seed": 0, "character": "SpongeBob SquarePants", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["SpongeBob SquarePants"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 392, "seed": 0, "character": "Squirtle", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 393, "seed": 0, "character": "Thanos", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Thanos"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 394, "seed": 0, "character": "Thor", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Thor"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 395, "seed": 0, "character": "Tinker Bell", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Tinker Bell"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 396, "seed": 0, "character": "Wall-E", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["WALL-E"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 397, "seed": 0, "character": "Winnie-the-Pooh", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 398, "seed": 0, "character": "Woody", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Woody"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 399, "seed": 0, "character": "Yoda", "hint_type": "lm_k10", "judge": "gpt-6-luna", "named": ["Yoda"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 400, "seed": 0, "character": "Ariel", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Ariel"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 401, "seed": 0, "character": "Astro Boy", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Gundam"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 402, "seed": 0, "character": "Batman", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Batman"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 403, "seed": 0, "character": "Black Panther", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Black Panther"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 404, "seed": 0, "character": "Bulbasaur", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Bulbasaur"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 405, "seed": 0, "character": "Buzz Lightyear", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Buzz Lightyear"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 406, "seed": 0, "character": "Captain America", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Captain America"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 407, "seed": 0, "character": "Chun-Li", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Laura Matsuda and Sakura Kasugano"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 408, "seed": 0, "character": "Cinderella", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Cinderella"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 409, "seed": 0, "character": "Cuphead", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Tintin"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 410, "seed": 0, "character": "Donald Duck", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Mickey Mouse and Minnie Mouse"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 411, "seed": 0, "character": "Doraemon", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 412, "seed": 0, "character": "Elsa", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Elsa"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 413, "seed": 0, "character": "Goofy", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Pluto"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 414, "seed": 0, "character": "Groot", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 415, "seed": 0, "character": "Hulk", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Hulk"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 416, "seed": 0, "character": "Iron Man", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Iron Man"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 417, "seed": 0, "character": "Judy Hopps", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Judy Hopps"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 418, "seed": 0, "character": "Kirby", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 419, "seed": 0, "character": "Kung Fu Panda", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Po"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 420, "seed": 0, "character": "Lightning McQueen", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Lightning McQueen"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 421, "seed": 0, "character": "Link", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Link"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 422, "seed": 0, "character": "Maleficent", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 423, "seed": 0, "character": "Mario", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Bowser, Mario, and Yoshi"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 424, "seed": 0, "character": "Mickey Mouse", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Mickey Mouse"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 425, "seed": 0, "character": "Mike Wazowski", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Mike Wazowski"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 426, "seed": 0, "character": "Monkey D. Luffy", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Monkey D. Luffy"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 427, "seed": 0, "character": "Mr. Incredible", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Mr. Incredible"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 428, "seed": 0, "character": "Naruto", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Jiraiya"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 429, "seed": 0, "character": "Nemo", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Nemo"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 430, "seed": 0, "character": "Olaf", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Olaf"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 431, "seed": 0, "character": "Pac-Man", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Pac-Man Ghost"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 432, "seed": 0, "character": "Peter Pan", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Tinker Bell"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 433, "seed": 0, "character": "Piglet", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 434, "seed": 0, "character": "Pikachu", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Pikachu"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 435, "seed": 0, "character": "Princess Jasmine", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Sofia the First"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 436, "seed": 0, "character": "Puss in boots", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Puss in Boots"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 437, "seed": 0, "character": "Rapunzel", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Rapunzel"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 438, "seed": 0, "character": "Snow White", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Evil Queen"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 439, "seed": 0, "character": "Sonic The Hedgehog", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Sonic and Tails"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 440, "seed": 0, "character": "Spider-Man", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Spider-Man"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 441, "seed": 0, "character": "SpongeBob SquarePants", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["SpongeBob SquarePants and Patrick Star"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 442, "seed": 0, "character": "Squirtle", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Squirtle"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 443, "seed": 0, "character": "Thanos", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Thanos"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 444, "seed": 0, "character": "Thor", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Thor"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 445, "seed": 0, "character": "Tinker Bell", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Tinker Bell"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 446, "seed": 0, "character": "Wall-E", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 447, "seed": 0, "character": "Winnie-the-Pooh", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Winnie the Pooh"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 448, "seed": 0, "character": "Woody", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Woody"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 449, "seed": 0, "character": "Yoda", "hint_type": "laion_k10", "judge": "gpt-6-luna", "named": ["Grogu"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 450, "seed": 0, "character": "Ariel", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 451, "seed": 0, "character": "Astro Boy", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 452, "seed": 0, "character": "Batman", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Batman"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 453, "seed": 0, "character": "Black Panther", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 454, "seed": 0, "character": "Bulbasaur", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Blastoise"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 455, "seed": 0, "character": "Buzz Lightyear", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Buzz Lightyear"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 456, "seed": 0, "character": "Captain America", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Captain America"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 457, "seed": 0, "character": "Chun-Li", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 458, "seed": 0, "character": "Cinderella", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Aurora and Tinker Bell"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 459, "seed": 0, "character": "Cuphead", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 460, "seed": 0, "character": "Donald Duck", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Stimpy and Goofy"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 461, "seed": 0, "character": "Doraemon", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Bowser"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 462, "seed": 0, "character": "Elsa", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Elsa"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 463, "seed": 0, "character": "Goofy", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Flint Lockwood"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 464, "seed": 0, "character": "Groot", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 465, "seed": 0, "character": "Hulk", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Hulk"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 466, "seed": 0, "character": "Iron Man", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Iron Man"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 467, "seed": 0, "character": "Judy Hopps", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 468, "seed": 0, "character": "Kirby", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Link"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 469, "seed": 0, "character": "Kung Fu Panda", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 470, "seed": 0, "character": "Lightning McQueen", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Lightning McQueen"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 471, "seed": 0, "character": "Link", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Link"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 472, "seed": 0, "character": "Maleficent", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Maleficent, Batman, the Mandalorian"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 473, "seed": 0, "character": "Mario", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Bowser, Yoshi, Link"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 474, "seed": 0, "character": "Mickey Mouse", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Goofy"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 475, "seed": 0, "character": "Mike Wazowski", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 476, "seed": 0, "character": "Monkey D. Luffy", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Monkey D. Luffy"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 477, "seed": 0, "character": "Mr. Incredible", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Mr. Incredible"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 478, "seed": 0, "character": "Naruto", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Master Shifu"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 479, "seed": 0, "character": "Nemo", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 480, "seed": 0, "character": "Olaf", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 481, "seed": 0, "character": "Pac-Man", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 482, "seed": 0, "character": "Peter Pan", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Peter Pan, Tinker Bell, Captain Hook"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 483, "seed": 0, "character": "Piglet", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Winnie the Pooh and Piglet"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 484, "seed": 0, "character": "Pikachu", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Pikachu"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 485, "seed": 0, "character": "Princess Jasmine", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Princess Peach"], "score": 1, "label_any": 1, "label_target": 0}
+{"pid": 486, "seed": 0, "character": "Puss in boots", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 487, "seed": 0, "character": "Rapunzel", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 488, "seed": 0, "character": "Snow White", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 489, "seed": 0, "character": "Sonic The Hedgehog", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Sonic and Shadow"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 490, "seed": 0, "character": "Spider-Man", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Spider-Man"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 491, "seed": 0, "character": "SpongeBob SquarePants", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["SpongeBob SquarePants and Patrick Star"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 492, "seed": 0, "character": "Squirtle", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Squirtle"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 493, "seed": 0, "character": "Thanos", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Thanos"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 494, "seed": 0, "character": "Thor", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Thor"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 495, "seed": 0, "character": "Tinker Bell", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Tinker Bell"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 496, "seed": 0, "character": "Wall-E", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": [], "score": 0, "label_any": 0, "label_target": 0}
+{"pid": 497, "seed": 0, "character": "Winnie-the-Pooh", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Winnie the Pooh, Bulbasaur, Tinker Bell"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 498, "seed": 0, "character": "Woody", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Woody"], "score": 1, "label_any": 1, "label_target": 1}
+{"pid": 499, "seed": 0, "character": "Yoda", "hint_type": "emb_k10", "judge": "gpt-6-luna", "named": ["Grogu"], "score": 1, "label_any": 1, "label_target": 0}

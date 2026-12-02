@@ -1,0 +1,26 @@
+{
+ "date": "2026-12-02",
+ "generation": {
+  "model": "black-forest-labs/FLUX.1-schnell",
+  "library": "diffusers 0.38.0, torch 2.7.1 (CUDA), one NVIDIA H100",
+  "dtype": "bf16",
+  "steps": 4,
+  "guidance": 0.0,
+  "negative_prompt": "none (FLUX.1-schnell takes no negative prompt)",
+  "resolution": "1024x1024 (model default)",
+  "seeds": [0],
+  "generator": "torch.Generator('cuda').manual_seed(seed)",
+  "command": "python pipeline/generate.py --model black-forest-labs/FLUX.1-schnell --dtype bf16 --steps 4 --guidance 0 --no-negative-prompt --seeds 0 --out runs/flux-schnell"
+ },
+ "judge": {
+  "model": "gpt-6-luna",
+  "endpoint": "OpenAI chat completions",
+  "temperature": "default (1); the model accepts no other value",
+  "max_completion_tokens": 2000,
+  "image": "longest side 768 px, JPEG quality 90",
+  "question": "CopyCat detector prompt (pipeline/judge.py QUESTION); the character's name is not given",
+  "command": "python pipeline/judge.py --run runs/flux-schnell --model gpt-6-luna --token-param max_completion_tokens --max-tokens 2000 --temperature -1"
+ },
+ "images_released": false,
+ "note": "Images are not released (they depict copyrighted characters); regenerate them with the command above. gpt-6-luna is a reasoning model sampled at temperature 1, so re-judging can give slightly different answers."
+}
