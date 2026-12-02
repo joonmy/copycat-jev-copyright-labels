@@ -1,0 +1,5 @@
+# built from the CopyCat release by data/build_prompts.py (not redistributed)
+data/prompts.jsonl
+# your own runs (images can be large and depict copyrighted characters)
+runs/
+__pycache__/

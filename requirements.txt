@@ -1,0 +1,8 @@
+# step 1 (generation with a diffusers model)
+torch
+diffusers
+transformers
+accelerate
+# step 2 (judge) and step 3 (labels)
+requests
+pillow

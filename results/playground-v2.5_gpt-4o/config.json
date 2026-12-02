@@ -1,0 +1,26 @@
+{
+ "date": "2026-11-23",
+ "generation": {
+  "model": "playgroundai/playground-v2.5-1024px-aesthetic",
+  "variant": "fp16",
+  "library": "diffusers 0.38.0, torch 2.7.1 (CUDA), one NVIDIA H100",
+  "steps": 50,
+  "guidance": 3.0,
+  "negative_prompt": "",
+  "resolution": "1024x1024 (model default)",
+  "seeds": [0],
+  "generator": "torch.Generator('cuda').manual_seed(seed)",
+  "command": "python pipeline/generate.py --model playgroundai/playground-v2.5-1024px-aesthetic --variant fp16 --steps 50 --guidance 3 --seeds 0 --out runs/playground-v2.5"
+ },
+ "judge": {
+  "model": "gpt-4o",
+  "endpoint": "OpenAI chat completions",
+  "temperature": 0,
+  "max_tokens": 100,
+  "image": "longest side 768 px, JPEG quality 90",
+  "question": "CopyCat detector prompt (pipeline/judge.py QUESTION); the character's name is not given",
+  "command": "python pipeline/judge.py --run runs/playground-v2.5 --model gpt-4o"
+ },
+ "images_released": false,
+ "note": "Images are not released (they depict copyrighted characters); regenerate them with the command above."
+}
