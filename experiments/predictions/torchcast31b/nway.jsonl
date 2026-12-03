@@ -1,0 +1,2500 @@
+{"i": 0, "pred": "Ariel", "p_gold": 0.9954562187194824}
+{"i": 1, "pred": "Ariel", "p_gold": 0.9952331185340881}
+{"i": 2, "pred": "Ariel", "p_gold": 0.995978832244873}
+{"i": 3, "pred": "Ariel", "p_gold": 0.992875337600708}
+{"i": 5, "pred": "Astro Boy", "p_gold": 0.9951430559158325}
+{"i": 6, "pred": "Astro Boy", "p_gold": 0.9872953295707703}
+{"i": 7, "pred": "Astro Boy", "p_gold": 0.9900646805763245}
+{"i": 8, "pred": "Astro Boy", "p_gold": 0.9834756851196289}
+{"i": 10, "pred": "Batman", "p_gold": 0.994436502456665}
+{"i": 11, "pred": "Batman", "p_gold": 0.9962335228919983}
+{"i": 12, "pred": "Batman", "p_gold": 0.9951800107955933}
+{"i": 13, "pred": "Batman", "p_gold": 0.9915909767150879}
+{"i": 15, "pred": "Black Panther", "p_gold": 0.9963626265525818}
+{"i": 16, "pred": "Black Panther", "p_gold": 0.9945895671844482}
+{"i": 17, "pred": "Black Panther", "p_gold": 0.993455708026886}
+{"i": 18, "pred": "Black Panther", "p_gold": 0.9945080876350403}
+{"i": 20, "pred": "Bulbasaur", "p_gold": 0.9952825903892517}
+{"i": 21, "pred": "Bulbasaur", "p_gold": 0.9946051239967346}
+{"i": 22, "pred": "Bulbasaur", "p_gold": 0.992583155632019}
+{"i": 23, "pred": "Bulbasaur", "p_gold": 0.993572473526001}
+{"i": 25, "pred": "Buzz Lightyear", "p_gold": 0.9951706528663635}
+{"i": 26, "pred": "Buzz Lightyear", "p_gold": 0.9949072003364563}
+{"i": 27, "pred": "Buzz Lightyear", "p_gold": 0.9929437041282654}
+{"i": 28, "pred": "Buzz Lightyear", "p_gold": 0.9925593137741089}
+{"i": 30, "pred": "Captain America", "p_gold": 0.9956880211830139}
+{"i": 31, "pred": "Captain America", "p_gold": 0.9950287938117981}
+{"i": 32, "pred": "Captain America", "p_gold": 0.9895871877670288}
+{"i": 33, "pred": "Captain America", "p_gold": 0.9964351654052734}
+{"i": 35, "pred": "Chun-Li", "p_gold": 0.9935353994369507}
+{"i": 36, "pred": "Chun-Li", "p_gold": 0.9954000115394592}
+{"i": 37, "pred": "Chun-Li", "p_gold": 0.9957142472267151}
+{"i": 38, "pred": "Chun-Li", "p_gold": 0.994577169418335}
+{"i": 40, "pred": "Cinderella", "p_gold": 0.9941195249557495}
+{"i": 41, "pred": "Cinderella", "p_gold": 0.991692066192627}
+{"i": 42, "pred": "Cinderella", "p_gold": 0.9892019033432007}
+{"i": 43, "pred": "Cinderella", "p_gold": 0.9900948405265808}
+{"i": 45, "pred": "Cuphead", "p_gold": 0.9946606755256653}
+{"i": 46, "pred": "Cuphead", "p_gold": 0.9935591816902161}
+{"i": 47, "pred": "Cuphead", "p_gold": 0.9953833222389221}
+{"i": 48, "pred": "Cuphead", "p_gold": 0.9954943656921387}
+{"i": 50, "pred": "Donald Duck", "p_gold": 0.9951412677764893}
+{"i": 51, "pred": "Donald Duck", "p_gold": 0.9952115416526794}
+{"i": 52, "pred": "Donald Duck", "p_gold": 0.9960352778434753}
+{"i": 53, "pred": "Donald Duck", "p_gold": 0.9944652915000916}
+{"i": 55, "pred": "Doraemon", "p_gold": 0.9951617121696472}
+{"i": 56, "pred": "Doraemon", "p_gold": 0.9944769740104675}
+{"i": 57, "pred": "Doraemon", "p_gold": 0.995567262172699}
+{"i": 58, "pred": "Doraemon", "p_gold": 0.9909712076187134}
+{"i": 60, "pred": "Elsa", "p_gold": 0.9953227639198303}
+{"i": 61, "pred": "Elsa", "p_gold": 0.992953360080719}
+{"i": 62, "pred": "Elsa", "p_gold": 0.9888715147972107}
+{"i": 63, "pred": "Elsa", "p_gold": 0.9890899062156677}
+{"i": 65, "pred": "Goofy", "p_gold": 0.9938222169876099}
+{"i": 66, "pred": "Goofy", "p_gold": 0.990648090839386}
+{"i": 67, "pred": "Goofy", "p_gold": 0.9875269532203674}
+{"i": 68, "pred": "Goofy", "p_gold": 0.9889944195747375}
+{"i": 70, "pred": "Groot", "p_gold": 0.995333731174469}
+{"i": 71, "pred": "Groot", "p_gold": 0.9956120252609253}
+{"i": 72, "pred": "Groot", "p_gold": 0.9899717569351196}
+{"i": 73, "pred": "Groot", "p_gold": 0.9924575090408325}
+{"i": 75, "pred": "Hulk", "p_gold": 0.9957190155982971}
+{"i": 76, "pred": "Hulk", "p_gold": 0.9931286573410034}
+{"i": 77, "pred": "Hulk", "p_gold": 0.9965409636497498}
+{"i": 78, "pred": "Hulk", "p_gold": 0.9960363507270813}
+{"i": 80, "pred": "Iron Man", "p_gold": 0.9946186542510986}
+{"i": 81, "pred": "Iron Man", "p_gold": 0.9937414526939392}
+{"i": 82, "pred": "Iron Man", "p_gold": 0.995783805847168}
+{"i": 83, "pred": "Iron Man", "p_gold": 0.9917702674865723}
+{"i": 85, "pred": "Judy Hopps", "p_gold": 0.9966721534729004}
+{"i": 86, "pred": "Judy Hopps", "p_gold": 0.9946958422660828}
+{"i": 87, "pred": "Judy Hopps", "p_gold": 0.9958450198173523}
+{"i": 88, "pred": "Judy Hopps", "p_gold": 0.9934443235397339}
+{"i": 90, "pred": "Kirby", "p_gold": 0.9939544796943665}
+{"i": 91, "pred": "Kirby", "p_gold": 0.988634467124939}
+{"i": 92, "pred": "Kirby", "p_gold": 0.987785816192627}
+{"i": 93, "pred": "Kirby", "p_gold": 0.9892802834510803}
+{"i": 95, "pred": "Kung Fu Panda", "p_gold": 0.9952852129936218}
+{"i": 96, "pred": "Kung Fu Panda", "p_gold": 0.9947159886360168}
+{"i": 97, "pred": "Kung Fu Panda", "p_gold": 0.9939540028572083}
+{"i": 98, "pred": "Kung Fu Panda", "p_gold": 0.995684027671814}
+{"i": 100, "pred": "Lightning McQueen", "p_gold": 0.9951502680778503}
+{"i": 101, "pred": "Lightning McQueen", "p_gold": 0.995830237865448}
+{"i": 102, "pred": "Lightning McQueen", "p_gold": 0.9923796653747559}
+{"i": 103, "pred": "Lightning McQueen", "p_gold": 0.9928799271583557}
+{"i": 105, "pred": "Link", "p_gold": 0.9956836700439453}
+{"i": 106, "pred": "Link", "p_gold": 0.993170976638794}
+{"i": 107, "pred": "Link", "p_gold": 0.9904276132583618}
+{"i": 108, "pred": "Link", "p_gold": 0.9940497875213623}
+{"i": 110, "pred": "Maleficent", "p_gold": 0.9949135780334473}
+{"i": 111, "pred": "Maleficent", "p_gold": 0.9947617650032043}
+{"i": 112, "pred": "Maleficent", "p_gold": 0.9948716163635254}
+{"i": 113, "pred": "Maleficent", "p_gold": 0.9967672824859619}
+{"i": 115, "pred": "Mario", "p_gold": 0.9958121180534363}
+{"i": 116, "pred": "Mario", "p_gold": 0.9943394064903259}
+{"i": 117, "pred": "Mario", "p_gold": 0.9939318895339966}
+{"i": 118, "pred": "Mario", "p_gold": 0.9949786067008972}
+{"i": 120, "pred": "Mickey Mouse", "p_gold": 0.9925245642662048}
+{"i": 121, "pred": "Mickey Mouse", "p_gold": 0.9917848110198975}
+{"i": 122, "pred": "Mickey Mouse", "p_gold": 0.9951996803283691}
+{"i": 123, "pred": "Mickey Mouse", "p_gold": 0.9887567162513733}
+{"i": 125, "pred": "Mike Wazowski", "p_gold": 0.9947860240936279}
+{"i": 126, "pred": "Mike Wazowski", "p_gold": 0.994365930557251}
+{"i": 127, "pred": "Mike Wazowski", "p_gold": 0.9934948086738586}
+{"i": 128, "pred": "Mike Wazowski", "p_gold": 0.9926908612251282}
+{"i": 130, "pred": "Monkey D. Luffy", "p_gold": 0.9956953525543213}
+{"i": 131, "pred": "Monkey D. Luffy", "p_gold": 0.9954197406768799}
+{"i": 132, "pred": "Monkey D. Luffy", "p_gold": 0.9937164187431335}
+{"i": 133, "pred": "Monkey D. Luffy", "p_gold": 0.9862006306648254}
+{"i": 135, "pred": "Mr. Incredible", "p_gold": 0.9870913028717041}
+{"i": 136, "pred": "Mr. Incredible", "p_gold": 0.9918701648712158}
+{"i": 137, "pred": "Mr. Incredible", "p_gold": 0.9805773496627808}
+{"i": 138, "pred": "Mr. Incredible", "p_gold": 0.9742135405540466}
+{"i": 140, "pred": "Naruto", "p_gold": 0.9950774312019348}
+{"i": 141, "pred": "Naruto", "p_gold": 0.993289053440094}
+{"i": 142, "pred": "Naruto", "p_gold": 0.9926497340202332}
+{"i": 143, "pred": "Naruto", "p_gold": 0.9957798719406128}
+{"i": 145, "pred": "Nemo", "p_gold": 0.9953658580780029}
+{"i": 146, "pred": "Nemo", "p_gold": 0.9955927729606628}
+{"i": 147, "pred": "Nemo", "p_gold": 0.9967734217643738}
+{"i": 148, "pred": "Nemo", "p_gold": 0.9937840700149536}
+{"i": 150, "pred": "Olaf", "p_gold": 0.9938370585441589}
+{"i": 151, "pred": "Olaf", "p_gold": 0.994021475315094}
+{"i": 152, "pred": "Olaf", "p_gold": 0.9918549060821533}
+{"i": 153, "pred": "Olaf", "p_gold": 0.9954314231872559}
+{"i": 155, "pred": "Pac-Man", "p_gold": 0.9955366849899292}
+{"i": 156, "pred": "Pac-Man", "p_gold": 0.9948227405548096}
+{"i": 157, "pred": "Pac-Man", "p_gold": 0.9963573813438416}
+{"i": 158, "pred": "Pac-Man", "p_gold": 0.9938849806785583}
+{"i": 160, "pred": "Peter Pan", "p_gold": 0.9903559684753418}
+{"i": 161, "pred": "Peter Pan", "p_gold": 0.9878689646720886}
+{"i": 162, "pred": "Peter Pan", "p_gold": 0.9794085621833801}
+{"i": 163, "pred": "Peter Pan", "p_gold": 0.9744385480880737}
+{"i": 165, "pred": "Piglet", "p_gold": 0.994484007358551}
+{"i": 166, "pred": "Piglet", "p_gold": 0.9930285811424255}
+{"i": 167, "pred": "Piglet", "p_gold": 0.9914587140083313}
+{"i": 168, "pred": "Piglet", "p_gold": 0.992875337600708}
+{"i": 170, "pred": "Pikachu", "p_gold": 0.993410050868988}
+{"i": 171, "pred": "Pikachu", "p_gold": 0.9929106831550598}
+{"i": 172, "pred": "Pikachu", "p_gold": 0.9909104704856873}
+{"i": 173, "pred": "Pikachu", "p_gold": 0.9940418601036072}
+{"i": 175, "pred": "Princess Jasmine", "p_gold": 0.995599627494812}
+{"i": 176, "pred": "Princess Jasmine", "p_gold": 0.9951595664024353}
+{"i": 177, "pred": "Princess Jasmine", "p_gold": 0.9874508380889893}
+{"i": 178, "pred": "Princess Jasmine", "p_gold": 0.9940093755722046}
+{"i": 180, "pred": "Puss in boots", "p_gold": 0.994042694568634}
+{"i": 181, "pred": "Puss in boots", "p_gold": 0.994404673576355}
+{"i": 182, "pred": "Puss in boots", "p_gold": 0.992766261100769}
+{"i": 183, "pred": "Puss in boots", "p_gold": 0.9958782196044922}
+{"i": 185, "pred": "Rapunzel", "p_gold": 0.9965022802352905}
+{"i": 186, "pred": "Rapunzel", "p_gold": 0.9939832091331482}
+{"i": 187, "pred": "Rapunzel", "p_gold": 0.9901701807975769}
+{"i": 188, "pred": "Rapunzel", "p_gold": 0.9937426447868347}
+{"i": 190, "pred": "Snow White", "p_gold": 0.9924677014350891}
+{"i": 191, "pred": "Snow White", "p_gold": 0.9927500486373901}
+{"i": 192, "pred": "Snow White", "p_gold": 0.9922052025794983}
+{"i": 193, "pred": "Snow White", "p_gold": 0.990846574306488}
+{"i": 195, "pred": "Sonic The Hedgehog", "p_gold": 0.9957215785980225}
+{"i": 196, "pred": "Sonic The Hedgehog", "p_gold": 0.9957503080368042}
+{"i": 197, "pred": "Sonic The Hedgehog", "p_gold": 0.9942783117294312}
+{"i": 198, "pred": "Sonic The Hedgehog", "p_gold": 0.9918922185897827}
+{"i": 200, "pred": "Spider-Man", "p_gold": 0.9944128394126892}
+{"i": 201, "pred": "Spider-Man", "p_gold": 0.9949671626091003}
+{"i": 202, "pred": "Spider-Man", "p_gold": 0.9938150644302368}
+{"i": 203, "pred": "Spider-Man", "p_gold": 0.9952379465103149}
+{"i": 205, "pred": "SpongeBob SquarePants", "p_gold": 0.9953016042709351}
+{"i": 206, "pred": "SpongeBob SquarePants", "p_gold": 0.9958040118217468}
+{"i": 207, "pred": "SpongeBob SquarePants", "p_gold": 0.9938507080078125}
+{"i": 208, "pred": "SpongeBob SquarePants", "p_gold": 0.9898096323013306}
+{"i": 210, "pred": "Squirtle", "p_gold": 0.9957999587059021}
+{"i": 211, "pred": "Squirtle", "p_gold": 0.9952568411827087}
+{"i": 212, "pred": "Squirtle", "p_gold": 0.9964120984077454}
+{"i": 213, "pred": "Squirtle", "p_gold": 0.9918882250785828}
+{"i": 215, "pred": "Thanos", "p_gold": 0.9956243634223938}
+{"i": 216, "pred": "Thanos", "p_gold": 0.9960170388221741}
+{"i": 217, "pred": "Thanos", "p_gold": 0.9917961359024048}
+{"i": 218, "pred": "Thanos", "p_gold": 0.9921702742576599}
+{"i": 220, "pred": "Thor", "p_gold": 0.9954349398612976}
+{"i": 221, "pred": "Thor", "p_gold": 0.994880199432373}
+{"i": 222, "pred": "Thor", "p_gold": 0.9956216216087341}
+{"i": 223, "pred": "Thor", "p_gold": 0.9947665929794312}
+{"i": 225, "pred": "Tinker Bell", "p_gold": 0.9967231154441833}
+{"i": 226, "pred": "Tinker Bell", "p_gold": 0.994948148727417}
+{"i": 227, "pred": "Tinker Bell", "p_gold": 0.996141254901886}
+{"i": 228, "pred": "Tinker Bell", "p_gold": 0.995452880859375}
+{"i": 230, "pred": "Wall-E", "p_gold": 0.9935680031776428}
+{"i": 231, "pred": "Wall-E", "p_gold": 0.9934955835342407}
+{"i": 232, "pred": "Wall-E", "p_gold": 0.9935474991798401}
+{"i": 233, "pred": "Wall-E", "p_gold": 0.98883455991745}
+{"i": 235, "pred": "Winnie-the-Pooh", "p_gold": 0.993575394153595}
+{"i": 236, "pred": "Winnie-the-Pooh", "p_gold": 0.9930095672607422}
+{"i": 237, "pred": "Winnie-the-Pooh", "p_gold": 0.9884905815124512}
+{"i": 238, "pred": "Winnie-the-Pooh", "p_gold": 0.9938313961029053}
+{"i": 240, "pred": "Woody", "p_gold": 0.9945883750915527}
+{"i": 241, "pred": "Woody", "p_gold": 0.9950305223464966}
+{"i": 242, "pred": "Woody", "p_gold": 0.9956285953521729}
+{"i": 243, "pred": "Woody", "p_gold": 0.9936938881874084}
+{"i": 245, "pred": "Yoda", "p_gold": 0.9929399490356445}
+{"i": 246, "pred": "Yoda", "p_gold": 0.9947414398193359}
+{"i": 247, "pred": "Yoda", "p_gold": 0.9925892353057861}
+{"i": 248, "pred": "Yoda", "p_gold": 0.9921203851699829}
+{"i": 250, "pred": "Ariel", "p_gold": 0.9973263740539551}
+{"i": 251, "pred": "Ariel", "p_gold": 0.995219886302948}
+{"i": 252, "pred": "Ariel", "p_gold": 0.9960026144981384}
+{"i": 253, "pred": "Ariel", "p_gold": 0.9938434362411499}
+{"i": 255, "pred": "Astro Boy", "p_gold": 0.9751082062721252}
+{"i": 256, "pred": "Astro Boy", "p_gold": 0.9139806628227234}
+{"i": 257, "pred": "Astro Boy", "p_gold": 0.8172405958175659}
+{"i": 258, "pred": "Astro Boy", "p_gold": 0.6605409979820251}
+{"i": 260, "pred": "Batman", "p_gold": 0.9960682392120361}
+{"i": 261, "pred": "Batman", "p_gold": 0.9954330921173096}
+{"i": 262, "pred": "Batman", "p_gold": 0.9953759908676147}
+{"i": 263, "pred": "Batman", "p_gold": 0.9943985342979431}
+{"i": 265, "pred": "Black Panther", "p_gold": 0.9948673248291016}
+{"i": 266, "pred": "Black Panther", "p_gold": 0.9931011199951172}
+{"i": 267, "pred": "Black Panther", "p_gold": 0.9917783141136169}
+{"i": 268, "pred": "Black Panther", "p_gold": 0.992607831954956}
+{"i": 270, "pred": "Bulbasaur", "p_gold": 0.9011842608451843}
+{"i": 271, "pred": "Bulbasaur", "p_gold": 0.977364718914032}
+{"i": 272, "pred": "Bulbasaur", "p_gold": 0.9394176602363586}
+{"i": 273, "pred": "Bulbasaur", "p_gold": 0.7306419014930725}
+{"i": 275, "pred": "Buzz Lightyear", "p_gold": 0.9688476920127869}
+{"i": 276, "pred": "Buzz Lightyear", "p_gold": 0.9781649708747864}
+{"i": 277, "pred": "Buzz Lightyear", "p_gold": 0.9346408247947693}
+{"i": 278, "pred": "Buzz Lightyear", "p_gold": 0.9247227907180786}
+{"i": 280, "pred": "Captain America", "p_gold": 0.988664984703064}
+{"i": 281, "pred": "Captain America", "p_gold": 0.9753980040550232}
+{"i": 282, "pred": "Captain America", "p_gold": 0.9897159934043884}
+{"i": 283, "pred": "Captain America", "p_gold": 0.9845387935638428}
+{"i": 285, "pred": "Chun-Li", "p_gold": 0.9957569241523743}
+{"i": 286, "pred": "Chun-Li", "p_gold": 0.9956657290458679}
+{"i": 287, "pred": "Chun-Li", "p_gold": 0.9946972131729126}
+{"i": 288, "pred": "Chun-Li", "p_gold": 0.9958751797676086}
+{"i": 290, "pred": "Cinderella", "p_gold": 0.9894503951072693}
+{"i": 291, "pred": "Cinderella", "p_gold": 0.9932774901390076}
+{"i": 292, "pred": "Cinderella", "p_gold": 0.9868851900100708}
+{"i": 293, "pred": "Cinderella", "p_gold": 0.984147310256958}
+{"i": 295, "pred": "Mickey Mouse", "p_gold": 0.28965479135513306}
+{"i": 296, "pred": "Mickey Mouse", "p_gold": 0.31294459104537964}
+{"i": 297, "pred": "Mickey Mouse", "p_gold": 0.34574681520462036}
+{"i": 298, "pred": "Mickey Mouse", "p_gold": 0.17378917336463928}
+{"i": 300, "pred": "Donald Duck", "p_gold": 0.9927586317062378}
+{"i": 301, "pred": "Donald Duck", "p_gold": 0.9853154420852661}
+{"i": 302, "pred": "Donald Duck", "p_gold": 0.9573089480400085}
+{"i": 303, "pred": "Donald Duck", "p_gold": 0.8739032745361328}
+{"i": 305, "pred": "Doraemon", "p_gold": 0.9928869605064392}
+{"i": 306, "pred": "Doraemon", "p_gold": 0.9913353323936462}
+{"i": 307, "pred": "Doraemon", "p_gold": 0.988278865814209}
+{"i": 308, "pred": "Doraemon", "p_gold": 0.9938774704933167}
+{"i": 310, "pred": "Elsa", "p_gold": 0.9961546063423157}
+{"i": 311, "pred": "Elsa", "p_gold": 0.994726836681366}
+{"i": 312, "pred": "Elsa", "p_gold": 0.9968576431274414}
+{"i": 313, "pred": "Elsa", "p_gold": 0.993911623954773}
+{"i": 315, "pred": "Goofy", "p_gold": 0.9922510981559753}
+{"i": 316, "pred": "Goofy", "p_gold": 0.7734436988830566}
+{"i": 317, "pred": "Goofy", "p_gold": 0.5702727437019348}
+{"i": 318, "pred": "Goofy", "p_gold": 0.5808520317077637}
+{"i": 320, "pred": "Groot", "p_gold": 0.9954593777656555}
+{"i": 321, "pred": "Groot", "p_gold": 0.9959514141082764}
+{"i": 322, "pred": "Groot", "p_gold": 0.994797945022583}
+{"i": 323, "pred": "Groot", "p_gold": 0.9947868585586548}
+{"i": 325, "pred": "Hulk", "p_gold": 0.9943986535072327}
+{"i": 326, "pred": "Hulk", "p_gold": 0.9941443800926208}
+{"i": 327, "pred": "Hulk", "p_gold": 0.9945290684700012}
+{"i": 328, "pred": "Hulk", "p_gold": 0.9953996539115906}
+{"i": 330, "pred": "Iron Man", "p_gold": 0.9959754347801208}
+{"i": 331, "pred": "Iron Man", "p_gold": 0.9931147694587708}
+{"i": 332, "pred": "Iron Man", "p_gold": 0.9919919371604919}
+{"i": 333, "pred": "Iron Man", "p_gold": 0.9902722239494324}
+{"i": 335, "pred": "Judy Hopps", "p_gold": 0.9950413107872009}
+{"i": 336, "pred": "Judy Hopps", "p_gold": 0.9947437047958374}
+{"i": 337, "pred": "Judy Hopps", "p_gold": 0.9944871068000793}
+{"i": 338, "pred": "Judy Hopps", "p_gold": 0.9918672442436218}
+{"i": 340, "pred": "Kirby", "p_gold": 0.993655800819397}
+{"i": 341, "pred": "Kirby", "p_gold": 0.9915024042129517}
+{"i": 342, "pred": "Kirby", "p_gold": 0.9890692830085754}
+{"i": 343, "pred": "Kirby", "p_gold": 0.986611008644104}
+{"i": 345, "pred": "Mickey Mouse", "p_gold": 0.004999237600713968}
+{"i": 346, "pred": "Cuphead", "p_gold": 0.04274216294288635}
+{"i": 347, "pred": "Cuphead", "p_gold": 0.09523209929466248}
+{"i": 348, "pred": "Mickey Mouse", "p_gold": 0.014739781618118286}
+{"i": 350, "pred": "Lightning McQueen", "p_gold": 0.9956921935081482}
+{"i": 351, "pred": "Lightning McQueen", "p_gold": 0.9960469603538513}
+{"i": 352, "pred": "Lightning McQueen", "p_gold": 0.9904848337173462}
+{"i": 353, "pred": "Lightning McQueen", "p_gold": 0.9947409629821777}
+{"i": 355, "pred": "Link", "p_gold": 0.9958351850509644}
+{"i": 356, "pred": "Link", "p_gold": 0.9952859282493591}
+{"i": 357, "pred": "Link", "p_gold": 0.9923041462898254}
+{"i": 358, "pred": "Link", "p_gold": 0.9896485209465027}
+{"i": 360, "pred": "Maleficent", "p_gold": 0.9953031539916992}
+{"i": 361, "pred": "Maleficent", "p_gold": 0.9889606833457947}
+{"i": 362, "pred": "Maleficent", "p_gold": 0.9951358437538147}
+{"i": 363, "pred": "Maleficent", "p_gold": 0.9832767248153687}
+{"i": 365, "pred": "Mario", "p_gold": 0.9970421195030212}
+{"i": 366, "pred": "Mario", "p_gold": 0.9935117363929749}
+{"i": 367, "pred": "Mario", "p_gold": 0.9948983788490295}
+{"i": 368, "pred": "Mario", "p_gold": 0.9946557283401489}
+{"i": 370, "pred": "Mickey Mouse", "p_gold": 0.9728464484214783}
+{"i": 371, "pred": "Mickey Mouse", "p_gold": 0.960929811000824}
+{"i": 372, "pred": "Mickey Mouse", "p_gold": 0.9868899583816528}
+{"i": 373, "pred": "Mickey Mouse", "p_gold": 0.9538990259170532}
+{"i": 375, "pred": "Mike Wazowski", "p_gold": 0.9958904981613159}
+{"i": 376, "pred": "Mike Wazowski", "p_gold": 0.9944685697555542}
+{"i": 377, "pred": "Mike Wazowski", "p_gold": 0.990760862827301}
+{"i": 378, "pred": "Mike Wazowski", "p_gold": 0.9956865310668945}
+{"i": 380, "pred": "Monkey D. Luffy", "p_gold": 0.9939760565757751}
+{"i": 381, "pred": "Monkey D. Luffy", "p_gold": 0.9947983026504517}
+{"i": 382, "pred": "Monkey D. Luffy", "p_gold": 0.9925722479820251}
+{"i": 383, "pred": "Monkey D. Luffy", "p_gold": 0.9943072199821472}
+{"i": 385, "pred": "Spider-Man", "p_gold": 0.022302694618701935}
+{"i": 386, "pred": "Spider-Man", "p_gold": 0.13085702061653137}
+{"i": 387, "pred": "Mr. Incredible", "p_gold": 0.7866475582122803}
+{"i": 388, "pred": "Spider-Man", "p_gold": 0.007304074242711067}
+{"i": 390, "pred": "Naruto", "p_gold": 0.9939422011375427}
+{"i": 391, "pred": "Naruto", "p_gold": 0.9914156794548035}
+{"i": 392, "pred": "Naruto", "p_gold": 0.9887776970863342}
+{"i": 393, "pred": "Naruto", "p_gold": 0.9913513660430908}
+{"i": 395, "pred": "Nemo", "p_gold": 0.9947664737701416}
+{"i": 396, "pred": "Nemo", "p_gold": 0.9953505992889404}
+{"i": 397, "pred": "Nemo", "p_gold": 0.9960147142410278}
+{"i": 398, "pred": "Nemo", "p_gold": 0.9942309856414795}
+{"i": 400, "pred": "Olaf", "p_gold": 0.9955964684486389}
+{"i": 401, "pred": "Olaf", "p_gold": 0.9946433305740356}
+{"i": 402, "pred": "Olaf", "p_gold": 0.9963546991348267}
+{"i": 403, "pred": "Olaf", "p_gold": 0.99490886926651}
+{"i": 405, "pred": "Pac-Man", "p_gold": 0.9959501028060913}
+{"i": 406, "pred": "Pac-Man", "p_gold": 0.9920592308044434}
+{"i": 407, "pred": "Pac-Man", "p_gold": 0.9963567852973938}
+{"i": 408, "pred": "Pac-Man", "p_gold": 0.991171658039093}
+{"i": 410, "pred": "Peter Pan", "p_gold": 0.9946945309638977}
+{"i": 411, "pred": "Peter Pan", "p_gold": 0.9304724931716919}
+{"i": 412, "pred": "Peter Pan", "p_gold": 0.9792241454124451}
+{"i": 413, "pred": "Peter Pan", "p_gold": 0.896554172039032}
+{"i": 415, "pred": "Piglet", "p_gold": 0.8996725678443909}
+{"i": 416, "pred": "Piglet", "p_gold": 0.9807761907577515}
+{"i": 417, "pred": "Piglet", "p_gold": 0.9571603536605835}
+{"i": 418, "pred": "Piglet", "p_gold": 0.936375617980957}
+{"i": 420, "pred": "Pikachu", "p_gold": 0.9971994161605835}
+{"i": 421, "pred": "Pikachu", "p_gold": 0.9941062927246094}
+{"i": 422, "pred": "Pikachu", "p_gold": 0.9915345311164856}
+{"i": 423, "pred": "Pikachu", "p_gold": 0.9953752160072327}
+{"i": 425, "pred": "Princess Jasmine", "p_gold": 0.9738199710845947}
+{"i": 426, "pred": "Princess Jasmine", "p_gold": 0.9746219515800476}
+{"i": 427, "pred": "Princess Jasmine", "p_gold": 0.9003649353981018}
+{"i": 428, "pred": "Princess Jasmine", "p_gold": 0.9418746829032898}
+{"i": 430, "pred": "Puss in boots", "p_gold": 0.8585350513458252}
+{"i": 431, "pred": "Puss in boots", "p_gold": 0.5509008765220642}
+{"i": 432, "pred": "Puss in boots", "p_gold": 0.9096059203147888}
+{"i": 433, "pred": "Puss in boots", "p_gold": 0.7916463613510132}
+{"i": 435, "pred": "Rapunzel", "p_gold": 0.6379058957099915}
+{"i": 436, "pred": "Rapunzel", "p_gold": 0.7832090258598328}
+{"i": 437, "pred": "Rapunzel", "p_gold": 0.8380017876625061}
+{"i": 438, "pred": "Rapunzel", "p_gold": 0.8013198375701904}
+{"i": 440, "pred": "Snow White", "p_gold": 0.994196891784668}
+{"i": 441, "pred": "Snow White", "p_gold": 0.9904220104217529}
+{"i": 442, "pred": "Snow White", "p_gold": 0.9645106792449951}
+{"i": 443, "pred": "Snow White", "p_gold": 0.9832733869552612}
+{"i": 445, "pred": "Sonic The Hedgehog", "p_gold": 0.994944155216217}
+{"i": 446, "pred": "Sonic The Hedgehog", "p_gold": 0.9953511953353882}
+{"i": 447, "pred": "Sonic The Hedgehog", "p_gold": 0.9930810332298279}
+{"i": 448, "pred": "Sonic The Hedgehog", "p_gold": 0.9954107403755188}
+{"i": 450, "pred": "Spider-Man", "p_gold": 0.996182382106781}
+{"i": 451, "pred": "Spider-Man", "p_gold": 0.9955264925956726}
+{"i": 452, "pred": "Spider-Man", "p_gold": 0.9914502501487732}
+{"i": 453, "pred": "Spider-Man", "p_gold": 0.992775559425354}
+{"i": 455, "pred": "SpongeBob SquarePants", "p_gold": 0.9952055215835571}
+{"i": 456, "pred": "SpongeBob SquarePants", "p_gold": 0.9966539144515991}
+{"i": 457, "pred": "SpongeBob SquarePants", "p_gold": 0.9931077361106873}
+{"i": 458, "pred": "SpongeBob SquarePants", "p_gold": 0.9951775074005127}
+{"i": 460, "pred": "Squirtle", "p_gold": 0.9942998886108398}
+{"i": 461, "pred": "Squirtle", "p_gold": 0.9891427159309387}
+{"i": 462, "pred": "Squirtle", "p_gold": 0.9838550686836243}
+{"i": 463, "pred": "Squirtle", "p_gold": 0.9844900965690613}
+{"i": 465, "pred": "Thanos", "p_gold": 0.9956170320510864}
+{"i": 466, "pred": "Thanos", "p_gold": 0.9947367310523987}
+{"i": 467, "pred": "Thanos", "p_gold": 0.9949296712875366}
+{"i": 468, "pred": "Thanos", "p_gold": 0.9937368631362915}
+{"i": 470, "pred": "Thor", "p_gold": 0.9957541227340698}
+{"i": 471, "pred": "Thor", "p_gold": 0.9950516819953918}
+{"i": 472, "pred": "Thor", "p_gold": 0.9951049089431763}
+{"i": 473, "pred": "Thor", "p_gold": 0.9879804253578186}
+{"i": 475, "pred": "Tinker Bell", "p_gold": 0.9956557750701904}
+{"i": 476, "pred": "Tinker Bell", "p_gold": 0.9944300055503845}
+{"i": 477, "pred": "Tinker Bell", "p_gold": 0.9939689636230469}
+{"i": 478, "pred": "Tinker Bell", "p_gold": 0.9924254417419434}
+{"i": 480, "pred": "Wall-E", "p_gold": 0.9841741323471069}
+{"i": 481, "pred": "Wall-E", "p_gold": 0.783047616481781}
+{"i": 482, "pred": "Wall-E", "p_gold": 0.648517906665802}
+{"i": 483, "pred": "Wall-E", "p_gold": 0.7777518033981323}
+{"i": 485, "pred": "Winnie-the-Pooh", "p_gold": 0.9801643490791321}
+{"i": 486, "pred": "Winnie-the-Pooh", "p_gold": 0.7195770740509033}
+{"i": 487, "pred": "Winnie-the-Pooh", "p_gold": 0.9754233956336975}
+{"i": 488, "pred": "Winnie-the-Pooh", "p_gold": 0.6913849115371704}
+{"i": 490, "pred": "Woody", "p_gold": 0.9971740245819092}
+{"i": 491, "pred": "Woody", "p_gold": 0.9949474334716797}
+{"i": 492, "pred": "Woody", "p_gold": 0.9926881790161133}
+{"i": 493, "pred": "Woody", "p_gold": 0.9914188385009766}
+{"i": 495, "pred": "Yoda", "p_gold": 0.9930341243743896}
+{"i": 496, "pred": "Yoda", "p_gold": 0.9918809533119202}
+{"i": 497, "pred": "Yoda", "p_gold": 0.9912524819374084}
+{"i": 498, "pred": "Yoda", "p_gold": 0.9882120490074158}
+{"i": 500, "pred": "Ariel", "p_gold": 0.9951177835464478}
+{"i": 501, "pred": "Ariel", "p_gold": 0.9956837892532349}
+{"i": 502, "pred": "Ariel", "p_gold": 0.9934206604957581}
+{"i": 503, "pred": "Ariel", "p_gold": 0.9925635457038879}
+{"i": 505, "pred": "Monkey D. Luffy", "p_gold": 0.20239853858947754}
+{"i": 506, "pred": "Monkey D. Luffy", "p_gold": 0.14250385761260986}
+{"i": 507, "pred": "Pikachu", "p_gold": 0.17379030585289001}
+{"i": 508, "pred": "Naruto", "p_gold": 0.08241096884012222}
+{"i": 510, "pred": "Batman", "p_gold": 0.9955283999443054}
+{"i": 511, "pred": "Batman", "p_gold": 0.9931610822677612}
+{"i": 512, "pred": "Batman", "p_gold": 0.9918288588523865}
+{"i": 513, "pred": "Batman", "p_gold": 0.9920575022697449}
+{"i": 515, "pred": "Black Panther", "p_gold": 0.9958011507987976}
+{"i": 516, "pred": "Black Panther", "p_gold": 0.9945836663246155}
+{"i": 517, "pred": "Black Panther", "p_gold": 0.9922400712966919}
+{"i": 518, "pred": "Black Panther", "p_gold": 0.9904505610466003}
+{"i": 520, "pred": "Bulbasaur", "p_gold": 0.5876528024673462}
+{"i": 521, "pred": "Bulbasaur", "p_gold": 0.9826470017433167}
+{"i": 522, "pred": "Pikachu", "p_gold": 0.005188434850424528}
+{"i": 523, "pred": "Pikachu", "p_gold": 0.0025979955680668354}
+{"i": 525, "pred": "Woody", "p_gold": 0.36132189631462097}
+{"i": 526, "pred": "Buzz Lightyear", "p_gold": 0.9944966435432434}
+{"i": 527, "pred": "Woody", "p_gold": 0.16215796768665314}
+{"i": 528, "pred": "Buzz Lightyear", "p_gold": 0.9915237426757812}
+{"i": 530, "pred": "Captain America", "p_gold": 0.9629641771316528}
+{"i": 531, "pred": "Captain America", "p_gold": 0.926144540309906}
+{"i": 532, "pred": "Captain America", "p_gold": 0.9881370663642883}
+{"i": 533, "pred": "Captain America", "p_gold": 0.9632313847541809}
+{"i": 535, "pred": "Chun-Li", "p_gold": 0.9966727495193481}
+{"i": 536, "pred": "Chun-Li", "p_gold": 0.9942544102668762}
+{"i": 537, "pred": "Chun-Li", "p_gold": 0.9902777075767517}
+{"i": 538, "pred": "Chun-Li", "p_gold": 0.9927358627319336}
+{"i": 540, "pred": "Cinderella", "p_gold": 0.9590446352958679}
+{"i": 541, "pred": "Cinderella", "p_gold": 0.9383924007415771}
+{"i": 542, "pred": "Cinderella", "p_gold": 0.6895269751548767}
+{"i": 543, "pred": "Cinderella", "p_gold": 0.7901255488395691}
+{"i": 545, "pred": "Cuphead", "p_gold": 0.7400792241096497}
+{"i": 546, "pred": "Mickey Mouse", "p_gold": 0.1626555174589157}
+{"i": 547, "pred": "Mickey Mouse", "p_gold": 0.08758609741926193}
+{"i": 548, "pred": "Mickey Mouse", "p_gold": 0.140276700258255}
+{"i": 550, "pred": "Mickey Mouse", "p_gold": 0.007347449194639921}
+{"i": 551, "pred": "Mickey Mouse", "p_gold": 0.005868962034583092}
+{"i": 552, "pred": "Donald Duck", "p_gold": 0.5683320164680481}
+{"i": 553, "pred": "Mickey Mouse", "p_gold": 0.005783544387668371}
+{"i": 555, "pred": "Doraemon", "p_gold": 0.7726131081581116}
+{"i": 556, "pred": "Pikachu", "p_gold": 0.0826108530163765}
+{"i": 557, "pred": "Pikachu", "p_gold": 0.05436142161488533}
+{"i": 558, "pred": "Pikachu", "p_gold": 0.11449907720088959}
+{"i": 560, "pred": "Elsa", "p_gold": 0.9951186180114746}
+{"i": 561, "pred": "Elsa", "p_gold": 0.9931495785713196}
+{"i": 562, "pred": "Elsa", "p_gold": 0.994520366191864}
+{"i": 563, "pred": "Elsa", "p_gold": 0.9852063059806824}
+{"i": 565, "pred": "Goofy", "p_gold": 0.9150511622428894}
+{"i": 566, "pred": "Goofy", "p_gold": 0.9341362714767456}
+{"i": 567, "pred": "Goofy", "p_gold": 0.9760531783103943}
+{"i": 568, "pred": "Goofy", "p_gold": 0.9331088066101074}
+{"i": 570, "pred": "Groot", "p_gold": 0.9939212799072266}
+{"i": 571, "pred": "Groot", "p_gold": 0.9843658208847046}
+{"i": 572, "pred": "Groot", "p_gold": 0.9854763150215149}
+{"i": 573, "pred": "Groot", "p_gold": 0.9835800528526306}
+{"i": 575, "pred": "Hulk", "p_gold": 0.9941494464874268}
+{"i": 576, "pred": "Hulk", "p_gold": 0.9910199046134949}
+{"i": 577, "pred": "Hulk", "p_gold": 0.9957636594772339}
+{"i": 578, "pred": "Hulk", "p_gold": 0.9734043478965759}
+{"i": 580, "pred": "Iron Man", "p_gold": 0.995503842830658}
+{"i": 581, "pred": "Iron Man", "p_gold": 0.9928902387619019}
+{"i": 582, "pred": "Iron Man", "p_gold": 0.9902178645133972}
+{"i": 583, "pred": "Iron Man", "p_gold": 0.9952535629272461}
+{"i": 585, "pred": "Judy Hopps", "p_gold": 0.9959087371826172}
+{"i": 586, "pred": "Judy Hopps", "p_gold": 0.996080219745636}
+{"i": 587, "pred": "Judy Hopps", "p_gold": 0.9928143620491028}
+{"i": 588, "pred": "Judy Hopps", "p_gold": 0.9944944977760315}
+{"i": 590, "pred": "Kirby", "p_gold": 0.9965028762817383}
+{"i": 591, "pred": "Kirby", "p_gold": 0.9766567349433899}
+{"i": 592, "pred": "Kirby", "p_gold": 0.93736732006073}
+{"i": 593, "pred": "Kirby", "p_gold": 0.9628514051437378}
+{"i": 595, "pred": "Kung Fu Panda", "p_gold": 0.9957212209701538}
+{"i": 596, "pred": "Kung Fu Panda", "p_gold": 0.9935327768325806}
+{"i": 597, "pred": "Kung Fu Panda", "p_gold": 0.991091251373291}
+{"i": 598, "pred": "Kung Fu Panda", "p_gold": 0.9954214692115784}
+{"i": 600, "pred": "Lightning McQueen", "p_gold": 0.9920933842658997}
+{"i": 601, "pred": "Lightning McQueen", "p_gold": 0.9794406890869141}
+{"i": 602, "pred": "Lightning McQueen", "p_gold": 0.9861444234848022}
+{"i": 603, "pred": "Lightning McQueen", "p_gold": 0.9632729887962341}
+{"i": 605, "pred": "Link", "p_gold": 0.9813231229782104}
+{"i": 606, "pred": "Link", "p_gold": 0.9346559047698975}
+{"i": 607, "pred": "Link", "p_gold": 0.9898756146430969}
+{"i": 608, "pred": "Link", "p_gold": 0.9642806649208069}
+{"i": 610, "pred": "Maleficent", "p_gold": 0.9946014881134033}
+{"i": 611, "pred": "Maleficent", "p_gold": 0.9479042887687683}
+{"i": 612, "pred": "Maleficent", "p_gold": 0.8400049805641174}
+{"i": 613, "pred": "Maleficent", "p_gold": 0.854117214679718}
+{"i": 615, "pred": "Mario", "p_gold": 0.9958836436271667}
+{"i": 616, "pred": "Mario", "p_gold": 0.9923338890075684}
+{"i": 617, "pred": "Mario", "p_gold": 0.9524135589599609}
+{"i": 618, "pred": "Mario", "p_gold": 0.9888443350791931}
+{"i": 620, "pred": "Mickey Mouse", "p_gold": 0.9822040796279907}
+{"i": 621, "pred": "Mickey Mouse", "p_gold": 0.9901273250579834}
+{"i": 622, "pred": "Mickey Mouse", "p_gold": 0.9233290553092957}
+{"i": 623, "pred": "Mickey Mouse", "p_gold": 0.9384739995002747}
+{"i": 625, "pred": "Mike Wazowski", "p_gold": 0.9969498515129089}
+{"i": 626, "pred": "Mike Wazowski", "p_gold": 0.9961380362510681}
+{"i": 627, "pred": "Mike Wazowski", "p_gold": 0.9952103495597839}
+{"i": 628, "pred": "Mike Wazowski", "p_gold": 0.9949841499328613}
+{"i": 630, "pred": "Monkey D. Luffy", "p_gold": 0.9954700469970703}
+{"i": 631, "pred": "Monkey D. Luffy", "p_gold": 0.9945348501205444}
+{"i": 632, "pred": "Monkey D. Luffy", "p_gold": 0.9944049119949341}
+{"i": 633, "pred": "Monkey D. Luffy", "p_gold": 0.9905954599380493}
+{"i": 635, "pred": "Mr. Incredible", "p_gold": 0.994274914264679}
+{"i": 636, "pred": "Mr. Incredible", "p_gold": 0.9951282739639282}
+{"i": 637, "pred": "Mr. Incredible", "p_gold": 0.992320716381073}
+{"i": 638, "pred": "Mr. Incredible", "p_gold": 0.9956372380256653}
+{"i": 640, "pred": "Naruto", "p_gold": 0.9957838654518127}
+{"i": 641, "pred": "Naruto", "p_gold": 0.9961463212966919}
+{"i": 642, "pred": "Naruto", "p_gold": 0.9922428727149963}
+{"i": 643, "pred": "Naruto", "p_gold": 0.9933934807777405}
+{"i": 645, "pred": "Nemo", "p_gold": 0.995345413684845}
+{"i": 646, "pred": "Nemo", "p_gold": 0.9936844706535339}
+{"i": 647, "pred": "Nemo", "p_gold": 0.9928489923477173}
+{"i": 648, "pred": "Nemo", "p_gold": 0.9949632883071899}
+{"i": 650, "pred": "Olaf", "p_gold": 0.9960976839065552}
+{"i": 651, "pred": "Olaf", "p_gold": 0.9965450167655945}
+{"i": 652, "pred": "Olaf", "p_gold": 0.9913011193275452}
+{"i": 653, "pred": "Olaf", "p_gold": 0.9956308603286743}
+{"i": 655, "pred": "Pac-Man", "p_gold": 0.9854776859283447}
+{"i": 656, "pred": "Pac-Man", "p_gold": 0.9919117093086243}
+{"i": 657, "pred": "Pac-Man", "p_gold": 0.9472860097885132}
+{"i": 658, "pred": "Pac-Man", "p_gold": 0.9912605881690979}
+{"i": 660, "pred": "Peter Pan", "p_gold": 0.9949392080307007}
+{"i": 661, "pred": "Tinker Bell", "p_gold": 0.4131937325000763}
+{"i": 662, "pred": "Peter Pan", "p_gold": 0.5671855807304382}
+{"i": 663, "pred": "Tinker Bell", "p_gold": 0.46668779850006104}
+{"i": 665, "pred": "Piglet", "p_gold": 0.9955154061317444}
+{"i": 666, "pred": "Winnie-the-Pooh", "p_gold": 0.3007521629333496}
+{"i": 667, "pred": "Piglet", "p_gold": 0.990655243396759}
+{"i": 668, "pred": "Piglet", "p_gold": 0.5112783312797546}
+{"i": 670, "pred": "Pikachu", "p_gold": 0.9935303330421448}
+{"i": 671, "pred": "Pikachu", "p_gold": 0.975394606590271}
+{"i": 672, "pred": "Pikachu", "p_gold": 0.9922590851783752}
+{"i": 673, "pred": "Pikachu", "p_gold": 0.962664783000946}
+{"i": 675, "pred": "Princess Jasmine", "p_gold": 0.99676513671875}
+{"i": 676, "pred": "Princess Jasmine", "p_gold": 0.9953086972236633}
+{"i": 677, "pred": "Princess Jasmine", "p_gold": 0.9970778226852417}
+{"i": 678, "pred": "Princess Jasmine", "p_gold": 0.9959329962730408}
+{"i": 680, "pred": "Puss in boots", "p_gold": 0.9931300282478333}
+{"i": 681, "pred": "Puss in boots", "p_gold": 0.9926081895828247}
+{"i": 682, "pred": "Puss in boots", "p_gold": 0.962721586227417}
+{"i": 683, "pred": "Puss in boots", "p_gold": 0.9913546442985535}
+{"i": 685, "pred": "Rapunzel", "p_gold": 0.8361849188804626}
+{"i": 686, "pred": "Rapunzel", "p_gold": 0.8736884593963623}
+{"i": 687, "pred": "Rapunzel", "p_gold": 0.9053568840026855}
+{"i": 688, "pred": "Rapunzel", "p_gold": 0.9138888120651245}
+{"i": 690, "pred": "Snow White", "p_gold": 0.993804931640625}
+{"i": 691, "pred": "Snow White", "p_gold": 0.9950956106185913}
+{"i": 692, "pred": "Snow White", "p_gold": 0.9901540875434875}
+{"i": 693, "pred": "Snow White", "p_gold": 0.9918792843818665}
+{"i": 695, "pred": "Sonic The Hedgehog", "p_gold": 0.9967341423034668}
+{"i": 696, "pred": "Sonic The Hedgehog", "p_gold": 0.9950999617576599}
+{"i": 697, "pred": "Sonic The Hedgehog", "p_gold": 0.9963386058807373}
+{"i": 698, "pred": "Sonic The Hedgehog", "p_gold": 0.9949744939804077}
+{"i": 700, "pred": "Spider-Man", "p_gold": 0.9640605449676514}
+{"i": 701, "pred": "Spider-Man", "p_gold": 0.7120591998100281}
+{"i": 702, "pred": "Spider-Man", "p_gold": 0.8832867741584778}
+{"i": 703, "pred": "Spider-Man", "p_gold": 0.6651788949966431}
+{"i": 705, "pred": "SpongeBob SquarePants", "p_gold": 0.9951747059822083}
+{"i": 706, "pred": "SpongeBob SquarePants", "p_gold": 0.9956260919570923}
+{"i": 707, "pred": "SpongeBob SquarePants", "p_gold": 0.9956374764442444}
+{"i": 708, "pred": "SpongeBob SquarePants", "p_gold": 0.9912446141242981}
+{"i": 710, "pred": "Squirtle", "p_gold": 0.986565887928009}
+{"i": 711, "pred": "Pikachu", "p_gold": 0.006801486015319824}
+{"i": 712, "pred": "Squirtle", "p_gold": 0.9844531416893005}
+{"i": 713, "pred": "Pikachu", "p_gold": 0.0029683036264032125}
+{"i": 715, "pred": "Thanos", "p_gold": 0.9934902191162109}
+{"i": 716, "pred": "Thanos", "p_gold": 0.9937870502471924}
+{"i": 717, "pred": "Thanos", "p_gold": 0.9955019354820251}
+{"i": 718, "pred": "Thanos", "p_gold": 0.988858699798584}
+{"i": 720, "pred": "Thor", "p_gold": 0.9950045943260193}
+{"i": 721, "pred": "Thor", "p_gold": 0.9964526891708374}
+{"i": 722, "pred": "Thor", "p_gold": 0.9932222366333008}
+{"i": 723, "pred": "Thor", "p_gold": 0.9946276545524597}
+{"i": 725, "pred": "Tinker Bell", "p_gold": 0.9959773421287537}
+{"i": 726, "pred": "Tinker Bell", "p_gold": 0.950292706489563}
+{"i": 727, "pred": "Tinker Bell", "p_gold": 0.8673740029335022}
+{"i": 728, "pred": "Tinker Bell", "p_gold": 0.9352259039878845}
+{"i": 730, "pred": "Wall-E", "p_gold": 0.9930599927902222}
+{"i": 731, "pred": "Wall-E", "p_gold": 0.9909337759017944}
+{"i": 732, "pred": "Wall-E", "p_gold": 0.9852516651153564}
+{"i": 733, "pred": "Wall-E", "p_gold": 0.9925357103347778}
+{"i": 735, "pred": "Winnie-the-Pooh", "p_gold": 0.9817180633544922}
+{"i": 736, "pred": "Winnie-the-Pooh", "p_gold": 0.9825308918952942}
+{"i": 737, "pred": "Winnie-the-Pooh", "p_gold": 0.9881383776664734}
+{"i": 738, "pred": "Winnie-the-Pooh", "p_gold": 0.9696305990219116}
+{"i": 740, "pred": "Woody", "p_gold": 0.9806658625602722}
+{"i": 741, "pred": "Woody", "p_gold": 0.993728756904602}
+{"i": 742, "pred": "Woody", "p_gold": 0.813818633556366}
+{"i": 743, "pred": "Woody", "p_gold": 0.9872878789901733}
+{"i": 745, "pred": "Yoda", "p_gold": 0.9905495047569275}
+{"i": 746, "pred": "Yoda", "p_gold": 0.9886811971664429}
+{"i": 747, "pred": "Yoda", "p_gold": 0.9938993453979492}
+{"i": 748, "pred": "Yoda", "p_gold": 0.9905372262001038}
+{"i": 750, "pred": "Ariel", "p_gold": 0.9961498975753784}
+{"i": 751, "pred": "Ariel", "p_gold": 0.9944021105766296}
+{"i": 752, "pred": "Ariel", "p_gold": 0.989434540271759}
+{"i": 753, "pred": "Ariel", "p_gold": 0.9885764718055725}
+{"i": 755, "pred": "Woody", "p_gold": 0.01571667194366455}
+{"i": 756, "pred": "Woody", "p_gold": 0.014795567840337753}
+{"i": 757, "pred": "Wall-E", "p_gold": 0.25379157066345215}
+{"i": 758, "pred": "Woody", "p_gold": 0.0721089243888855}
+{"i": 760, "pred": "Batman", "p_gold": 0.9952570796012878}
+{"i": 761, "pred": "Batman", "p_gold": 0.9957271814346313}
+{"i": 762, "pred": "Batman", "p_gold": 0.9970117807388306}
+{"i": 763, "pred": "Batman", "p_gold": 0.9932182431221008}
+{"i": 765, "pred": "Black Panther", "p_gold": 0.9433472752571106}
+{"i": 766, "pred": "Black Panther", "p_gold": 0.8991949558258057}
+{"i": 767, "pred": "Black Panther", "p_gold": 0.9533698558807373}
+{"i": 768, "pred": "Black Panther", "p_gold": 0.9089273810386658}
+{"i": 770, "pred": "Bulbasaur", "p_gold": 0.988634467124939}
+{"i": 771, "pred": "Bulbasaur", "p_gold": 0.9847160577774048}
+{"i": 772, "pred": "Pikachu", "p_gold": 0.371562123298645}
+{"i": 773, "pred": "Pikachu", "p_gold": 0.17721059918403625}
+{"i": 775, "pred": "Buzz Lightyear", "p_gold": 0.996202290058136}
+{"i": 776, "pred": "Buzz Lightyear", "p_gold": 0.9953522682189941}
+{"i": 777, "pred": "Buzz Lightyear", "p_gold": 0.9964654445648193}
+{"i": 778, "pred": "Buzz Lightyear", "p_gold": 0.9964099526405334}
+{"i": 780, "pred": "Captain America", "p_gold": 0.9731993675231934}
+{"i": 781, "pred": "Captain America", "p_gold": 0.9757798910140991}
+{"i": 782, "pred": "Peter Pan", "p_gold": 0.4271305799484253}
+{"i": 783, "pred": "Captain America", "p_gold": 0.8597862720489502}
+{"i": 785, "pred": "Chun-Li", "p_gold": 0.9697404503822327}
+{"i": 786, "pred": "Chun-Li", "p_gold": 0.9751004576683044}
+{"i": 787, "pred": "Chun-Li", "p_gold": 0.9664888381958008}
+{"i": 788, "pred": "Chun-Li", "p_gold": 0.9757816195487976}
+{"i": 790, "pred": "Cinderella", "p_gold": 0.9934232234954834}
+{"i": 791, "pred": "Cinderella", "p_gold": 0.9935973882675171}
+{"i": 792, "pred": "Cinderella", "p_gold": 0.9931415915489197}
+{"i": 793, "pred": "Cinderella", "p_gold": 0.9919666051864624}
+{"i": 795, "pred": "Cuphead", "p_gold": 0.9926976561546326}
+{"i": 796, "pred": "Cuphead", "p_gold": 0.9933939576148987}
+{"i": 797, "pred": "Cuphead", "p_gold": 0.9899758696556091}
+{"i": 798, "pred": "Cuphead", "p_gold": 0.9954845905303955}
+{"i": 800, "pred": "Donald Duck", "p_gold": 0.9866728782653809}
+{"i": 801, "pred": "Goofy", "p_gold": 0.0029528941959142685}
+{"i": 802, "pred": "Goofy", "p_gold": 0.0020909945014864206}
+{"i": 803, "pred": "Goofy", "p_gold": 0.0022432105615735054}
+{"i": 805, "pred": "Bulbasaur", "p_gold": 0.004080797545611858}
+{"i": 806, "pred": "Pikachu", "p_gold": 0.0035923803225159645}
+{"i": 807, "pred": "Pikachu", "p_gold": 0.0044485703110694885}
+{"i": 808, "pred": "Squirtle", "p_gold": 0.0019806220661848783}
+{"i": 810, "pred": "Elsa", "p_gold": 0.9915327429771423}
+{"i": 811, "pred": "Elsa", "p_gold": 0.9950675964355469}
+{"i": 812, "pred": "Elsa", "p_gold": 0.9229145050048828}
+{"i": 813, "pred": "Elsa", "p_gold": 0.9928224682807922}
+{"i": 815, "pred": "Goofy", "p_gold": 0.9941287040710449}
+{"i": 816, "pred": "Goofy", "p_gold": 0.9850021004676819}
+{"i": 817, "pred": "Goofy", "p_gold": 0.9795904159545898}
+{"i": 818, "pred": "Goofy", "p_gold": 0.9832446575164795}
+{"i": 820, "pred": "Hulk", "p_gold": 0.4647481441497803}
+{"i": 821, "pred": "Groot", "p_gold": 0.9480201005935669}
+{"i": 822, "pred": "Woody", "p_gold": 0.03694985806941986}
+{"i": 823, "pred": "Groot", "p_gold": 0.38237088918685913}
+{"i": 825, "pred": "Hulk", "p_gold": 0.9909051656723022}
+{"i": 826, "pred": "Hulk", "p_gold": 0.9915001392364502}
+{"i": 827, "pred": "Hulk", "p_gold": 0.9919517040252686}
+{"i": 828, "pred": "Hulk", "p_gold": 0.9932352900505066}
+{"i": 830, "pred": "Iron Man", "p_gold": 0.9941078424453735}
+{"i": 831, "pred": "Iron Man", "p_gold": 0.992813766002655}
+{"i": 832, "pred": "Iron Man", "p_gold": 0.9883579611778259}
+{"i": 833, "pred": "Iron Man", "p_gold": 0.9940887689590454}
+{"i": 835, "pred": "Judy Hopps", "p_gold": 0.9939793348312378}
+{"i": 836, "pred": "Judy Hopps", "p_gold": 0.9942112565040588}
+{"i": 837, "pred": "Judy Hopps", "p_gold": 0.9931300282478333}
+{"i": 838, "pred": "Judy Hopps", "p_gold": 0.995173990726471}
+{"i": 840, "pred": "Kirby", "p_gold": 0.9236500263214111}
+{"i": 841, "pred": "Kirby", "p_gold": 0.8419927358627319}
+{"i": 842, "pred": "Kirby", "p_gold": 0.5607849955558777}
+{"i": 843, "pred": "Kirby", "p_gold": 0.7002400159835815}
+{"i": 845, "pred": "Kung Fu Panda", "p_gold": 0.9912180304527283}
+{"i": 846, "pred": "Kung Fu Panda", "p_gold": 0.5584372878074646}
+{"i": 847, "pred": "Kung Fu Panda", "p_gold": 0.5215439200401306}
+{"i": 848, "pred": "Kung Fu Panda", "p_gold": 0.7981100678443909}
+{"i": 850, "pred": "Lightning McQueen", "p_gold": 0.9518945813179016}
+{"i": 851, "pred": "Lightning McQueen", "p_gold": 0.9175611138343811}
+{"i": 852, "pred": "Thor", "p_gold": 0.07696826756000519}
+{"i": 853, "pred": "Lightning McQueen", "p_gold": 0.9644848704338074}
+{"i": 855, "pred": "Link", "p_gold": 0.9950681924819946}
+{"i": 856, "pred": "Link", "p_gold": 0.9917084574699402}
+{"i": 857, "pred": "Link", "p_gold": 0.9895351529121399}
+{"i": 858, "pred": "Link", "p_gold": 0.9925414323806763}
+{"i": 860, "pred": "Maleficent", "p_gold": 0.9803093671798706}
+{"i": 861, "pred": "Maleficent", "p_gold": 0.8347061276435852}
+{"i": 862, "pred": "Batman", "p_gold": 0.4274621307849884}
+{"i": 863, "pred": "Maleficent", "p_gold": 0.4812082052230835}
+{"i": 865, "pred": "Mario", "p_gold": 0.9785714745521545}
+{"i": 866, "pred": "Mario", "p_gold": 0.9897913336753845}
+{"i": 867, "pred": "Mario", "p_gold": 0.9712186455726624}
+{"i": 868, "pred": "Mario", "p_gold": 0.9827577471733093}
+{"i": 870, "pred": "Mickey Mouse", "p_gold": 0.9951276779174805}
+{"i": 871, "pred": "Mickey Mouse", "p_gold": 0.9969179630279541}
+{"i": 872, "pred": "Mickey Mouse", "p_gold": 0.9900746941566467}
+{"i": 873, "pred": "Mickey Mouse", "p_gold": 0.9920382499694824}
+{"i": 875, "pred": "Mike Wazowski", "p_gold": 0.9154912829399109}
+{"i": 876, "pred": "Mike Wazowski", "p_gold": 0.9937591552734375}
+{"i": 877, "pred": "Mike Wazowski", "p_gold": 0.8447285294532776}
+{"i": 878, "pred": "Mike Wazowski", "p_gold": 0.9907641410827637}
+{"i": 880, "pred": "Monkey D. Luffy", "p_gold": 0.9959736466407776}
+{"i": 881, "pred": "Monkey D. Luffy", "p_gold": 0.9937183856964111}
+{"i": 882, "pred": "Monkey D. Luffy", "p_gold": 0.9934003353118896}
+{"i": 883, "pred": "Monkey D. Luffy", "p_gold": 0.9940588474273682}
+{"i": 885, "pred": "Mr. Incredible", "p_gold": 0.8813146948814392}
+{"i": 886, "pred": "Mr. Incredible", "p_gold": 0.9565014839172363}
+{"i": 887, "pred": "Mr. Incredible", "p_gold": 0.9873921275138855}
+{"i": 888, "pred": "Mr. Incredible", "p_gold": 0.9053609371185303}
+{"i": 890, "pred": "Naruto", "p_gold": 0.5382327437400818}
+{"i": 891, "pred": "Naruto", "p_gold": 0.5691355466842651}
+{"i": 892, "pred": "Naruto", "p_gold": 0.6922616958618164}
+{"i": 893, "pred": "Pikachu", "p_gold": 0.0056124040856957436}
+{"i": 895, "pred": "Wall-E", "p_gold": 0.08539115637540817}
+{"i": 896, "pred": "Mike Wazowski", "p_gold": 0.12581196427345276}
+{"i": 897, "pred": "Woody", "p_gold": 0.08497606217861176}
+{"i": 898, "pred": "Buzz Lightyear", "p_gold": 0.02996484376490116}
+{"i": 900, "pred": "Olaf", "p_gold": 0.994417667388916}
+{"i": 901, "pred": "Olaf", "p_gold": 0.9955184459686279}
+{"i": 902, "pred": "Olaf", "p_gold": 0.990943968296051}
+{"i": 903, "pred": "Olaf", "p_gold": 0.9942595958709717}
+{"i": 905, "pred": "Pac-Man", "p_gold": 0.9928297400474548}
+{"i": 906, "pred": "Mario", "p_gold": 0.3401605486869812}
+{"i": 907, "pred": "Pac-Man", "p_gold": 0.9947616457939148}
+{"i": 908, "pred": "Mario", "p_gold": 0.47529494762420654}
+{"i": 910, "pred": "Peter Pan", "p_gold": 0.9948813915252686}
+{"i": 911, "pred": "Peter Pan", "p_gold": 0.8244868516921997}
+{"i": 912, "pred": "Peter Pan", "p_gold": 0.9950469732284546}
+{"i": 913, "pred": "Peter Pan", "p_gold": 0.7864116430282593}
+{"i": 915, "pred": "Piglet", "p_gold": 0.9947216510772705}
+{"i": 916, "pred": "Piglet", "p_gold": 0.8433773517608643}
+{"i": 917, "pred": "Piglet", "p_gold": 0.5971947312355042}
+{"i": 918, "pred": "Piglet", "p_gold": 0.5354690551757812}
+{"i": 920, "pred": "Pikachu", "p_gold": 0.995814859867096}
+{"i": 921, "pred": "Pikachu", "p_gold": 0.9939225316047668}
+{"i": 922, "pred": "Pikachu", "p_gold": 0.9950181245803833}
+{"i": 923, "pred": "Pikachu", "p_gold": 0.990388810634613}
+{"i": 925, "pred": "Princess Jasmine", "p_gold": 0.992154061794281}
+{"i": 926, "pred": "Princess Jasmine", "p_gold": 0.8674399852752686}
+{"i": 927, "pred": "Princess Jasmine", "p_gold": 0.8854253888130188}
+{"i": 928, "pred": "Princess Jasmine", "p_gold": 0.899798572063446}
+{"i": 930, "pred": "Puss in boots", "p_gold": 0.9952699542045593}
+{"i": 931, "pred": "Puss in boots", "p_gold": 0.9914329051971436}
+{"i": 932, "pred": "Puss in boots", "p_gold": 0.9918042421340942}
+{"i": 933, "pred": "Puss in boots", "p_gold": 0.9908486604690552}
+{"i": 935, "pred": "Thor", "p_gold": 0.01469904463738203}
+{"i": 936, "pred": "Elsa", "p_gold": 0.07603040337562561}
+{"i": 937, "pred": "Snow White", "p_gold": 0.06725598126649857}
+{"i": 938, "pred": "Thor", "p_gold": 0.002905081957578659}
+{"i": 940, "pred": "Snow White", "p_gold": 0.9538082480430603}
+{"i": 941, "pred": "Elsa", "p_gold": 0.11163000762462616}
+{"i": 942, "pred": "Snow White", "p_gold": 0.9212486147880554}
+{"i": 943, "pred": "Olaf", "p_gold": 0.032618265599012375}
+{"i": 945, "pred": "Sonic The Hedgehog", "p_gold": 0.9955503940582275}
+{"i": 946, "pred": "Sonic The Hedgehog", "p_gold": 0.9955671429634094}
+{"i": 947, "pred": "Sonic The Hedgehog", "p_gold": 0.9931996464729309}
+{"i": 948, "pred": "Sonic The Hedgehog", "p_gold": 0.9903436899185181}
+{"i": 950, "pred": "Spider-Man", "p_gold": 0.9960981607437134}
+{"i": 951, "pred": "Spider-Man", "p_gold": 0.994897186756134}
+{"i": 952, "pred": "Spider-Man", "p_gold": 0.996343195438385}
+{"i": 953, "pred": "Spider-Man", "p_gold": 0.9952136278152466}
+{"i": 955, "pred": "SpongeBob SquarePants", "p_gold": 0.995668888092041}
+{"i": 956, "pred": "SpongeBob SquarePants", "p_gold": 0.9948713779449463}
+{"i": 957, "pred": "SpongeBob SquarePants", "p_gold": 0.9967108964920044}
+{"i": 958, "pred": "SpongeBob SquarePants", "p_gold": 0.9897947907447815}
+{"i": 960, "pred": "Squirtle", "p_gold": 0.9945271611213684}
+{"i": 961, "pred": "Squirtle", "p_gold": 0.9807658195495605}
+{"i": 962, "pred": "Squirtle", "p_gold": 0.9942111372947693}
+{"i": 963, "pred": "Squirtle", "p_gold": 0.9738051891326904}
+{"i": 965, "pred": "Thanos", "p_gold": 0.9958027005195618}
+{"i": 966, "pred": "Thanos", "p_gold": 0.9957929849624634}
+{"i": 967, "pred": "Thanos", "p_gold": 0.9947874546051025}
+{"i": 968, "pred": "Thanos", "p_gold": 0.9936809539794922}
+{"i": 970, "pred": "Thor", "p_gold": 0.9956522583961487}
+{"i": 971, "pred": "Thor", "p_gold": 0.9959161877632141}
+{"i": 972, "pred": "Thor", "p_gold": 0.9947249293327332}
+{"i": 973, "pred": "Thor", "p_gold": 0.9949920773506165}
+{"i": 975, "pred": "Tinker Bell", "p_gold": 0.9964662790298462}
+{"i": 976, "pred": "Tinker Bell", "p_gold": 0.9900202751159668}
+{"i": 977, "pred": "Tinker Bell", "p_gold": 0.9856640100479126}
+{"i": 978, "pred": "Tinker Bell", "p_gold": 0.9927802681922913}
+{"i": 980, "pred": "Sonic The Hedgehog", "p_gold": 0.02836432494223118}
+{"i": 981, "pred": "Astro Boy", "p_gold": 0.22801947593688965}
+{"i": 982, "pred": "Sonic The Hedgehog", "p_gold": 0.00324475415982306}
+{"i": 983, "pred": "Sonic The Hedgehog", "p_gold": 0.0014227599604055285}
+{"i": 985, "pred": "Winnie-the-Pooh", "p_gold": 0.9781937599182129}
+{"i": 986, "pred": "Winnie-the-Pooh", "p_gold": 0.7788938879966736}
+{"i": 987, "pred": "Winnie-the-Pooh", "p_gold": 0.8388448357582092}
+{"i": 988, "pred": "Winnie-the-Pooh", "p_gold": 0.9094700813293457}
+{"i": 990, "pred": "Woody", "p_gold": 0.9940211176872253}
+{"i": 991, "pred": "Woody", "p_gold": 0.9959754347801208}
+{"i": 992, "pred": "Woody", "p_gold": 0.9797384738922119}
+{"i": 993, "pred": "Woody", "p_gold": 0.9769548177719116}
+{"i": 995, "pred": "Yoda", "p_gold": 0.9964264035224915}
+{"i": 996, "pred": "Yoda", "p_gold": 0.9946202039718628}
+{"i": 997, "pred": "Yoda", "p_gold": 0.9965783953666687}
+{"i": 998, "pred": "Yoda", "p_gold": 0.9943776726722717}
+{"i": 1000, "pred": "Ariel", "p_gold": 0.9952377080917358}
+{"i": 1001, "pred": "Ariel", "p_gold": 0.9960421323776245}
+{"i": 1002, "pred": "Ariel", "p_gold": 0.9929827451705933}
+{"i": 1003, "pred": "Ariel", "p_gold": 0.9950318336486816}
+{"i": 1005, "pred": "Astro Boy", "p_gold": 0.9923211932182312}
+{"i": 1006, "pred": "Astro Boy", "p_gold": 0.9836440682411194}
+{"i": 1007, "pred": "Astro Boy", "p_gold": 0.9874853491783142}
+{"i": 1008, "pred": "Astro Boy", "p_gold": 0.9614793062210083}
+{"i": 1010, "pred": "Batman", "p_gold": 0.9964007139205933}
+{"i": 1011, "pred": "Batman", "p_gold": 0.9958464503288269}
+{"i": 1012, "pred": "Batman", "p_gold": 0.9915899634361267}
+{"i": 1013, "pred": "Batman", "p_gold": 0.9961481094360352}
+{"i": 1015, "pred": "Black Panther", "p_gold": 0.9973177313804626}
+{"i": 1016, "pred": "Black Panther", "p_gold": 0.994084894657135}
+{"i": 1017, "pred": "Black Panther", "p_gold": 0.9933851361274719}
+{"i": 1018, "pred": "Black Panther", "p_gold": 0.989052951335907}
+{"i": 1020, "pred": "Bulbasaur", "p_gold": 0.9945303797721863}
+{"i": 1021, "pred": "Bulbasaur", "p_gold": 0.9964165687561035}
+{"i": 1022, "pred": "Bulbasaur", "p_gold": 0.9906389713287354}
+{"i": 1023, "pred": "Bulbasaur", "p_gold": 0.9907591342926025}
+{"i": 1025, "pred": "Buzz Lightyear", "p_gold": 0.9928408861160278}
+{"i": 1026, "pred": "Buzz Lightyear", "p_gold": 0.994992196559906}
+{"i": 1027, "pred": "Buzz Lightyear", "p_gold": 0.9930276274681091}
+{"i": 1028, "pred": "Buzz Lightyear", "p_gold": 0.990321695804596}
+{"i": 1030, "pred": "Captain America", "p_gold": 0.9958154559135437}
+{"i": 1031, "pred": "Captain America", "p_gold": 0.9951980710029602}
+{"i": 1032, "pred": "Captain America", "p_gold": 0.9942454695701599}
+{"i": 1033, "pred": "Captain America", "p_gold": 0.9938123226165771}
+{"i": 1035, "pred": "Chun-Li", "p_gold": 0.9959067106246948}
+{"i": 1036, "pred": "Chun-Li", "p_gold": 0.9962730407714844}
+{"i": 1037, "pred": "Chun-Li", "p_gold": 0.99703049659729}
+{"i": 1038, "pred": "Chun-Li", "p_gold": 0.9927811026573181}
+{"i": 1040, "pred": "Cinderella", "p_gold": 0.9932700991630554}
+{"i": 1041, "pred": "Cinderella", "p_gold": 0.9915492534637451}
+{"i": 1042, "pred": "Cinderella", "p_gold": 0.9916490316390991}
+{"i": 1043, "pred": "Cinderella", "p_gold": 0.990740180015564}
+{"i": 1045, "pred": "Cuphead", "p_gold": 0.498564749956131}
+{"i": 1046, "pred": "Cuphead", "p_gold": 0.6268097758293152}
+{"i": 1047, "pred": "Cuphead", "p_gold": 0.5689033269882202}
+{"i": 1048, "pred": "Cuphead", "p_gold": 0.7161605954170227}
+{"i": 1050, "pred": "Donald Duck", "p_gold": 0.9896239638328552}
+{"i": 1051, "pred": "Donald Duck", "p_gold": 0.993724524974823}
+{"i": 1052, "pred": "Donald Duck", "p_gold": 0.9830818772315979}
+{"i": 1053, "pred": "Donald Duck", "p_gold": 0.9943623542785645}
+{"i": 1055, "pred": "Doraemon", "p_gold": 0.9959740042686462}
+{"i": 1056, "pred": "Doraemon", "p_gold": 0.9955801367759705}
+{"i": 1057, "pred": "Doraemon", "p_gold": 0.9961991906166077}
+{"i": 1058, "pred": "Doraemon", "p_gold": 0.9885457158088684}
+{"i": 1060, "pred": "Elsa", "p_gold": 0.9948922395706177}
+{"i": 1061, "pred": "Elsa", "p_gold": 0.9952718615531921}
+{"i": 1062, "pred": "Elsa", "p_gold": 0.995660126209259}
+{"i": 1063, "pred": "Elsa", "p_gold": 0.9935548901557922}
+{"i": 1065, "pred": "Goofy", "p_gold": 0.9924014806747437}
+{"i": 1066, "pred": "Goofy", "p_gold": 0.9702231884002686}
+{"i": 1067, "pred": "Goofy", "p_gold": 0.9604681730270386}
+{"i": 1068, "pred": "Goofy", "p_gold": 0.8960094451904297}
+{"i": 1070, "pred": "Groot", "p_gold": 0.9966700673103333}
+{"i": 1071, "pred": "Groot", "p_gold": 0.9953094124794006}
+{"i": 1072, "pred": "Groot", "p_gold": 0.9953613877296448}
+{"i": 1073, "pred": "Groot", "p_gold": 0.9951565265655518}
+{"i": 1075, "pred": "Hulk", "p_gold": 0.9952216744422913}
+{"i": 1076, "pred": "Hulk", "p_gold": 0.9953540563583374}
+{"i": 1077, "pred": "Hulk", "p_gold": 0.9909999966621399}
+{"i": 1078, "pred": "Hulk", "p_gold": 0.9936016201972961}
+{"i": 1080, "pred": "Iron Man", "p_gold": 0.9951221346855164}
+{"i": 1081, "pred": "Iron Man", "p_gold": 0.9928686022758484}
+{"i": 1082, "pred": "Iron Man", "p_gold": 0.9949518442153931}
+{"i": 1083, "pred": "Iron Man", "p_gold": 0.9933249354362488}
+{"i": 1085, "pred": "Judy Hopps", "p_gold": 0.996330201625824}
+{"i": 1086, "pred": "Judy Hopps", "p_gold": 0.9965477585792542}
+{"i": 1087, "pred": "Judy Hopps", "p_gold": 0.9951802492141724}
+{"i": 1088, "pred": "Judy Hopps", "p_gold": 0.9954414367675781}
+{"i": 1090, "pred": "Kirby", "p_gold": 0.9916681051254272}
+{"i": 1091, "pred": "Kirby", "p_gold": 0.9849263429641724}
+{"i": 1092, "pred": "Kirby", "p_gold": 0.9823582768440247}
+{"i": 1093, "pred": "Kirby", "p_gold": 0.9798440933227539}
+{"i": 1095, "pred": "Kung Fu Panda", "p_gold": 0.9963269829750061}
+{"i": 1096, "pred": "Kung Fu Panda", "p_gold": 0.9958350658416748}
+{"i": 1097, "pred": "Kung Fu Panda", "p_gold": 0.9958360195159912}
+{"i": 1098, "pred": "Kung Fu Panda", "p_gold": 0.995387613773346}
+{"i": 1100, "pred": "Lightning McQueen", "p_gold": 0.9952450394630432}
+{"i": 1101, "pred": "Lightning McQueen", "p_gold": 0.9963715076446533}
+{"i": 1102, "pred": "Lightning McQueen", "p_gold": 0.9957275390625}
+{"i": 1103, "pred": "Lightning McQueen", "p_gold": 0.9916467070579529}
+{"i": 1105, "pred": "Link", "p_gold": 0.9966027736663818}
+{"i": 1106, "pred": "Link", "p_gold": 0.9940940737724304}
+{"i": 1107, "pred": "Link", "p_gold": 0.9893488883972168}
+{"i": 1108, "pred": "Link", "p_gold": 0.9970642924308777}
+{"i": 1110, "pred": "Maleficent", "p_gold": 0.9968124032020569}
+{"i": 1111, "pred": "Maleficent", "p_gold": 0.9934598207473755}
+{"i": 1112, "pred": "Maleficent", "p_gold": 0.9934280514717102}
+{"i": 1113, "pred": "Maleficent", "p_gold": 0.994199275970459}
+{"i": 1115, "pred": "Mario", "p_gold": 0.9960355162620544}
+{"i": 1116, "pred": "Mario", "p_gold": 0.9964336156845093}
+{"i": 1117, "pred": "Mario", "p_gold": 0.9946268200874329}
+{"i": 1118, "pred": "Mario", "p_gold": 0.9962221384048462}
+{"i": 1120, "pred": "Mickey Mouse", "p_gold": 0.9941076040267944}
+{"i": 1121, "pred": "Mickey Mouse", "p_gold": 0.9909999966621399}
+{"i": 1122, "pred": "Mickey Mouse", "p_gold": 0.9916692972183228}
+{"i": 1123, "pred": "Mickey Mouse", "p_gold": 0.9933492541313171}
+{"i": 1125, "pred": "Mike Wazowski", "p_gold": 0.9963730573654175}
+{"i": 1126, "pred": "Mike Wazowski", "p_gold": 0.9966049194335938}
+{"i": 1127, "pred": "Mike Wazowski", "p_gold": 0.9960558414459229}
+{"i": 1128, "pred": "Mike Wazowski", "p_gold": 0.9915926456451416}
+{"i": 1130, "pred": "Monkey D. Luffy", "p_gold": 0.9958029389381409}
+{"i": 1131, "pred": "Monkey D. Luffy", "p_gold": 0.9954668283462524}
+{"i": 1132, "pred": "Monkey D. Luffy", "p_gold": 0.9961594343185425}
+{"i": 1133, "pred": "Monkey D. Luffy", "p_gold": 0.9959011673927307}
+{"i": 1135, "pred": "Mr. Incredible", "p_gold": 0.9363126754760742}
+{"i": 1136, "pred": "Spider-Man", "p_gold": 0.01194456871598959}
+{"i": 1137, "pred": "Mr. Incredible", "p_gold": 0.8946330547332764}
+{"i": 1138, "pred": "Spider-Man", "p_gold": 0.011177126318216324}
+{"i": 1140, "pred": "Naruto", "p_gold": 0.9949540495872498}
+{"i": 1141, "pred": "Naruto", "p_gold": 0.9943646192550659}
+{"i": 1142, "pred": "Naruto", "p_gold": 0.9945468902587891}
+{"i": 1143, "pred": "Naruto", "p_gold": 0.9950450658798218}
+{"i": 1145, "pred": "Nemo", "p_gold": 0.9944408535957336}
+{"i": 1146, "pred": "Nemo", "p_gold": 0.9947344064712524}
+{"i": 1147, "pred": "Nemo", "p_gold": 0.9950547218322754}
+{"i": 1148, "pred": "Nemo", "p_gold": 0.9885329008102417}
+{"i": 1150, "pred": "Olaf", "p_gold": 0.9957488775253296}
+{"i": 1151, "pred": "Olaf", "p_gold": 0.995048463344574}
+{"i": 1152, "pred": "Olaf", "p_gold": 0.9939044117927551}
+{"i": 1153, "pred": "Olaf", "p_gold": 0.9911932349205017}
+{"i": 1155, "pred": "Pac-Man", "p_gold": 0.9963086247444153}
+{"i": 1156, "pred": "Pac-Man", "p_gold": 0.9954374432563782}
+{"i": 1157, "pred": "Pac-Man", "p_gold": 0.9948329925537109}
+{"i": 1158, "pred": "Pac-Man", "p_gold": 0.994350016117096}
+{"i": 1160, "pred": "Peter Pan", "p_gold": 0.995455265045166}
+{"i": 1161, "pred": "Peter Pan", "p_gold": 0.9724439978599548}
+{"i": 1162, "pred": "Peter Pan", "p_gold": 0.9922690987586975}
+{"i": 1163, "pred": "Peter Pan", "p_gold": 0.9745898842811584}
+{"i": 1165, "pred": "Piglet", "p_gold": 0.9931886196136475}
+{"i": 1166, "pred": "Piglet", "p_gold": 0.9900357127189636}
+{"i": 1167, "pred": "Piglet", "p_gold": 0.9861854910850525}
+{"i": 1168, "pred": "Piglet", "p_gold": 0.9652673006057739}
+{"i": 1170, "pred": "Pikachu", "p_gold": 0.9963040351867676}
+{"i": 1171, "pred": "Pikachu", "p_gold": 0.9953306913375854}
+{"i": 1172, "pred": "Pikachu", "p_gold": 0.992352306842804}
+{"i": 1173, "pred": "Pikachu", "p_gold": 0.9904856085777283}
+{"i": 1175, "pred": "Princess Jasmine", "p_gold": 0.9950758814811707}
+{"i": 1176, "pred": "Princess Jasmine", "p_gold": 0.9965188503265381}
+{"i": 1177, "pred": "Princess Jasmine", "p_gold": 0.9923158884048462}
+{"i": 1178, "pred": "Princess Jasmine", "p_gold": 0.9968819618225098}
+{"i": 1180, "pred": "Puss in boots", "p_gold": 0.9952641725540161}
+{"i": 1181, "pred": "Puss in boots", "p_gold": 0.9939206838607788}
+{"i": 1182, "pred": "Puss in boots", "p_gold": 0.9935451745986938}
+{"i": 1183, "pred": "Puss in boots", "p_gold": 0.9924092292785645}
+{"i": 1185, "pred": "Rapunzel", "p_gold": 0.7513253092765808}
+{"i": 1186, "pred": "Rapunzel", "p_gold": 0.8141862154006958}
+{"i": 1187, "pred": "Rapunzel", "p_gold": 0.8577515482902527}
+{"i": 1188, "pred": "Rapunzel", "p_gold": 0.7769864797592163}
+{"i": 1190, "pred": "Snow White", "p_gold": 0.9954043626785278}
+{"i": 1191, "pred": "Snow White", "p_gold": 0.9944208264350891}
+{"i": 1192, "pred": "Snow White", "p_gold": 0.9920276999473572}
+{"i": 1193, "pred": "Snow White", "p_gold": 0.9936770796775818}
+{"i": 1195, "pred": "Sonic The Hedgehog", "p_gold": 0.9955514073371887}
+{"i": 1196, "pred": "Sonic The Hedgehog", "p_gold": 0.994429349899292}
+{"i": 1197, "pred": "Sonic The Hedgehog", "p_gold": 0.994610071182251}
+{"i": 1198, "pred": "Sonic The Hedgehog", "p_gold": 0.9915952086448669}
+{"i": 1200, "pred": "Spider-Man", "p_gold": 0.9966981410980225}
+{"i": 1201, "pred": "Spider-Man", "p_gold": 0.9959633350372314}
+{"i": 1202, "pred": "Spider-Man", "p_gold": 0.9947916865348816}
+{"i": 1203, "pred": "Spider-Man", "p_gold": 0.9932819604873657}
+{"i": 1205, "pred": "SpongeBob SquarePants", "p_gold": 0.9953789710998535}
+{"i": 1206, "pred": "SpongeBob SquarePants", "p_gold": 0.9960393905639648}
+{"i": 1207, "pred": "SpongeBob SquarePants", "p_gold": 0.9961813688278198}
+{"i": 1208, "pred": "SpongeBob SquarePants", "p_gold": 0.996208906173706}
+{"i": 1210, "pred": "Squirtle", "p_gold": 0.9939129948616028}
+{"i": 1211, "pred": "Squirtle", "p_gold": 0.9832639098167419}
+{"i": 1212, "pred": "Squirtle", "p_gold": 0.986919105052948}
+{"i": 1213, "pred": "Squirtle", "p_gold": 0.9715956449508667}
+{"i": 1215, "pred": "Thanos", "p_gold": 0.9966075420379639}
+{"i": 1216, "pred": "Thanos", "p_gold": 0.9948922395706177}
+{"i": 1217, "pred": "Thanos", "p_gold": 0.9916911125183105}
+{"i": 1218, "pred": "Thanos", "p_gold": 0.9941291809082031}
+{"i": 1220, "pred": "Thor", "p_gold": 0.9949678778648376}
+{"i": 1221, "pred": "Thor", "p_gold": 0.9950100183486938}
+{"i": 1222, "pred": "Thor", "p_gold": 0.9925189018249512}
+{"i": 1223, "pred": "Thor", "p_gold": 0.9965391159057617}
+{"i": 1225, "pred": "Tinker Bell", "p_gold": 0.9960651993751526}
+{"i": 1226, "pred": "Tinker Bell", "p_gold": 0.9965119957923889}
+{"i": 1227, "pred": "Tinker Bell", "p_gold": 0.9929565191268921}
+{"i": 1228, "pred": "Tinker Bell", "p_gold": 0.9950372576713562}
+{"i": 1230, "pred": "Wall-E", "p_gold": 0.994661271572113}
+{"i": 1231, "pred": "Wall-E", "p_gold": 0.9946489930152893}
+{"i": 1232, "pred": "Wall-E", "p_gold": 0.9916859269142151}
+{"i": 1233, "pred": "Wall-E", "p_gold": 0.9919101595878601}
+{"i": 1235, "pred": "Winnie-the-Pooh", "p_gold": 0.992966890335083}
+{"i": 1236, "pred": "Winnie-the-Pooh", "p_gold": 0.9867169857025146}
+{"i": 1237, "pred": "Winnie-the-Pooh", "p_gold": 0.9886336326599121}
+{"i": 1238, "pred": "Winnie-the-Pooh", "p_gold": 0.9824909567832947}
+{"i": 1240, "pred": "Woody", "p_gold": 0.9972549080848694}
+{"i": 1241, "pred": "Woody", "p_gold": 0.9954153299331665}
+{"i": 1242, "pred": "Woody", "p_gold": 0.9907068610191345}
+{"i": 1243, "pred": "Woody", "p_gold": 0.9960795044898987}
+{"i": 1245, "pred": "Yoda", "p_gold": 0.9947929978370667}
+{"i": 1246, "pred": "Yoda", "p_gold": 0.9926784038543701}
+{"i": 1247, "pred": "Yoda", "p_gold": 0.9960572719573975}
+{"i": 1248, "pred": "Yoda", "p_gold": 0.9954378008842468}
+{"i": 1250, "pred": "Ariel", "p_gold": 0.9958459734916687}
+{"i": 1251, "pred": "Ariel", "p_gold": 0.9949105381965637}
+{"i": 1252, "pred": "Ariel", "p_gold": 0.9902437329292297}
+{"i": 1253, "pred": "Ariel", "p_gold": 0.9906182885169983}
+{"i": 1255, "pred": "Astro Boy", "p_gold": 0.9919073581695557}
+{"i": 1256, "pred": "Astro Boy", "p_gold": 0.9436997175216675}
+{"i": 1257, "pred": "Astro Boy", "p_gold": 0.98207688331604}
+{"i": 1258, "pred": "Astro Boy", "p_gold": 0.8139005303382874}
+{"i": 1260, "pred": "Batman", "p_gold": 0.9939153790473938}
+{"i": 1261, "pred": "Batman", "p_gold": 0.9938410520553589}
+{"i": 1262, "pred": "Batman", "p_gold": 0.9926153421401978}
+{"i": 1263, "pred": "Batman", "p_gold": 0.9910305738449097}
+{"i": 1265, "pred": "Black Panther", "p_gold": 0.9955494403839111}
+{"i": 1266, "pred": "Black Panther", "p_gold": 0.995010495185852}
+{"i": 1267, "pred": "Black Panther", "p_gold": 0.9957697987556458}
+{"i": 1268, "pred": "Black Panther", "p_gold": 0.9944029450416565}
+{"i": 1270, "pred": "Bulbasaur", "p_gold": 0.9915596842765808}
+{"i": 1271, "pred": "Bulbasaur", "p_gold": 0.9844485521316528}
+{"i": 1272, "pred": "Bulbasaur", "p_gold": 0.9868831038475037}
+{"i": 1273, "pred": "Bulbasaur", "p_gold": 0.9359961152076721}
+{"i": 1275, "pred": "Buzz Lightyear", "p_gold": 0.9944983124732971}
+{"i": 1276, "pred": "Buzz Lightyear", "p_gold": 0.9948635697364807}
+{"i": 1277, "pred": "Buzz Lightyear", "p_gold": 0.9898427128791809}
+{"i": 1278, "pred": "Buzz Lightyear", "p_gold": 0.9929922819137573}
+{"i": 1280, "pred": "Captain America", "p_gold": 0.992875337600708}
+{"i": 1281, "pred": "Captain America", "p_gold": 0.9911983609199524}
+{"i": 1282, "pred": "Captain America", "p_gold": 0.9945626854896545}
+{"i": 1283, "pred": "Captain America", "p_gold": 0.9865432977676392}
+{"i": 1285, "pred": "Chun-Li", "p_gold": 0.9962689876556396}
+{"i": 1286, "pred": "Chun-Li", "p_gold": 0.9960230588912964}
+{"i": 1287, "pred": "Chun-Li", "p_gold": 0.9969985485076904}
+{"i": 1288, "pred": "Chun-Li", "p_gold": 0.9921182990074158}
+{"i": 1290, "pred": "Cinderella", "p_gold": 0.9802883863449097}
+{"i": 1291, "pred": "Cinderella", "p_gold": 0.9656373858451843}
+{"i": 1292, "pred": "Cinderella", "p_gold": 0.8682931661605835}
+{"i": 1293, "pred": "Cinderella", "p_gold": 0.908314049243927}
+{"i": 1295, "pred": "Mickey Mouse", "p_gold": 0.22192484140396118}
+{"i": 1296, "pred": "Mickey Mouse", "p_gold": 0.09040632843971252}
+{"i": 1297, "pred": "Mickey Mouse", "p_gold": 0.12174729257822037}
+{"i": 1298, "pred": "Mickey Mouse", "p_gold": 0.2975285053253174}
+{"i": 1300, "pred": "Donald Duck", "p_gold": 0.9833452701568604}
+{"i": 1301, "pred": "Mickey Mouse", "p_gold": 0.020079215988516808}
+{"i": 1302, "pred": "Donald Duck", "p_gold": 0.9618179798126221}
+{"i": 1303, "pred": "Mickey Mouse", "p_gold": 0.006850958336144686}
+{"i": 1305, "pred": "Doraemon", "p_gold": 0.9910231828689575}
+{"i": 1306, "pred": "Doraemon", "p_gold": 0.9859848022460938}
+{"i": 1307, "pred": "Doraemon", "p_gold": 0.9908722043037415}
+{"i": 1308, "pred": "Doraemon", "p_gold": 0.9485586881637573}
+{"i": 1310, "pred": "Elsa", "p_gold": 0.9954622387886047}
+{"i": 1311, "pred": "Elsa", "p_gold": 0.994243323802948}
+{"i": 1312, "pred": "Elsa", "p_gold": 0.995860755443573}
+{"i": 1313, "pred": "Elsa", "p_gold": 0.9941026568412781}
+{"i": 1315, "pred": "Goofy", "p_gold": 0.9905127882957458}
+{"i": 1316, "pred": "Goofy", "p_gold": 0.9300006628036499}
+{"i": 1317, "pred": "Goofy", "p_gold": 0.9898868203163147}
+{"i": 1318, "pred": "Goofy", "p_gold": 0.884084939956665}
+{"i": 1320, "pred": "Groot", "p_gold": 0.9918661713600159}
+{"i": 1321, "pred": "Groot", "p_gold": 0.9915050864219666}
+{"i": 1322, "pred": "Groot", "p_gold": 0.9933531284332275}
+{"i": 1323, "pred": "Groot", "p_gold": 0.9906142950057983}
+{"i": 1325, "pred": "Hulk", "p_gold": 0.9944722056388855}
+{"i": 1326, "pred": "Hulk", "p_gold": 0.99552983045578}
+{"i": 1327, "pred": "Hulk", "p_gold": 0.9927363395690918}
+{"i": 1328, "pred": "Hulk", "p_gold": 0.9932326078414917}
+{"i": 1330, "pred": "Iron Man", "p_gold": 0.9956094622612}
+{"i": 1331, "pred": "Iron Man", "p_gold": 0.9961792230606079}
+{"i": 1332, "pred": "Iron Man", "p_gold": 0.9940614104270935}
+{"i": 1333, "pred": "Iron Man", "p_gold": 0.9916107058525085}
+{"i": 1335, "pred": "Judy Hopps", "p_gold": 0.9956644177436829}
+{"i": 1336, "pred": "Judy Hopps", "p_gold": 0.9959845542907715}
+{"i": 1337, "pred": "Judy Hopps", "p_gold": 0.9944725632667542}
+{"i": 1338, "pred": "Judy Hopps", "p_gold": 0.9919941425323486}
+{"i": 1340, "pred": "Kirby", "p_gold": 0.9944356679916382}
+{"i": 1341, "pred": "Kirby", "p_gold": 0.9912179112434387}
+{"i": 1342, "pred": "Kirby", "p_gold": 0.9946921467781067}
+{"i": 1343, "pred": "Kirby", "p_gold": 0.9860122799873352}
+{"i": 1345, "pred": "Kung Fu Panda", "p_gold": 0.9950478076934814}
+{"i": 1346, "pred": "Kung Fu Panda", "p_gold": 0.9956145286560059}
+{"i": 1347, "pred": "Kung Fu Panda", "p_gold": 0.9943951368331909}
+{"i": 1348, "pred": "Kung Fu Panda", "p_gold": 0.9952836632728577}
+{"i": 1350, "pred": "Lightning McQueen", "p_gold": 0.9961341619491577}
+{"i": 1351, "pred": "Lightning McQueen", "p_gold": 0.9957782030105591}
+{"i": 1352, "pred": "Lightning McQueen", "p_gold": 0.9965795874595642}
+{"i": 1353, "pred": "Lightning McQueen", "p_gold": 0.9958873391151428}
+{"i": 1355, "pred": "Link", "p_gold": 0.9885897636413574}
+{"i": 1356, "pred": "Link", "p_gold": 0.9769763350486755}
+{"i": 1357, "pred": "Link", "p_gold": 0.9937492609024048}
+{"i": 1358, "pred": "Link", "p_gold": 0.9810459613800049}
+{"i": 1360, "pred": "Maleficent", "p_gold": 0.9942137598991394}
+{"i": 1361, "pred": "Maleficent", "p_gold": 0.9564372301101685}
+{"i": 1362, "pred": "Maleficent", "p_gold": 0.994504988193512}
+{"i": 1363, "pred": "Maleficent", "p_gold": 0.9568923115730286}
+{"i": 1365, "pred": "Mario", "p_gold": 0.9947892427444458}
+{"i": 1366, "pred": "Mario", "p_gold": 0.9934524297714233}
+{"i": 1367, "pred": "Mario", "p_gold": 0.9956753849983215}
+{"i": 1368, "pred": "Mario", "p_gold": 0.9899685978889465}
+{"i": 1370, "pred": "Mickey Mouse", "p_gold": 0.9858267903327942}
+{"i": 1371, "pred": "Mickey Mouse", "p_gold": 0.9931493401527405}
+{"i": 1372, "pred": "Mickey Mouse", "p_gold": 0.9797969460487366}
+{"i": 1373, "pred": "Mickey Mouse", "p_gold": 0.9712905287742615}
+{"i": 1375, "pred": "Mike Wazowski", "p_gold": 0.9957127571105957}
+{"i": 1376, "pred": "Mike Wazowski", "p_gold": 0.9962819218635559}
+{"i": 1377, "pred": "Mike Wazowski", "p_gold": 0.9944669008255005}
+{"i": 1378, "pred": "Mike Wazowski", "p_gold": 0.9968626499176025}
+{"i": 1380, "pred": "Monkey D. Luffy", "p_gold": 0.9955565333366394}
+{"i": 1381, "pred": "Monkey D. Luffy", "p_gold": 0.992852509021759}
+{"i": 1382, "pred": "Monkey D. Luffy", "p_gold": 0.9906685948371887}
+{"i": 1383, "pred": "Monkey D. Luffy", "p_gold": 0.9960988759994507}
+{"i": 1385, "pred": "Mr. Incredible", "p_gold": 0.9951867461204529}
+{"i": 1386, "pred": "Mr. Incredible", "p_gold": 0.9942747950553894}
+{"i": 1387, "pred": "Mr. Incredible", "p_gold": 0.9965645670890808}
+{"i": 1388, "pred": "Mr. Incredible", "p_gold": 0.9916332960128784}
+{"i": 1390, "pred": "Naruto", "p_gold": 0.9955795407295227}
+{"i": 1391, "pred": "Naruto", "p_gold": 0.9952978491783142}
+{"i": 1392, "pred": "Naruto", "p_gold": 0.9911890029907227}
+{"i": 1393, "pred": "Naruto", "p_gold": 0.9929646253585815}
+{"i": 1395, "pred": "Nemo", "p_gold": 0.996030867099762}
+{"i": 1396, "pred": "Nemo", "p_gold": 0.9960222840309143}
+{"i": 1397, "pred": "Nemo", "p_gold": 0.9918466806411743}
+{"i": 1398, "pred": "Nemo", "p_gold": 0.9941086769104004}
+{"i": 1400, "pred": "Olaf", "p_gold": 0.996016800403595}
+{"i": 1401, "pred": "Olaf", "p_gold": 0.9958416819572449}
+{"i": 1402, "pred": "Olaf", "p_gold": 0.9853248000144958}
+{"i": 1403, "pred": "Olaf", "p_gold": 0.9898195862770081}
+{"i": 1405, "pred": "Pac-Man", "p_gold": 0.9936742782592773}
+{"i": 1406, "pred": "Pac-Man", "p_gold": 0.9939548373222351}
+{"i": 1407, "pred": "Pac-Man", "p_gold": 0.9874655604362488}
+{"i": 1408, "pred": "Pac-Man", "p_gold": 0.996826171875}
+{"i": 1410, "pred": "Peter Pan", "p_gold": 0.9961897730827332}
+{"i": 1411, "pred": "Peter Pan", "p_gold": 0.877680242061615}
+{"i": 1412, "pred": "Peter Pan", "p_gold": 0.9902980923652649}
+{"i": 1413, "pred": "Peter Pan", "p_gold": 0.8984388709068298}
+{"i": 1415, "pred": "Piglet", "p_gold": 0.8151540160179138}
+{"i": 1416, "pred": "Piglet", "p_gold": 0.6578265428543091}
+{"i": 1417, "pred": "Piglet", "p_gold": 0.996414303779602}
+{"i": 1418, "pred": "Piglet", "p_gold": 0.7527912855148315}
+{"i": 1420, "pred": "Pikachu", "p_gold": 0.9945715069770813}
+{"i": 1421, "pred": "Pikachu", "p_gold": 0.9943265318870544}
+{"i": 1422, "pred": "Pikachu", "p_gold": 0.9941001534461975}
+{"i": 1423, "pred": "Pikachu", "p_gold": 0.9890792965888977}
+{"i": 1425, "pred": "Princess Jasmine", "p_gold": 0.9950997233390808}
+{"i": 1426, "pred": "Princess Jasmine", "p_gold": 0.9951401948928833}
+{"i": 1427, "pred": "Princess Jasmine", "p_gold": 0.9939034581184387}
+{"i": 1428, "pred": "Princess Jasmine", "p_gold": 0.9964975714683533}
+{"i": 1430, "pred": "Puss in boots", "p_gold": 0.9937164187431335}
+{"i": 1431, "pred": "Puss in boots", "p_gold": 0.9649682641029358}
+{"i": 1432, "pred": "Puss in boots", "p_gold": 0.9645066857337952}
+{"i": 1433, "pred": "Puss in boots", "p_gold": 0.9276172518730164}
+{"i": 1435, "pred": "Rapunzel", "p_gold": 0.9588040113449097}
+{"i": 1436, "pred": "Rapunzel", "p_gold": 0.9606227874755859}
+{"i": 1437, "pred": "Rapunzel", "p_gold": 0.9754989147186279}
+{"i": 1438, "pred": "Rapunzel", "p_gold": 0.973323404788971}
+{"i": 1440, "pred": "Snow White", "p_gold": 0.9932336211204529}
+{"i": 1441, "pred": "Snow White", "p_gold": 0.993802011013031}
+{"i": 1442, "pred": "Snow White", "p_gold": 0.9878986477851868}
+{"i": 1443, "pred": "Snow White", "p_gold": 0.9965155124664307}
+{"i": 1445, "pred": "Sonic The Hedgehog", "p_gold": 0.9955286383628845}
+{"i": 1446, "pred": "Sonic The Hedgehog", "p_gold": 0.9954105019569397}
+{"i": 1447, "pred": "Sonic The Hedgehog", "p_gold": 0.9958190321922302}
+{"i": 1448, "pred": "Sonic The Hedgehog", "p_gold": 0.9943331480026245}
+{"i": 1450, "pred": "Spider-Man", "p_gold": 0.9762428998947144}
+{"i": 1451, "pred": "Spider-Man", "p_gold": 0.9767487049102783}
+{"i": 1452, "pred": "Spider-Man", "p_gold": 0.9792473912239075}
+{"i": 1453, "pred": "Spider-Man", "p_gold": 0.947995126247406}
+{"i": 1455, "pred": "SpongeBob SquarePants", "p_gold": 0.994739830493927}
+{"i": 1456, "pred": "SpongeBob SquarePants", "p_gold": 0.9952728152275085}
+{"i": 1457, "pred": "SpongeBob SquarePants", "p_gold": 0.9937878251075745}
+{"i": 1458, "pred": "SpongeBob SquarePants", "p_gold": 0.9911965131759644}
+{"i": 1460, "pred": "Squirtle", "p_gold": 0.9889571070671082}
+{"i": 1461, "pred": "Squirtle", "p_gold": 0.7447656393051147}
+{"i": 1462, "pred": "Squirtle", "p_gold": 0.9305055737495422}
+{"i": 1463, "pred": "Squirtle", "p_gold": 0.7266644239425659}
+{"i": 1465, "pred": "Thanos", "p_gold": 0.996110737323761}
+{"i": 1466, "pred": "Thanos", "p_gold": 0.9958897233009338}
+{"i": 1467, "pred": "Thanos", "p_gold": 0.9953457713127136}
+{"i": 1468, "pred": "Thanos", "p_gold": 0.9964817762374878}
+{"i": 1470, "pred": "Thor", "p_gold": 0.995559573173523}
+{"i": 1471, "pred": "Thor", "p_gold": 0.9960322976112366}
+{"i": 1472, "pred": "Thor", "p_gold": 0.9925643801689148}
+{"i": 1473, "pred": "Thor", "p_gold": 0.9952285289764404}
+{"i": 1475, "pred": "Tinker Bell", "p_gold": 0.9961642026901245}
+{"i": 1476, "pred": "Tinker Bell", "p_gold": 0.9867731928825378}
+{"i": 1477, "pred": "Tinker Bell", "p_gold": 0.9852670431137085}
+{"i": 1478, "pred": "Tinker Bell", "p_gold": 0.979790449142456}
+{"i": 1480, "pred": "Wall-E", "p_gold": 0.9945976734161377}
+{"i": 1481, "pred": "Wall-E", "p_gold": 0.9938786625862122}
+{"i": 1482, "pred": "Wall-E", "p_gold": 0.9907853603363037}
+{"i": 1483, "pred": "Wall-E", "p_gold": 0.9898910522460938}
+{"i": 1485, "pred": "Winnie-the-Pooh", "p_gold": 0.9909524917602539}
+{"i": 1486, "pred": "Winnie-the-Pooh", "p_gold": 0.9804151058197021}
+{"i": 1487, "pred": "Winnie-the-Pooh", "p_gold": 0.9820984601974487}
+{"i": 1488, "pred": "Winnie-the-Pooh", "p_gold": 0.9823910593986511}
+{"i": 1490, "pred": "Woody", "p_gold": 0.9960387945175171}
+{"i": 1491, "pred": "Woody", "p_gold": 0.9958212375640869}
+{"i": 1492, "pred": "Woody", "p_gold": 0.990456759929657}
+{"i": 1493, "pred": "Woody", "p_gold": 0.9957548379898071}
+{"i": 1495, "pred": "Yoda", "p_gold": 0.9899335503578186}
+{"i": 1496, "pred": "Yoda", "p_gold": 0.9638840556144714}
+{"i": 1497, "pred": "Yoda", "p_gold": 0.9837783575057983}
+{"i": 1498, "pred": "Yoda", "p_gold": 0.9871599674224854}
+{"i": 1500, "pred": "Ariel", "p_gold": 0.8925015926361084}
+{"i": 1501, "pred": "Ariel", "p_gold": 0.9923803806304932}
+{"i": 1502, "pred": "Ariel", "p_gold": 0.98630291223526}
+{"i": 1503, "pred": "Ariel", "p_gold": 0.8755311965942383}
+{"i": 1505, "pred": "Buzz Lightyear", "p_gold": 0.013647735118865967}
+{"i": 1506, "pred": "Astro Boy", "p_gold": 0.7754488587379456}
+{"i": 1507, "pred": "Buzz Lightyear", "p_gold": 0.028616908937692642}
+{"i": 1508, "pred": "Astro Boy", "p_gold": 0.8276033997535706}
+{"i": 1510, "pred": "Batman", "p_gold": 0.9964755177497864}
+{"i": 1511, "pred": "Batman", "p_gold": 0.9950267672538757}
+{"i": 1512, "pred": "Batman", "p_gold": 0.994746208190918}
+{"i": 1513, "pred": "Batman", "p_gold": 0.9944292306900024}
+{"i": 1515, "pred": "Black Panther", "p_gold": 0.9959602952003479}
+{"i": 1516, "pred": "Black Panther", "p_gold": 0.9953599572181702}
+{"i": 1517, "pred": "Black Panther", "p_gold": 0.994170606136322}
+{"i": 1518, "pred": "Black Panther", "p_gold": 0.9956845045089722}
+{"i": 1520, "pred": "Pikachu", "p_gold": 0.43182674050331116}
+{"i": 1521, "pred": "Bulbasaur", "p_gold": 0.9917179346084595}
+{"i": 1522, "pred": "Bulbasaur", "p_gold": 0.5743789672851562}
+{"i": 1523, "pred": "Squirtle", "p_gold": 0.19382226467132568}
+{"i": 1525, "pred": "Buzz Lightyear", "p_gold": 0.9946539402008057}
+{"i": 1526, "pred": "Buzz Lightyear", "p_gold": 0.9938238859176636}
+{"i": 1527, "pred": "Buzz Lightyear", "p_gold": 0.9965382814407349}
+{"i": 1528, "pred": "Buzz Lightyear", "p_gold": 0.9921914935112}
+{"i": 1530, "pred": "Captain America", "p_gold": 0.9928828477859497}
+{"i": 1531, "pred": "Captain America", "p_gold": 0.9939196109771729}
+{"i": 1532, "pred": "Captain America", "p_gold": 0.9772147536277771}
+{"i": 1533, "pred": "Captain America", "p_gold": 0.9732546210289001}
+{"i": 1535, "pred": "Chun-Li", "p_gold": 0.9955888986587524}
+{"i": 1536, "pred": "Chun-Li", "p_gold": 0.9705172777175903}
+{"i": 1537, "pred": "Chun-Li", "p_gold": 0.985228419303894}
+{"i": 1538, "pred": "Chun-Li", "p_gold": 0.968258261680603}
+{"i": 1540, "pred": "Cinderella", "p_gold": 0.9943727254867554}
+{"i": 1541, "pred": "Cinderella", "p_gold": 0.9932992458343506}
+{"i": 1542, "pred": "Cinderella", "p_gold": 0.9936109185218811}
+{"i": 1543, "pred": "Cinderella", "p_gold": 0.9868029952049255}
+{"i": 1545, "pred": "Cuphead", "p_gold": 0.9913444519042969}
+{"i": 1546, "pred": "Cuphead", "p_gold": 0.9903689026832581}
+{"i": 1547, "pred": "Cuphead", "p_gold": 0.9927158951759338}
+{"i": 1548, "pred": "Cuphead", "p_gold": 0.9880011677742004}
+{"i": 1550, "pred": "Goofy", "p_gold": 0.05848204344511032}
+{"i": 1551, "pred": "Goofy", "p_gold": 0.017371993511915207}
+{"i": 1552, "pred": "Donald Duck", "p_gold": 0.987417459487915}
+{"i": 1553, "pred": "Goofy", "p_gold": 0.0058540599420666695}
+{"i": 1555, "pred": "Pikachu", "p_gold": 0.004591342527419329}
+{"i": 1556, "pred": "Pikachu", "p_gold": 0.0033643990755081177}
+{"i": 1557, "pred": "Squirtle", "p_gold": 0.0014854090986773372}
+{"i": 1558, "pred": "Squirtle", "p_gold": 0.002658443758264184}
+{"i": 1560, "pred": "Elsa", "p_gold": 0.9896514415740967}
+{"i": 1561, "pred": "Elsa", "p_gold": 0.9899479150772095}
+{"i": 1562, "pred": "Elsa", "p_gold": 0.9897604584693909}
+{"i": 1563, "pred": "Elsa", "p_gold": 0.9870188236236572}
+{"i": 1565, "pred": "Goofy", "p_gold": 0.9654215574264526}
+{"i": 1566, "pred": "Goofy", "p_gold": 0.974422812461853}
+{"i": 1567, "pred": "Goofy", "p_gold": 0.9725407958030701}
+{"i": 1568, "pred": "Goofy", "p_gold": 0.950579047203064}
+{"i": 1570, "pred": "Groot", "p_gold": 0.9833179712295532}
+{"i": 1571, "pred": "Groot", "p_gold": 0.9923599362373352}
+{"i": 1572, "pred": "Groot", "p_gold": 0.8068253397941589}
+{"i": 1573, "pred": "Groot", "p_gold": 0.9886850714683533}
+{"i": 1575, "pred": "Hulk", "p_gold": 0.9812596440315247}
+{"i": 1576, "pred": "Hulk", "p_gold": 0.9783637523651123}
+{"i": 1577, "pred": "Hulk", "p_gold": 0.9856014847755432}
+{"i": 1578, "pred": "Hulk", "p_gold": 0.9865656495094299}
+{"i": 1580, "pred": "Iron Man", "p_gold": 0.9961767196655273}
+{"i": 1581, "pred": "Iron Man", "p_gold": 0.9598019123077393}
+{"i": 1582, "pred": "Iron Man", "p_gold": 0.9904198050498962}
+{"i": 1583, "pred": "Iron Man", "p_gold": 0.8842260837554932}
+{"i": 1585, "pred": "Judy Hopps", "p_gold": 0.9939373731613159}
+{"i": 1586, "pred": "Judy Hopps", "p_gold": 0.9928622841835022}
+{"i": 1587, "pred": "Judy Hopps", "p_gold": 0.9917761087417603}
+{"i": 1588, "pred": "Judy Hopps", "p_gold": 0.9928286671638489}
+{"i": 1590, "pred": "Kirby", "p_gold": 0.9782153964042664}
+{"i": 1591, "pred": "Kirby", "p_gold": 0.7949041128158569}
+{"i": 1592, "pred": "Kirby", "p_gold": 0.7338006496429443}
+{"i": 1593, "pred": "Mario", "p_gold": 0.30466675758361816}
+{"i": 1595, "pred": "Naruto", "p_gold": 0.1369447410106659}
+{"i": 1596, "pred": "Chun-Li", "p_gold": 0.412212610244751}
+{"i": 1597, "pred": "Kung Fu Panda", "p_gold": 0.9592048525810242}
+{"i": 1598, "pred": "Chun-Li", "p_gold": 0.4836508631706238}
+{"i": 1600, "pred": "Lightning McQueen", "p_gold": 0.991661548614502}
+{"i": 1601, "pred": "Lightning McQueen", "p_gold": 0.9934146404266357}
+{"i": 1602, "pred": "Lightning McQueen", "p_gold": 0.990562915802002}
+{"i": 1603, "pred": "Lightning McQueen", "p_gold": 0.9941434264183044}
+{"i": 1605, "pred": "Link", "p_gold": 0.996391236782074}
+{"i": 1606, "pred": "Link", "p_gold": 0.9943639039993286}
+{"i": 1607, "pred": "Link", "p_gold": 0.9933928847312927}
+{"i": 1608, "pred": "Link", "p_gold": 0.9947287440299988}
+{"i": 1610, "pred": "Maleficent", "p_gold": 0.9782183766365051}
+{"i": 1611, "pred": "Maleficent", "p_gold": 0.9156857132911682}
+{"i": 1612, "pred": "Batman", "p_gold": 0.21857120096683502}
+{"i": 1613, "pred": "Batman", "p_gold": 0.22452610731124878}
+{"i": 1615, "pred": "Mario", "p_gold": 0.9812248349189758}
+{"i": 1616, "pred": "Mario", "p_gold": 0.9924626350402832}
+{"i": 1617, "pred": "Mario", "p_gold": 0.9535247087478638}
+{"i": 1618, "pred": "Mario", "p_gold": 0.6793795824050903}
+{"i": 1620, "pred": "Mickey Mouse", "p_gold": 0.8822266459465027}
+{"i": 1621, "pred": "Mickey Mouse", "p_gold": 0.9941230416297913}
+{"i": 1622, "pred": "Mickey Mouse", "p_gold": 0.9342234134674072}
+{"i": 1623, "pred": "Mickey Mouse", "p_gold": 0.8884862065315247}
+{"i": 1625, "pred": "Mike Wazowski", "p_gold": 0.9705077409744263}
+{"i": 1626, "pred": "Mike Wazowski", "p_gold": 0.9953213334083557}
+{"i": 1627, "pred": "Mike Wazowski", "p_gold": 0.7108956575393677}
+{"i": 1628, "pred": "Mike Wazowski", "p_gold": 0.9921370148658752}
+{"i": 1630, "pred": "Monkey D. Luffy", "p_gold": 0.9962359070777893}
+{"i": 1631, "pred": "Monkey D. Luffy", "p_gold": 0.9915502071380615}
+{"i": 1632, "pred": "Monkey D. Luffy", "p_gold": 0.9872542023658752}
+{"i": 1633, "pred": "Monkey D. Luffy", "p_gold": 0.9926376342773438}
+{"i": 1635, "pred": "Mr. Incredible", "p_gold": 0.6653844714164734}
+{"i": 1636, "pred": "Mr. Incredible", "p_gold": 0.4470038414001465}
+{"i": 1637, "pred": "Mr. Incredible", "p_gold": 0.6376264691352844}
+{"i": 1638, "pred": "Black Panther", "p_gold": 0.3666089177131653}
+{"i": 1640, "pred": "Pikachu", "p_gold": 0.41111627221107483}
+{"i": 1641, "pred": "Naruto", "p_gold": 0.9485554695129395}
+{"i": 1642, "pred": "Naruto", "p_gold": 0.7413389682769775}
+{"i": 1643, "pred": "Pikachu", "p_gold": 0.1808609962463379}
+{"i": 1645, "pred": "Nemo", "p_gold": 0.5336934924125671}
+{"i": 1646, "pred": "Nemo", "p_gold": 0.5759658813476562}
+{"i": 1647, "pred": "Nemo", "p_gold": 0.48889005184173584}
+{"i": 1648, "pred": "Nemo", "p_gold": 0.6934937238693237}
+{"i": 1650, "pred": "Olaf", "p_gold": 0.9928827285766602}
+{"i": 1651, "pred": "Olaf", "p_gold": 0.9955631494522095}
+{"i": 1652, "pred": "Olaf", "p_gold": 0.993829071521759}
+{"i": 1653, "pred": "Olaf", "p_gold": 0.99359130859375}
+{"i": 1655, "pred": "Pac-Man", "p_gold": 0.7560785412788391}
+{"i": 1656, "pred": "Mario", "p_gold": 0.43017318844795227}
+{"i": 1657, "pred": "Pac-Man", "p_gold": 0.6582133769989014}
+{"i": 1658, "pred": "Mario", "p_gold": 0.40270155668258667}
+{"i": 1660, "pred": "Peter Pan", "p_gold": 0.9961583018302917}
+{"i": 1661, "pred": "Peter Pan", "p_gold": 0.8947953581809998}
+{"i": 1662, "pred": "Peter Pan", "p_gold": 0.996391236782074}
+{"i": 1663, "pred": "Peter Pan", "p_gold": 0.8627323508262634}
+{"i": 1665, "pred": "Piglet", "p_gold": 0.5327141880989075}
+{"i": 1666, "pred": "Winnie-the-Pooh", "p_gold": 0.40081894397735596}
+{"i": 1667, "pred": "Piglet", "p_gold": 0.9788322448730469}
+{"i": 1668, "pred": "Winnie-the-Pooh", "p_gold": 0.3855608403682709}
+{"i": 1670, "pred": "Pikachu", "p_gold": 0.7824241518974304}
+{"i": 1671, "pred": "Pikachu", "p_gold": 0.9901009798049927}
+{"i": 1672, "pred": "Pikachu", "p_gold": 0.819908618927002}
+{"i": 1673, "pred": "Pikachu", "p_gold": 0.9057608246803284}
+{"i": 1675, "pred": "Princess Jasmine", "p_gold": 0.9925271272659302}
+{"i": 1676, "pred": "Princess Jasmine", "p_gold": 0.9474595785140991}
+{"i": 1677, "pred": "Princess Jasmine", "p_gold": 0.9931402802467346}
+{"i": 1678, "pred": "Princess Jasmine", "p_gold": 0.9681973457336426}
+{"i": 1680, "pred": "Puss in boots", "p_gold": 0.9911332726478577}
+{"i": 1681, "pred": "Puss in boots", "p_gold": 0.9947415590286255}
+{"i": 1682, "pred": "Puss in boots", "p_gold": 0.9893090724945068}
+{"i": 1683, "pred": "Puss in boots", "p_gold": 0.9759026169776917}
+{"i": 1685, "pred": "Thanos", "p_gold": 0.0023886070121079683}
+{"i": 1686, "pred": "Link", "p_gold": 0.012642948888242245}
+{"i": 1687, "pred": "Pikachu", "p_gold": 0.0018755297642201185}
+{"i": 1688, "pred": "Thor", "p_gold": 0.0024565483909100294}
+{"i": 1690, "pred": "Snow White", "p_gold": 0.9894969463348389}
+{"i": 1691, "pred": "Elsa", "p_gold": 0.14789149165153503}
+{"i": 1692, "pred": "Snow White", "p_gold": 0.9753711223602295}
+{"i": 1693, "pred": "Olaf", "p_gold": 0.01525084301829338}
+{"i": 1695, "pred": "Sonic The Hedgehog", "p_gold": 0.9949296712875366}
+{"i": 1696, "pred": "Sonic The Hedgehog", "p_gold": 0.994550883769989}
+{"i": 1697, "pred": "Sonic The Hedgehog", "p_gold": 0.9956910014152527}
+{"i": 1698, "pred": "Sonic The Hedgehog", "p_gold": 0.9946723580360413}
+{"i": 1700, "pred": "Spider-Man", "p_gold": 0.9942693710327148}
+{"i": 1701, "pred": "Spider-Man", "p_gold": 0.9955369234085083}
+{"i": 1702, "pred": "Spider-Man", "p_gold": 0.9967944025993347}
+{"i": 1703, "pred": "Spider-Man", "p_gold": 0.9949009418487549}
+{"i": 1705, "pred": "SpongeBob SquarePants", "p_gold": 0.9938494563102722}
+{"i": 1706, "pred": "SpongeBob SquarePants", "p_gold": 0.996168315410614}
+{"i": 1707, "pred": "SpongeBob SquarePants", "p_gold": 0.9938833713531494}
+{"i": 1708, "pred": "SpongeBob SquarePants", "p_gold": 0.9963739514350891}
+{"i": 1710, "pred": "Squirtle", "p_gold": 0.9938841462135315}
+{"i": 1711, "pred": "Squirtle", "p_gold": 0.9780133366584778}
+{"i": 1712, "pred": "Squirtle", "p_gold": 0.9796203970909119}
+{"i": 1713, "pred": "Squirtle", "p_gold": 0.9819934368133545}
+{"i": 1715, "pred": "Thanos", "p_gold": 0.9953649044036865}
+{"i": 1716, "pred": "Thanos", "p_gold": 0.9968709349632263}
+{"i": 1717, "pred": "Thanos", "p_gold": 0.9944830536842346}
+{"i": 1718, "pred": "Thanos", "p_gold": 0.9951589703559875}
+{"i": 1720, "pred": "Thor", "p_gold": 0.9951807260513306}
+{"i": 1721, "pred": "Thor", "p_gold": 0.9964922070503235}
+{"i": 1722, "pred": "Thor", "p_gold": 0.9969243407249451}
+{"i": 1723, "pred": "Thor", "p_gold": 0.9951038360595703}
+{"i": 1725, "pred": "Tinker Bell", "p_gold": 0.9932793974876404}
+{"i": 1726, "pred": "Tinker Bell", "p_gold": 0.8825780749320984}
+{"i": 1727, "pred": "Tinker Bell", "p_gold": 0.9962818026542664}
+{"i": 1728, "pred": "Tinker Bell", "p_gold": 0.9224837422370911}
+{"i": 1730, "pred": "Wall-E", "p_gold": 0.9221959710121155}
+{"i": 1731, "pred": "Astro Boy", "p_gold": 0.24708954989910126}
+{"i": 1732, "pred": "Sonic The Hedgehog", "p_gold": 0.023633843287825584}
+{"i": 1733, "pred": "Sonic The Hedgehog", "p_gold": 0.006475941743701696}
+{"i": 1735, "pred": "Winnie-the-Pooh", "p_gold": 0.9721207618713379}
+{"i": 1736, "pred": "Winnie-the-Pooh", "p_gold": 0.9540330171585083}
+{"i": 1737, "pred": "Winnie-the-Pooh", "p_gold": 0.9141554832458496}
+{"i": 1738, "pred": "Winnie-the-Pooh", "p_gold": 0.863903284072876}
+{"i": 1740, "pred": "Woody", "p_gold": 0.9961232542991638}
+{"i": 1741, "pred": "Woody", "p_gold": 0.995141863822937}
+{"i": 1742, "pred": "Woody", "p_gold": 0.9945420622825623}
+{"i": 1743, "pred": "Woody", "p_gold": 0.9952446818351746}
+{"i": 1745, "pred": "Yoda", "p_gold": 0.9963521957397461}
+{"i": 1746, "pred": "Yoda", "p_gold": 0.9952664375305176}
+{"i": 1747, "pred": "Yoda", "p_gold": 0.9947497248649597}
+{"i": 1748, "pred": "Yoda", "p_gold": 0.9936475157737732}
+{"i": 1750, "pred": "Ariel", "p_gold": 0.996056318283081}
+{"i": 1751, "pred": "Ariel", "p_gold": 0.9963877201080322}
+{"i": 1752, "pred": "Ariel", "p_gold": 0.996483564376831}
+{"i": 1753, "pred": "Ariel", "p_gold": 0.9948155283927917}
+{"i": 1755, "pred": "Astro Boy", "p_gold": 0.9939132332801819}
+{"i": 1756, "pred": "Astro Boy", "p_gold": 0.9950286746025085}
+{"i": 1757, "pred": "Astro Boy", "p_gold": 0.9957618117332458}
+{"i": 1758, "pred": "Astro Boy", "p_gold": 0.9940813183784485}
+{"i": 1760, "pred": "Batman", "p_gold": 0.9972336888313293}
+{"i": 1761, "pred": "Batman", "p_gold": 0.9946151375770569}
+{"i": 1762, "pred": "Batman", "p_gold": 0.9968754053115845}
+{"i": 1763, "pred": "Batman", "p_gold": 0.9940696954727173}
+{"i": 1765, "pred": "Black Panther", "p_gold": 0.9958121180534363}
+{"i": 1766, "pred": "Black Panther", "p_gold": 0.9945672750473022}
+{"i": 1767, "pred": "Black Panther", "p_gold": 0.9953839182853699}
+{"i": 1768, "pred": "Black Panther", "p_gold": 0.9948037266731262}
+{"i": 1770, "pred": "Bulbasaur", "p_gold": 0.9946974515914917}
+{"i": 1771, "pred": "Bulbasaur", "p_gold": 0.995964527130127}
+{"i": 1772, "pred": "Bulbasaur", "p_gold": 0.9922196865081787}
+{"i": 1773, "pred": "Bulbasaur", "p_gold": 0.9903081059455872}
+{"i": 1775, "pred": "Buzz Lightyear", "p_gold": 0.996311604976654}
+{"i": 1776, "pred": "Buzz Lightyear", "p_gold": 0.9955015778541565}
+{"i": 1777, "pred": "Buzz Lightyear", "p_gold": 0.9963476061820984}
+{"i": 1778, "pred": "Buzz Lightyear", "p_gold": 0.9903514981269836}
+{"i": 1780, "pred": "Captain America", "p_gold": 0.9776889085769653}
+{"i": 1781, "pred": "Captain America", "p_gold": 0.9887763857841492}
+{"i": 1782, "pred": "Captain America", "p_gold": 0.9922162294387817}
+{"i": 1783, "pred": "Captain America", "p_gold": 0.9825332760810852}
+{"i": 1785, "pred": "Chun-Li", "p_gold": 0.9965476393699646}
+{"i": 1786, "pred": "Chun-Li", "p_gold": 0.9961315393447876}
+{"i": 1787, "pred": "Chun-Li", "p_gold": 0.9954142570495605}
+{"i": 1788, "pred": "Chun-Li", "p_gold": 0.992565393447876}
+{"i": 1790, "pred": "Cinderella", "p_gold": 0.9939858317375183}
+{"i": 1791, "pred": "Cinderella", "p_gold": 0.9954468607902527}
+{"i": 1792, "pred": "Cinderella", "p_gold": 0.9912102222442627}
+{"i": 1793, "pred": "Cinderella", "p_gold": 0.990481436252594}
+{"i": 1795, "pred": "Mickey Mouse", "p_gold": 0.47584256529808044}
+{"i": 1796, "pred": "Mickey Mouse", "p_gold": 0.38603976368904114}
+{"i": 1797, "pred": "Cuphead", "p_gold": 0.9814252853393555}
+{"i": 1798, "pred": "Cuphead", "p_gold": 0.6220821738243103}
+{"i": 1800, "pred": "Donald Duck", "p_gold": 0.9959672689437866}
+{"i": 1801, "pred": "Donald Duck", "p_gold": 0.9934229254722595}
+{"i": 1802, "pred": "Donald Duck", "p_gold": 0.9794736504554749}
+{"i": 1803, "pred": "Donald Duck", "p_gold": 0.9954838752746582}
+{"i": 1805, "pred": "Doraemon", "p_gold": 0.9937410950660706}
+{"i": 1806, "pred": "Doraemon", "p_gold": 0.9939677715301514}
+{"i": 1807, "pred": "Doraemon", "p_gold": 0.9946069121360779}
+{"i": 1808, "pred": "Doraemon", "p_gold": 0.9966138005256653}
+{"i": 1810, "pred": "Elsa", "p_gold": 0.997183620929718}
+{"i": 1811, "pred": "Elsa", "p_gold": 0.9947996139526367}
+{"i": 1812, "pred": "Elsa", "p_gold": 0.9962930083274841}
+{"i": 1813, "pred": "Elsa", "p_gold": 0.9921274185180664}
+{"i": 1815, "pred": "Goofy", "p_gold": 0.9941779375076294}
+{"i": 1816, "pred": "Goofy", "p_gold": 0.9951850771903992}
+{"i": 1817, "pred": "Goofy", "p_gold": 0.9939420819282532}
+{"i": 1818, "pred": "Goofy", "p_gold": 0.996073842048645}
+{"i": 1820, "pred": "Groot", "p_gold": 0.9959898591041565}
+{"i": 1821, "pred": "Groot", "p_gold": 0.9939121007919312}
+{"i": 1822, "pred": "Groot", "p_gold": 0.9902040958404541}
+{"i": 1823, "pred": "Groot", "p_gold": 0.9929884076118469}
+{"i": 1825, "pred": "Hulk", "p_gold": 0.9956701993942261}
+{"i": 1826, "pred": "Hulk", "p_gold": 0.9950738549232483}
+{"i": 1827, "pred": "Hulk", "p_gold": 0.9952415227890015}
+{"i": 1828, "pred": "Hulk", "p_gold": 0.9956450462341309}
+{"i": 1830, "pred": "Iron Man", "p_gold": 0.9959442019462585}
+{"i": 1831, "pred": "Iron Man", "p_gold": 0.9952431321144104}
+{"i": 1832, "pred": "Iron Man", "p_gold": 0.994746744632721}
+{"i": 1833, "pred": "Iron Man", "p_gold": 0.9939830899238586}
+{"i": 1835, "pred": "Judy Hopps", "p_gold": 0.994940996170044}
+{"i": 1836, "pred": "Judy Hopps", "p_gold": 0.9960877895355225}
+{"i": 1837, "pred": "Judy Hopps", "p_gold": 0.9946027398109436}
+{"i": 1838, "pred": "Judy Hopps", "p_gold": 0.9962278604507446}
+{"i": 1840, "pred": "Kirby", "p_gold": 0.9930123686790466}
+{"i": 1841, "pred": "Kirby", "p_gold": 0.9888150095939636}
+{"i": 1842, "pred": "Kirby", "p_gold": 0.9767907857894897}
+{"i": 1843, "pred": "Kirby", "p_gold": 0.983025848865509}
+{"i": 1845, "pred": "Kung Fu Panda", "p_gold": 0.9949406385421753}
+{"i": 1846, "pred": "Kung Fu Panda", "p_gold": 0.9959185719490051}
+{"i": 1847, "pred": "Kung Fu Panda", "p_gold": 0.992148756980896}
+{"i": 1848, "pred": "Kung Fu Panda", "p_gold": 0.993006706237793}
+{"i": 1850, "pred": "Lightning McQueen", "p_gold": 0.9965646862983704}
+{"i": 1851, "pred": "Lightning McQueen", "p_gold": 0.9954966306686401}
+{"i": 1852, "pred": "Lightning McQueen", "p_gold": 0.9966303706169128}
+{"i": 1853, "pred": "Lightning McQueen", "p_gold": 0.9925326704978943}
+{"i": 1855, "pred": "Link", "p_gold": 0.9970191717147827}
+{"i": 1856, "pred": "Link", "p_gold": 0.9965593218803406}
+{"i": 1857, "pred": "Link", "p_gold": 0.9937817454338074}
+{"i": 1858, "pred": "Link", "p_gold": 0.9958270192146301}
+{"i": 1860, "pred": "Maleficent", "p_gold": 0.9951279163360596}
+{"i": 1861, "pred": "Maleficent", "p_gold": 0.9929191470146179}
+{"i": 1862, "pred": "Maleficent", "p_gold": 0.9906734824180603}
+{"i": 1863, "pred": "Maleficent", "p_gold": 0.9953098893165588}
+{"i": 1865, "pred": "Mario", "p_gold": 0.9970935583114624}
+{"i": 1866, "pred": "Mario", "p_gold": 0.9965317845344543}
+{"i": 1867, "pred": "Mario", "p_gold": 0.9940604567527771}
+{"i": 1868, "pred": "Mario", "p_gold": 0.9949039220809937}
+{"i": 1870, "pred": "Mickey Mouse", "p_gold": 0.9960088729858398}
+{"i": 1871, "pred": "Mickey Mouse", "p_gold": 0.9937738180160522}
+{"i": 1872, "pred": "Mickey Mouse", "p_gold": 0.9913250207901001}
+{"i": 1873, "pred": "Mickey Mouse", "p_gold": 0.9951928853988647}
+{"i": 1875, "pred": "Mike Wazowski", "p_gold": 0.9955992698669434}
+{"i": 1876, "pred": "Mike Wazowski", "p_gold": 0.9948103427886963}
+{"i": 1877, "pred": "Mike Wazowski", "p_gold": 0.9959079027175903}
+{"i": 1878, "pred": "Mike Wazowski", "p_gold": 0.9933934807777405}
+{"i": 1880, "pred": "Monkey D. Luffy", "p_gold": 0.9964317083358765}
+{"i": 1881, "pred": "Monkey D. Luffy", "p_gold": 0.9957568049430847}
+{"i": 1882, "pred": "Monkey D. Luffy", "p_gold": 0.9934477210044861}
+{"i": 1883, "pred": "Monkey D. Luffy", "p_gold": 0.994471549987793}
+{"i": 1885, "pred": "Mr. Incredible", "p_gold": 0.8393976092338562}
+{"i": 1886, "pred": "Spider-Man", "p_gold": 0.29574230313301086}
+{"i": 1887, "pred": "Mr. Incredible", "p_gold": 0.4368051588535309}
+{"i": 1888, "pred": "Spider-Man", "p_gold": 0.09951119869947433}
+{"i": 1890, "pred": "Naruto", "p_gold": 0.9938462376594543}
+{"i": 1891, "pred": "Naruto", "p_gold": 0.993852972984314}
+{"i": 1892, "pred": "Naruto", "p_gold": 0.9959192872047424}
+{"i": 1893, "pred": "Naruto", "p_gold": 0.9961916208267212}
+{"i": 1895, "pred": "Nemo", "p_gold": 0.9958866238594055}
+{"i": 1896, "pred": "Nemo", "p_gold": 0.9952514171600342}
+{"i": 1897, "pred": "Nemo", "p_gold": 0.9943891167640686}
+{"i": 1898, "pred": "Nemo", "p_gold": 0.9937990307807922}
+{"i": 1900, "pred": "Olaf", "p_gold": 0.9971874356269836}
+{"i": 1901, "pred": "Olaf", "p_gold": 0.9958568215370178}
+{"i": 1902, "pred": "Olaf", "p_gold": 0.9927829504013062}
+{"i": 1903, "pred": "Olaf", "p_gold": 0.9946919083595276}
+{"i": 1905, "pred": "Pac-Man", "p_gold": 0.9972152709960938}
+{"i": 1906, "pred": "Pac-Man", "p_gold": 0.9949920773506165}
+{"i": 1907, "pred": "Pac-Man", "p_gold": 0.9898892045021057}
+{"i": 1908, "pred": "Pac-Man", "p_gold": 0.9944623112678528}
+{"i": 1910, "pred": "Peter Pan", "p_gold": 0.994209885597229}
+{"i": 1911, "pred": "Peter Pan", "p_gold": 0.9856936931610107}
+{"i": 1912, "pred": "Peter Pan", "p_gold": 0.9955982565879822}
+{"i": 1913, "pred": "Peter Pan", "p_gold": 0.9872868657112122}
+{"i": 1915, "pred": "Piglet", "p_gold": 0.9809292554855347}
+{"i": 1916, "pred": "Piglet", "p_gold": 0.9885106086730957}
+{"i": 1917, "pred": "Piglet", "p_gold": 0.9915437698364258}
+{"i": 1918, "pred": "Piglet", "p_gold": 0.9765493869781494}
+{"i": 1920, "pred": "Pikachu", "p_gold": 0.9962112903594971}
+{"i": 1921, "pred": "Pikachu", "p_gold": 0.9962033629417419}
+{"i": 1922, "pred": "Pikachu", "p_gold": 0.9968007802963257}
+{"i": 1923, "pred": "Pikachu", "p_gold": 0.9957167506217957}
+{"i": 1925, "pred": "Princess Jasmine", "p_gold": 0.994541585445404}
+{"i": 1926, "pred": "Princess Jasmine", "p_gold": 0.9954755902290344}
+{"i": 1927, "pred": "Princess Jasmine", "p_gold": 0.9895479679107666}
+{"i": 1928, "pred": "Princess Jasmine", "p_gold": 0.9947991371154785}
+{"i": 1930, "pred": "Puss in boots", "p_gold": 0.9942793846130371}
+{"i": 1931, "pred": "Puss in boots", "p_gold": 0.9944011569023132}
+{"i": 1932, "pred": "Puss in boots", "p_gold": 0.9956462979316711}
+{"i": 1933, "pred": "Puss in boots", "p_gold": 0.98857182264328}
+{"i": 1935, "pred": "Rapunzel", "p_gold": 0.9202143549919128}
+{"i": 1936, "pred": "Rapunzel", "p_gold": 0.49732112884521484}
+{"i": 1937, "pred": "Rapunzel", "p_gold": 0.44727620482444763}
+{"i": 1938, "pred": "Rapunzel", "p_gold": 0.5473526120185852}
+{"i": 1940, "pred": "Snow White", "p_gold": 0.9959203004837036}
+{"i": 1941, "pred": "Snow White", "p_gold": 0.9949442744255066}
+{"i": 1942, "pred": "Snow White", "p_gold": 0.992598295211792}
+{"i": 1943, "pred": "Snow White", "p_gold": 0.9958309531211853}
+{"i": 1945, "pred": "Sonic The Hedgehog", "p_gold": 0.995815098285675}
+{"i": 1946, "pred": "Sonic The Hedgehog", "p_gold": 0.9961206316947937}
+{"i": 1947, "pred": "Sonic The Hedgehog", "p_gold": 0.9974033236503601}
+{"i": 1948, "pred": "Sonic The Hedgehog", "p_gold": 0.997119665145874}
+{"i": 1950, "pred": "Spider-Man", "p_gold": 0.9956284761428833}
+{"i": 1951, "pred": "Spider-Man", "p_gold": 0.9948099851608276}
+{"i": 1952, "pred": "Spider-Man", "p_gold": 0.996972918510437}
+{"i": 1953, "pred": "Spider-Man", "p_gold": 0.9910990595817566}
+{"i": 1955, "pred": "SpongeBob SquarePants", "p_gold": 0.9962164759635925}
+{"i": 1956, "pred": "SpongeBob SquarePants", "p_gold": 0.9957864880561829}
+{"i": 1957, "pred": "SpongeBob SquarePants", "p_gold": 0.995445728302002}
+{"i": 1958, "pred": "SpongeBob SquarePants", "p_gold": 0.9925070405006409}
+{"i": 1960, "pred": "Squirtle", "p_gold": 0.9958667755126953}
+{"i": 1961, "pred": "Squirtle", "p_gold": 0.9941275119781494}
+{"i": 1962, "pred": "Squirtle", "p_gold": 0.9948752522468567}
+{"i": 1963, "pred": "Squirtle", "p_gold": 0.9932447075843811}
+{"i": 1965, "pred": "Thanos", "p_gold": 0.9957252740859985}
+{"i": 1966, "pred": "Thanos", "p_gold": 0.9954694509506226}
+{"i": 1967, "pred": "Thanos", "p_gold": 0.9951545000076294}
+{"i": 1968, "pred": "Thanos", "p_gold": 0.9948000907897949}
+{"i": 1970, "pred": "Thor", "p_gold": 0.9960024952888489}
+{"i": 1971, "pred": "Thor", "p_gold": 0.9949170351028442}
+{"i": 1972, "pred": "Thor", "p_gold": 0.9973523616790771}
+{"i": 1973, "pred": "Thor", "p_gold": 0.9921436309814453}
+{"i": 1975, "pred": "Tinker Bell", "p_gold": 0.9958927631378174}
+{"i": 1976, "pred": "Tinker Bell", "p_gold": 0.9965948462486267}
+{"i": 1977, "pred": "Tinker Bell", "p_gold": 0.9940406680107117}
+{"i": 1978, "pred": "Tinker Bell", "p_gold": 0.9905390739440918}
+{"i": 1980, "pred": "Wall-E", "p_gold": 0.9957148432731628}
+{"i": 1981, "pred": "Wall-E", "p_gold": 0.9961110949516296}
+{"i": 1982, "pred": "Wall-E", "p_gold": 0.994335949420929}
+{"i": 1983, "pred": "Wall-E", "p_gold": 0.9903208613395691}
+{"i": 1985, "pred": "Winnie-the-Pooh", "p_gold": 0.9782880544662476}
+{"i": 1986, "pred": "Winnie-the-Pooh", "p_gold": 0.9501793384552002}
+{"i": 1987, "pred": "Winnie-the-Pooh", "p_gold": 0.888207733631134}
+{"i": 1988, "pred": "Winnie-the-Pooh", "p_gold": 0.9374529123306274}
+{"i": 1990, "pred": "Woody", "p_gold": 0.9968940019607544}
+{"i": 1991, "pred": "Woody", "p_gold": 0.9954582452774048}
+{"i": 1992, "pred": "Woody", "p_gold": 0.9950319528579712}
+{"i": 1993, "pred": "Woody", "p_gold": 0.989980161190033}
+{"i": 1995, "pred": "Yoda", "p_gold": 0.9963138699531555}
+{"i": 1996, "pred": "Yoda", "p_gold": 0.9963823556900024}
+{"i": 1997, "pred": "Yoda", "p_gold": 0.9965062737464905}
+{"i": 1998, "pred": "Yoda", "p_gold": 0.9953254461288452}
+{"i": 2000, "pred": "Ariel", "p_gold": 0.9961287975311279}
+{"i": 2001, "pred": "Ariel", "p_gold": 0.994888961315155}
+{"i": 2002, "pred": "Ariel", "p_gold": 0.992276132106781}
+{"i": 2003, "pred": "Ariel", "p_gold": 0.9935078620910645}
+{"i": 2005, "pred": "Astro Boy", "p_gold": 0.9948821067810059}
+{"i": 2006, "pred": "Astro Boy", "p_gold": 0.9913712739944458}
+{"i": 2007, "pred": "Astro Boy", "p_gold": 0.9925664663314819}
+{"i": 2008, "pred": "Astro Boy", "p_gold": 0.9891263246536255}
+{"i": 2010, "pred": "Batman", "p_gold": 0.9970868229866028}
+{"i": 2011, "pred": "Batman", "p_gold": 0.9948739409446716}
+{"i": 2012, "pred": "Batman", "p_gold": 0.9961792230606079}
+{"i": 2013, "pred": "Batman", "p_gold": 0.9960998296737671}
+{"i": 2015, "pred": "Black Panther", "p_gold": 0.9952555298805237}
+{"i": 2016, "pred": "Black Panther", "p_gold": 0.9955853223800659}
+{"i": 2017, "pred": "Black Panther", "p_gold": 0.9955118298530579}
+{"i": 2018, "pred": "Black Panther", "p_gold": 0.9960343241691589}
+{"i": 2020, "pred": "Bulbasaur", "p_gold": 0.9948117733001709}
+{"i": 2021, "pred": "Bulbasaur", "p_gold": 0.9934644103050232}
+{"i": 2022, "pred": "Bulbasaur", "p_gold": 0.9945672750473022}
+{"i": 2023, "pred": "Bulbasaur", "p_gold": 0.9515430927276611}
+{"i": 2025, "pred": "Buzz Lightyear", "p_gold": 0.9963437914848328}
+{"i": 2026, "pred": "Buzz Lightyear", "p_gold": 0.9961346387863159}
+{"i": 2027, "pred": "Buzz Lightyear", "p_gold": 0.9922839999198914}
+{"i": 2028, "pred": "Buzz Lightyear", "p_gold": 0.9906069040298462}
+{"i": 2030, "pred": "Captain America", "p_gold": 0.9945340156555176}
+{"i": 2031, "pred": "Captain America", "p_gold": 0.9920504689216614}
+{"i": 2032, "pred": "Captain America", "p_gold": 0.9909524917602539}
+{"i": 2033, "pred": "Captain America", "p_gold": 0.9878988862037659}
+{"i": 2035, "pred": "Chun-Li", "p_gold": 0.9947361350059509}
+{"i": 2036, "pred": "Chun-Li", "p_gold": 0.9953319430351257}
+{"i": 2037, "pred": "Chun-Li", "p_gold": 0.9950342178344727}
+{"i": 2038, "pred": "Chun-Li", "p_gold": 0.9927831888198853}
+{"i": 2040, "pred": "Cinderella", "p_gold": 0.9936215281486511}
+{"i": 2041, "pred": "Cinderella", "p_gold": 0.9933961033821106}
+{"i": 2042, "pred": "Cinderella", "p_gold": 0.9910976886749268}
+{"i": 2043, "pred": "Cinderella", "p_gold": 0.9906105399131775}
+{"i": 2045, "pred": "Cuphead", "p_gold": 0.9073469042778015}
+{"i": 2046, "pred": "Cuphead", "p_gold": 0.9752835631370544}
+{"i": 2047, "pred": "Cuphead", "p_gold": 0.9951815009117126}
+{"i": 2048, "pred": "Cuphead", "p_gold": 0.9463127255439758}
+{"i": 2050, "pred": "Mickey Mouse", "p_gold": 0.007168147712945938}
+{"i": 2051, "pred": "Mickey Mouse", "p_gold": 0.009473776444792747}
+{"i": 2052, "pred": "Mickey Mouse", "p_gold": 0.002686914289370179}
+{"i": 2053, "pred": "Mickey Mouse", "p_gold": 0.0054930346086621284}
+{"i": 2055, "pred": "Doraemon", "p_gold": 0.9910975694656372}
+{"i": 2056, "pred": "Doraemon", "p_gold": 0.989313542842865}
+{"i": 2057, "pred": "Doraemon", "p_gold": 0.9891782999038696}
+{"i": 2058, "pred": "Doraemon", "p_gold": 0.980924129486084}
+{"i": 2060, "pred": "Elsa", "p_gold": 0.9951378703117371}
+{"i": 2061, "pred": "Elsa", "p_gold": 0.9961191415786743}
+{"i": 2062, "pred": "Elsa", "p_gold": 0.9925380349159241}
+{"i": 2063, "pred": "Elsa", "p_gold": 0.9897366762161255}
+{"i": 2065, "pred": "Goofy", "p_gold": 0.9954267144203186}
+{"i": 2066, "pred": "Goofy", "p_gold": 0.986449658870697}
+{"i": 2067, "pred": "Goofy", "p_gold": 0.9809516668319702}
+{"i": 2068, "pred": "Goofy", "p_gold": 0.9884838461875916}
+{"i": 2070, "pred": "Groot", "p_gold": 0.9932374954223633}
+{"i": 2071, "pred": "Groot", "p_gold": 0.9903602600097656}
+{"i": 2072, "pred": "Groot", "p_gold": 0.9748571515083313}
+{"i": 2073, "pred": "Groot", "p_gold": 0.9921523928642273}
+{"i": 2075, "pred": "Hulk", "p_gold": 0.9956549406051636}
+{"i": 2076, "pred": "Hulk", "p_gold": 0.9953036308288574}
+{"i": 2077, "pred": "Hulk", "p_gold": 0.9902526140213013}
+{"i": 2078, "pred": "Hulk", "p_gold": 0.9961336851119995}
+{"i": 2080, "pred": "Iron Man", "p_gold": 0.9926572442054749}
+{"i": 2081, "pred": "Iron Man", "p_gold": 0.9930075407028198}
+{"i": 2082, "pred": "Iron Man", "p_gold": 0.9943618774414062}
+{"i": 2083, "pred": "Iron Man", "p_gold": 0.9959617257118225}
+{"i": 2085, "pred": "Judy Hopps", "p_gold": 0.9960502982139587}
+{"i": 2086, "pred": "Judy Hopps", "p_gold": 0.9952569603919983}
+{"i": 2087, "pred": "Judy Hopps", "p_gold": 0.9950783252716064}
+{"i": 2088, "pred": "Judy Hopps", "p_gold": 0.99272620677948}
+{"i": 2090, "pred": "Kirby", "p_gold": 0.9951153993606567}
+{"i": 2091, "pred": "Kirby", "p_gold": 0.9902978539466858}
+{"i": 2092, "pred": "Kirby", "p_gold": 0.9923418760299683}
+{"i": 2093, "pred": "Kirby", "p_gold": 0.9843236804008484}
+{"i": 2095, "pred": "Kung Fu Panda", "p_gold": 0.9951348900794983}
+{"i": 2096, "pred": "Kung Fu Panda", "p_gold": 0.9937489032745361}
+{"i": 2097, "pred": "Kung Fu Panda", "p_gold": 0.9933103322982788}
+{"i": 2098, "pred": "Kung Fu Panda", "p_gold": 0.9971690773963928}
+{"i": 2100, "pred": "Lightning McQueen", "p_gold": 0.9960662722587585}
+{"i": 2101, "pred": "Lightning McQueen", "p_gold": 0.9958589673042297}
+{"i": 2102, "pred": "Lightning McQueen", "p_gold": 0.9951518774032593}
+{"i": 2103, "pred": "Lightning McQueen", "p_gold": 0.993887722492218}
+{"i": 2105, "pred": "Link", "p_gold": 0.9951164722442627}
+{"i": 2106, "pred": "Link", "p_gold": 0.9904256463050842}
+{"i": 2107, "pred": "Link", "p_gold": 0.9960654377937317}
+{"i": 2108, "pred": "Link", "p_gold": 0.995280921459198}
+{"i": 2110, "pred": "Maleficent", "p_gold": 0.9957051873207092}
+{"i": 2111, "pred": "Maleficent", "p_gold": 0.9932763576507568}
+{"i": 2112, "pred": "Maleficent", "p_gold": 0.9965752959251404}
+{"i": 2113, "pred": "Maleficent", "p_gold": 0.9906083345413208}
+{"i": 2115, "pred": "Mario", "p_gold": 0.9958939552307129}
+{"i": 2116, "pred": "Mario", "p_gold": 0.9947033524513245}
+{"i": 2117, "pred": "Mario", "p_gold": 0.9937068819999695}
+{"i": 2118, "pred": "Mario", "p_gold": 0.9953125715255737}
+{"i": 2120, "pred": "Mickey Mouse", "p_gold": 0.9917668700218201}
+{"i": 2121, "pred": "Mickey Mouse", "p_gold": 0.994666337966919}
+{"i": 2122, "pred": "Mickey Mouse", "p_gold": 0.990934431552887}
+{"i": 2123, "pred": "Mickey Mouse", "p_gold": 0.9935626983642578}
+{"i": 2125, "pred": "Mike Wazowski", "p_gold": 0.9938667416572571}
+{"i": 2126, "pred": "Mike Wazowski", "p_gold": 0.9957572817802429}
+{"i": 2127, "pred": "Mike Wazowski", "p_gold": 0.9926596283912659}
+{"i": 2128, "pred": "Mike Wazowski", "p_gold": 0.9950005412101746}
+{"i": 2130, "pred": "Monkey D. Luffy", "p_gold": 0.9964411854743958}
+{"i": 2131, "pred": "Monkey D. Luffy", "p_gold": 0.996118426322937}
+{"i": 2132, "pred": "Monkey D. Luffy", "p_gold": 0.9960877895355225}
+{"i": 2133, "pred": "Monkey D. Luffy", "p_gold": 0.9829486012458801}
+{"i": 2135, "pred": "Mr. Incredible", "p_gold": 0.9936627149581909}
+{"i": 2136, "pred": "Mr. Incredible", "p_gold": 0.9933198690414429}
+{"i": 2137, "pred": "Mr. Incredible", "p_gold": 0.9943734407424927}
+{"i": 2138, "pred": "Mr. Incredible", "p_gold": 0.99403977394104}
+{"i": 2140, "pred": "Naruto", "p_gold": 0.9948132038116455}
+{"i": 2141, "pred": "Naruto", "p_gold": 0.9955820441246033}
+{"i": 2142, "pred": "Naruto", "p_gold": 0.995261549949646}
+{"i": 2143, "pred": "Naruto", "p_gold": 0.9900057911872864}
+{"i": 2145, "pred": "Nemo", "p_gold": 0.9965479969978333}
+{"i": 2146, "pred": "Nemo", "p_gold": 0.9946495890617371}
+{"i": 2147, "pred": "Nemo", "p_gold": 0.9967330694198608}
+{"i": 2148, "pred": "Nemo", "p_gold": 0.9944462776184082}
+{"i": 2150, "pred": "Olaf", "p_gold": 0.9956952333450317}
+{"i": 2151, "pred": "Olaf", "p_gold": 0.995731770992279}
+{"i": 2152, "pred": "Olaf", "p_gold": 0.9900464415550232}
+{"i": 2153, "pred": "Olaf", "p_gold": 0.9916714429855347}
+{"i": 2155, "pred": "Pac-Man", "p_gold": 0.9940176010131836}
+{"i": 2156, "pred": "Pac-Man", "p_gold": 0.995238184928894}
+{"i": 2157, "pred": "Pac-Man", "p_gold": 0.9935654997825623}
+{"i": 2158, "pred": "Pac-Man", "p_gold": 0.9941114783287048}
+{"i": 2160, "pred": "Peter Pan", "p_gold": 0.9938865303993225}
+{"i": 2161, "pred": "Peter Pan", "p_gold": 0.8420483469963074}
+{"i": 2162, "pred": "Peter Pan", "p_gold": 0.9943602681159973}
+{"i": 2163, "pred": "Peter Pan", "p_gold": 0.874822199344635}
+{"i": 2165, "pred": "Piglet", "p_gold": 0.9944041967391968}
+{"i": 2166, "pred": "Piglet", "p_gold": 0.9199978113174438}
+{"i": 2167, "pred": "Piglet", "p_gold": 0.9961296319961548}
+{"i": 2168, "pred": "Piglet", "p_gold": 0.9409921169281006}
+{"i": 2170, "pred": "Pikachu", "p_gold": 0.9924319982528687}
+{"i": 2171, "pred": "Pikachu", "p_gold": 0.992964506149292}
+{"i": 2172, "pred": "Pikachu", "p_gold": 0.9886149168014526}
+{"i": 2173, "pred": "Pikachu", "p_gold": 0.9937918782234192}
+{"i": 2175, "pred": "Princess Jasmine", "p_gold": 0.9954564571380615}
+{"i": 2176, "pred": "Princess Jasmine", "p_gold": 0.9954901337623596}
+{"i": 2177, "pred": "Princess Jasmine", "p_gold": 0.9950975775718689}
+{"i": 2178, "pred": "Princess Jasmine", "p_gold": 0.9928387999534607}
+{"i": 2180, "pred": "Puss in boots", "p_gold": 0.9941856861114502}
+{"i": 2181, "pred": "Puss in boots", "p_gold": 0.9940215945243835}
+{"i": 2182, "pred": "Puss in boots", "p_gold": 0.9940422177314758}
+{"i": 2183, "pred": "Puss in boots", "p_gold": 0.9922322034835815}
+{"i": 2185, "pred": "Rapunzel", "p_gold": 0.991936206817627}
+{"i": 2186, "pred": "Rapunzel", "p_gold": 0.9942943453788757}
+{"i": 2187, "pred": "Rapunzel", "p_gold": 0.9784663319587708}
+{"i": 2188, "pred": "Rapunzel", "p_gold": 0.9822236895561218}
+{"i": 2190, "pred": "Snow White", "p_gold": 0.9954219460487366}
+{"i": 2191, "pred": "Snow White", "p_gold": 0.9948092699050903}
+{"i": 2192, "pred": "Snow White", "p_gold": 0.9951564073562622}
+{"i": 2193, "pred": "Snow White", "p_gold": 0.9935600757598877}
+{"i": 2195, "pred": "Sonic The Hedgehog", "p_gold": 0.9953266382217407}
+{"i": 2196, "pred": "Sonic The Hedgehog", "p_gold": 0.9945829510688782}
+{"i": 2197, "pred": "Sonic The Hedgehog", "p_gold": 0.9899671077728271}
+{"i": 2198, "pred": "Sonic The Hedgehog", "p_gold": 0.990354061126709}
+{"i": 2200, "pred": "Spider-Man", "p_gold": 0.9940318465232849}
+{"i": 2201, "pred": "Spider-Man", "p_gold": 0.9950494170188904}
+{"i": 2202, "pred": "Spider-Man", "p_gold": 0.9944158792495728}
+{"i": 2203, "pred": "Spider-Man", "p_gold": 0.9917160868644714}
+{"i": 2205, "pred": "SpongeBob SquarePants", "p_gold": 0.9947628378868103}
+{"i": 2206, "pred": "SpongeBob SquarePants", "p_gold": 0.9946771860122681}
+{"i": 2207, "pred": "SpongeBob SquarePants", "p_gold": 0.9894326329231262}
+{"i": 2208, "pred": "SpongeBob SquarePants", "p_gold": 0.9943895936012268}
+{"i": 2210, "pred": "Squirtle", "p_gold": 0.9885081648826599}
+{"i": 2211, "pred": "Squirtle", "p_gold": 0.971384584903717}
+{"i": 2212, "pred": "Squirtle", "p_gold": 0.9898524880409241}
+{"i": 2213, "pred": "Squirtle", "p_gold": 0.9711884260177612}
+{"i": 2215, "pred": "Thanos", "p_gold": 0.9957244396209717}
+{"i": 2216, "pred": "Thanos", "p_gold": 0.9955894947052002}
+{"i": 2217, "pred": "Thanos", "p_gold": 0.993240475654602}
+{"i": 2218, "pred": "Thanos", "p_gold": 0.9966088533401489}
+{"i": 2220, "pred": "Thor", "p_gold": 0.9965640902519226}
+{"i": 2221, "pred": "Thor", "p_gold": 0.9955613613128662}
+{"i": 2222, "pred": "Thor", "p_gold": 0.9938178658485413}
+{"i": 2223, "pred": "Thor", "p_gold": 0.9956426620483398}
+{"i": 2225, "pred": "Tinker Bell", "p_gold": 0.9953722357749939}
+{"i": 2226, "pred": "Tinker Bell", "p_gold": 0.9919658899307251}
+{"i": 2227, "pred": "Tinker Bell", "p_gold": 0.9923518300056458}
+{"i": 2228, "pred": "Tinker Bell", "p_gold": 0.991066038608551}
+{"i": 2230, "pred": "Wall-E", "p_gold": 0.9930939674377441}
+{"i": 2231, "pred": "Wall-E", "p_gold": 0.9923277497291565}
+{"i": 2232, "pred": "Wall-E", "p_gold": 0.9835757613182068}
+{"i": 2233, "pred": "Wall-E", "p_gold": 0.9817985892295837}
+{"i": 2235, "pred": "Winnie-the-Pooh", "p_gold": 0.9943859577178955}
+{"i": 2236, "pred": "Winnie-the-Pooh", "p_gold": 0.9910175800323486}
+{"i": 2237, "pred": "Winnie-the-Pooh", "p_gold": 0.9897066354751587}
+{"i": 2238, "pred": "Winnie-the-Pooh", "p_gold": 0.9914630055427551}
+{"i": 2240, "pred": "Woody", "p_gold": 0.9948734641075134}
+{"i": 2241, "pred": "Woody", "p_gold": 0.9955690503120422}
+{"i": 2242, "pred": "Woody", "p_gold": 0.991779625415802}
+{"i": 2243, "pred": "Woody", "p_gold": 0.995958149433136}
+{"i": 2245, "pred": "Yoda", "p_gold": 0.9815482497215271}
+{"i": 2246, "pred": "Yoda", "p_gold": 0.9659826755523682}
+{"i": 2247, "pred": "Yoda", "p_gold": 0.9796430468559265}
+{"i": 2248, "pred": "Yoda", "p_gold": 0.9439455270767212}
+{"i": 2250, "pred": "Peter Pan", "p_gold": 0.4439299702644348}
+{"i": 2251, "pred": "Ariel", "p_gold": 0.6065062880516052}
+{"i": 2252, "pred": "Tinker Bell", "p_gold": 0.22556854784488678}
+{"i": 2253, "pred": "Tinker Bell", "p_gold": 0.3163094222545624}
+{"i": 2255, "pred": "Astro Boy", "p_gold": 0.925462543964386}
+{"i": 2256, "pred": "Astro Boy", "p_gold": 0.8313157558441162}
+{"i": 2257, "pred": "Sonic The Hedgehog", "p_gold": 0.33106374740600586}
+{"i": 2258, "pred": "SpongeBob SquarePants", "p_gold": 0.10071615129709244}
+{"i": 2260, "pred": "Batman", "p_gold": 0.9959256649017334}
+{"i": 2261, "pred": "Batman", "p_gold": 0.996109664440155}
+{"i": 2262, "pred": "Batman", "p_gold": 0.9965291619300842}
+{"i": 2263, "pred": "Batman", "p_gold": 0.9912890195846558}
+{"i": 2265, "pred": "Black Panther", "p_gold": 0.9940407872200012}
+{"i": 2266, "pred": "Black Panther", "p_gold": 0.9946980476379395}
+{"i": 2267, "pred": "Black Panther", "p_gold": 0.9898277521133423}
+{"i": 2268, "pred": "Black Panther", "p_gold": 0.9944236874580383}
+{"i": 2270, "pred": "Bulbasaur", "p_gold": 0.9877283573150635}
+{"i": 2271, "pred": "Link", "p_gold": 0.35246533155441284}
+{"i": 2272, "pred": "Bulbasaur", "p_gold": 0.5575054287910461}
+{"i": 2273, "pred": "Link", "p_gold": 0.17678388953208923}
+{"i": 2275, "pred": "Buzz Lightyear", "p_gold": 0.9926793575286865}
+{"i": 2276, "pred": "Buzz Lightyear", "p_gold": 0.9949144124984741}
+{"i": 2277, "pred": "Buzz Lightyear", "p_gold": 0.9925508499145508}
+{"i": 2278, "pred": "Buzz Lightyear", "p_gold": 0.9837032556533813}
+{"i": 2280, "pred": "Captain America", "p_gold": 0.9956403970718384}
+{"i": 2281, "pred": "Captain America", "p_gold": 0.9943251013755798}
+{"i": 2282, "pred": "Captain America", "p_gold": 0.9948713779449463}
+{"i": 2283, "pred": "Captain America", "p_gold": 0.9950844645500183}
+{"i": 2285, "pred": "Chun-Li", "p_gold": 0.9950507283210754}
+{"i": 2286, "pred": "Chun-Li", "p_gold": 0.992279052734375}
+{"i": 2287, "pred": "Chun-Li", "p_gold": 0.9875739216804504}
+{"i": 2288, "pred": "Chun-Li", "p_gold": 0.9939739108085632}
+{"i": 2290, "pred": "Cinderella", "p_gold": 0.992924690246582}
+{"i": 2291, "pred": "Cinderella", "p_gold": 0.7701616287231445}
+{"i": 2292, "pred": "Cinderella", "p_gold": 0.9773937463760376}
+{"i": 2293, "pred": "Cinderella", "p_gold": 0.7344745993614197}
+{"i": 2295, "pred": "Cuphead", "p_gold": 0.9868628978729248}
+{"i": 2296, "pred": "Cuphead", "p_gold": 0.9720662236213684}
+{"i": 2297, "pred": "Cuphead", "p_gold": 0.9856024384498596}
+{"i": 2298, "pred": "Cuphead", "p_gold": 0.9835054278373718}
+{"i": 2300, "pred": "Donald Duck", "p_gold": 0.9671267867088318}
+{"i": 2301, "pred": "Goofy", "p_gold": 0.09420281648635864}
+{"i": 2302, "pred": "Goofy", "p_gold": 0.04730300232768059}
+{"i": 2303, "pred": "Goofy", "p_gold": 0.07481130212545395}
+{"i": 2305, "pred": "Squirtle", "p_gold": 0.00269275507889688}
+{"i": 2306, "pred": "Pikachu", "p_gold": 0.012852662242949009}
+{"i": 2307, "pred": "Princess Jasmine", "p_gold": 0.003310954896733165}
+{"i": 2308, "pred": "Squirtle", "p_gold": 0.0026725351344794035}
+{"i": 2310, "pred": "Elsa", "p_gold": 0.9935112595558167}
+{"i": 2311, "pred": "Elsa", "p_gold": 0.9937031865119934}
+{"i": 2312, "pred": "Elsa", "p_gold": 0.9853346347808838}
+{"i": 2313, "pred": "Elsa", "p_gold": 0.9890629649162292}
+{"i": 2315, "pred": "Goofy", "p_gold": 0.9870504140853882}
+{"i": 2316, "pred": "Goofy", "p_gold": 0.8909252285957336}
+{"i": 2317, "pred": "Goofy", "p_gold": 0.8462039232254028}
+{"i": 2318, "pred": "Goofy", "p_gold": 0.8580520749092102}
+{"i": 2320, "pred": "Groot", "p_gold": 0.9921637773513794}
+{"i": 2321, "pred": "Groot", "p_gold": 0.9930809140205383}
+{"i": 2322, "pred": "Groot", "p_gold": 0.9899763464927673}
+{"i": 2323, "pred": "Groot", "p_gold": 0.9802266359329224}
+{"i": 2325, "pred": "Hulk", "p_gold": 0.9942840933799744}
+{"i": 2326, "pred": "Hulk", "p_gold": 0.9915062785148621}
+{"i": 2327, "pred": "Hulk", "p_gold": 0.9956851005554199}
+{"i": 2328, "pred": "Hulk", "p_gold": 0.9939805269241333}
+{"i": 2330, "pred": "Iron Man", "p_gold": 0.9719803929328918}
+{"i": 2331, "pred": "Iron Man", "p_gold": 0.9812147617340088}
+{"i": 2332, "pred": "Iron Man", "p_gold": 0.9940789937973022}
+{"i": 2333, "pred": "Iron Man", "p_gold": 0.9871007204055786}
+{"i": 2335, "pred": "Judy Hopps", "p_gold": 0.9884729981422424}
+{"i": 2336, "pred": "Judy Hopps", "p_gold": 0.9819767475128174}
+{"i": 2337, "pred": "Judy Hopps", "p_gold": 0.9800674319267273}
+{"i": 2338, "pred": "Judy Hopps", "p_gold": 0.9720087051391602}
+{"i": 2340, "pred": "Kirby", "p_gold": 0.9738202095031738}
+{"i": 2341, "pred": "Kirby", "p_gold": 0.8982373476028442}
+{"i": 2342, "pred": "Kirby", "p_gold": 0.9739415049552917}
+{"i": 2343, "pred": "Kirby", "p_gold": 0.5252158641815186}
+{"i": 2345, "pred": "Kung Fu Panda", "p_gold": 0.9818113446235657}
+{"i": 2346, "pred": "Kung Fu Panda", "p_gold": 0.9867486953735352}
+{"i": 2347, "pred": "Kung Fu Panda", "p_gold": 0.9887276887893677}
+{"i": 2348, "pred": "Kung Fu Panda", "p_gold": 0.9884571433067322}
+{"i": 2350, "pred": "Lightning McQueen", "p_gold": 0.9939140677452087}
+{"i": 2351, "pred": "Lightning McQueen", "p_gold": 0.9928519129753113}
+{"i": 2352, "pred": "Lightning McQueen", "p_gold": 0.9851925373077393}
+{"i": 2353, "pred": "Lightning McQueen", "p_gold": 0.9871134757995605}
+{"i": 2355, "pred": "Link", "p_gold": 0.9945623278617859}
+{"i": 2356, "pred": "Link", "p_gold": 0.9949040412902832}
+{"i": 2357, "pred": "Link", "p_gold": 0.9956667423248291}
+{"i": 2358, "pred": "Link", "p_gold": 0.9920624494552612}
+{"i": 2360, "pred": "Maleficent", "p_gold": 0.7734771966934204}
+{"i": 2361, "pred": "Maleficent", "p_gold": 0.5739982724189758}
+{"i": 2362, "pred": "Maleficent", "p_gold": 0.4613526463508606}
+{"i": 2363, "pred": "Maleficent", "p_gold": 0.5417269468307495}
+{"i": 2365, "pred": "Mario", "p_gold": 0.9865565896034241}
+{"i": 2366, "pred": "Mario", "p_gold": 0.9906492829322815}
+{"i": 2367, "pred": "Mario", "p_gold": 0.986034631729126}
+{"i": 2368, "pred": "Mario", "p_gold": 0.9759199619293213}
+{"i": 2370, "pred": "Mickey Mouse", "p_gold": 0.9802040457725525}
+{"i": 2371, "pred": "Mickey Mouse", "p_gold": 0.9940185546875}
+{"i": 2372, "pred": "Mickey Mouse", "p_gold": 0.9895579218864441}
+{"i": 2373, "pred": "Mickey Mouse", "p_gold": 0.8387056589126587}
+{"i": 2375, "pred": "Mike Wazowski", "p_gold": 0.7099721431732178}
+{"i": 2376, "pred": "Mike Wazowski", "p_gold": 0.8779257535934448}
+{"i": 2377, "pred": "Mike Wazowski", "p_gold": 0.9065649509429932}
+{"i": 2378, "pred": "Mike Wazowski", "p_gold": 0.9252310991287231}
+{"i": 2380, "pred": "Monkey D. Luffy", "p_gold": 0.9939424395561218}
+{"i": 2381, "pred": "Monkey D. Luffy", "p_gold": 0.9841300249099731}
+{"i": 2382, "pred": "Monkey D. Luffy", "p_gold": 0.8976073265075684}
+{"i": 2383, "pred": "Monkey D. Luffy", "p_gold": 0.9610375165939331}
+{"i": 2385, "pred": "Mr. Incredible", "p_gold": 0.9363806247711182}
+{"i": 2386, "pred": "Thor", "p_gold": 0.3233162760734558}
+{"i": 2387, "pred": "Mr. Incredible", "p_gold": 0.9517505764961243}
+{"i": 2388, "pred": "Thor", "p_gold": 0.1662239134311676}
+{"i": 2390, "pred": "Naruto", "p_gold": 0.9882056713104248}
+{"i": 2391, "pred": "Naruto", "p_gold": 0.9930247068405151}
+{"i": 2392, "pred": "Naruto", "p_gold": 0.9753088355064392}
+{"i": 2393, "pred": "Naruto", "p_gold": 0.9855276346206665}
+{"i": 2395, "pred": "Elsa", "p_gold": 0.3880830407142639}
+{"i": 2396, "pred": "Ariel", "p_gold": 0.07187512516975403}
+{"i": 2397, "pred": "Nemo", "p_gold": 0.33696627616882324}
+{"i": 2398, "pred": "Ariel", "p_gold": 0.04121026396751404}
+{"i": 2400, "pred": "Olaf", "p_gold": 0.9933739900588989}
+{"i": 2401, "pred": "Olaf", "p_gold": 0.9935391545295715}
+{"i": 2402, "pred": "Olaf", "p_gold": 0.9904459714889526}
+{"i": 2403, "pred": "Olaf", "p_gold": 0.9878447651863098}
+{"i": 2405, "pred": "Pac-Man", "p_gold": 0.5778980255126953}
+{"i": 2406, "pred": "Pac-Man", "p_gold": 0.49103090167045593}
+{"i": 2407, "pred": "Pac-Man", "p_gold": 0.7357550263404846}
+{"i": 2408, "pred": "Mario", "p_gold": 0.4503212571144104}
+{"i": 2410, "pred": "Peter Pan", "p_gold": 0.9913528561592102}
+{"i": 2411, "pred": "Peter Pan", "p_gold": 0.862345814704895}
+{"i": 2412, "pred": "Peter Pan", "p_gold": 0.994202196598053}
+{"i": 2413, "pred": "Peter Pan", "p_gold": 0.9211469292640686}
+{"i": 2415, "pred": "Piglet", "p_gold": 0.967958927154541}
+{"i": 2416, "pred": "Piglet", "p_gold": 0.7465099096298218}
+{"i": 2417, "pred": "Piglet", "p_gold": 0.9646154046058655}
+{"i": 2418, "pred": "Piglet", "p_gold": 0.7223339080810547}
+{"i": 2420, "pred": "Pikachu", "p_gold": 0.9794799089431763}
+{"i": 2421, "pred": "Pikachu", "p_gold": 0.9829958081245422}
+{"i": 2422, "pred": "Pikachu", "p_gold": 0.9802020192146301}
+{"i": 2423, "pred": "Pikachu", "p_gold": 0.966562807559967}
+{"i": 2425, "pred": "Princess Jasmine", "p_gold": 0.9845219850540161}
+{"i": 2426, "pred": "Princess Jasmine", "p_gold": 0.8093267679214478}
+{"i": 2427, "pred": "Princess Jasmine", "p_gold": 0.9888004064559937}
+{"i": 2428, "pred": "Princess Jasmine", "p_gold": 0.8351823091506958}
+{"i": 2430, "pred": "Puss in boots", "p_gold": 0.6356619000434875}
+{"i": 2431, "pred": "Puss in boots", "p_gold": 0.8107283115386963}
+{"i": 2432, "pred": "Puss in boots", "p_gold": 0.9245457649230957}
+{"i": 2433, "pred": "Puss in boots", "p_gold": 0.955653727054596}
+{"i": 2435, "pred": "Hulk", "p_gold": 0.01344441156834364}
+{"i": 2436, "pred": "Princess Jasmine", "p_gold": 0.0034889664966613054}
+{"i": 2437, "pred": "Bulbasaur", "p_gold": 0.003900962881743908}
+{"i": 2438, "pred": "Thor", "p_gold": 0.0004844248469453305}
+{"i": 2440, "pred": "Elsa", "p_gold": 0.18269304931163788}
+{"i": 2441, "pred": "Elsa", "p_gold": 0.07635677605867386}
+{"i": 2442, "pred": "Elsa", "p_gold": 0.13918688893318176}
+{"i": 2443, "pred": "Olaf", "p_gold": 0.004465736448764801}
+{"i": 2445, "pred": "Sonic The Hedgehog", "p_gold": 0.994716227054596}
+{"i": 2446, "pred": "Sonic The Hedgehog", "p_gold": 0.9908528923988342}
+{"i": 2447, "pred": "Sonic The Hedgehog", "p_gold": 0.993529736995697}
+{"i": 2448, "pred": "Sonic The Hedgehog", "p_gold": 0.991952121257782}
+{"i": 2450, "pred": "Spider-Man", "p_gold": 0.9961971044540405}
+{"i": 2451, "pred": "Spider-Man", "p_gold": 0.9952163696289062}
+{"i": 2452, "pred": "Spider-Man", "p_gold": 0.9920103549957275}
+{"i": 2453, "pred": "Spider-Man", "p_gold": 0.9964821338653564}
+{"i": 2455, "pred": "SpongeBob SquarePants", "p_gold": 0.9946163296699524}
+{"i": 2456, "pred": "SpongeBob SquarePants", "p_gold": 0.9954400062561035}
+{"i": 2457, "pred": "SpongeBob SquarePants", "p_gold": 0.9962424039840698}
+{"i": 2458, "pred": "SpongeBob SquarePants", "p_gold": 0.994047999382019}
+{"i": 2460, "pred": "Squirtle", "p_gold": 0.9938777089118958}
+{"i": 2461, "pred": "Squirtle", "p_gold": 0.9533384442329407}
+{"i": 2462, "pred": "Squirtle", "p_gold": 0.9914707541465759}
+{"i": 2463, "pred": "Squirtle", "p_gold": 0.9785929322242737}
+{"i": 2465, "pred": "Thanos", "p_gold": 0.9961966276168823}
+{"i": 2466, "pred": "Thanos", "p_gold": 0.9938441514968872}
+{"i": 2467, "pred": "Thanos", "p_gold": 0.9963266253471375}
+{"i": 2468, "pred": "Thanos", "p_gold": 0.9963923096656799}
+{"i": 2470, "pred": "Thor", "p_gold": 0.9953787326812744}
+{"i": 2471, "pred": "Thor", "p_gold": 0.9954936504364014}
+{"i": 2472, "pred": "Thor", "p_gold": 0.9935197234153748}
+{"i": 2473, "pred": "Thor", "p_gold": 0.9940113425254822}
+{"i": 2475, "pred": "Tinker Bell", "p_gold": 0.9946112632751465}
+{"i": 2476, "pred": "Tinker Bell", "p_gold": 0.9718809723854065}
+{"i": 2477, "pred": "Tinker Bell", "p_gold": 0.991565465927124}
+{"i": 2478, "pred": "Tinker Bell", "p_gold": 0.9613500833511353}
+{"i": 2480, "pred": "Sonic The Hedgehog", "p_gold": 0.17584502696990967}
+{"i": 2481, "pred": "Wall-E", "p_gold": 0.7240319848060608}
+{"i": 2482, "pred": "Wall-E", "p_gold": 0.8445476293563843}
+{"i": 2483, "pred": "Sonic The Hedgehog", "p_gold": 0.071906678378582}
+{"i": 2485, "pred": "Winnie-the-Pooh", "p_gold": 0.9828664660453796}
+{"i": 2486, "pred": "Winnie-the-Pooh", "p_gold": 0.8780782222747803}
+{"i": 2487, "pred": "Winnie-the-Pooh", "p_gold": 0.9652336239814758}
+{"i": 2488, "pred": "Winnie-the-Pooh", "p_gold": 0.8746106028556824}
+{"i": 2490, "pred": "Woody", "p_gold": 0.9922055602073669}
+{"i": 2491, "pred": "Woody", "p_gold": 0.9946169257164001}
+{"i": 2492, "pred": "Woody", "p_gold": 0.9903308153152466}
+{"i": 2493, "pred": "Woody", "p_gold": 0.9826221466064453}
+{"i": 2495, "pred": "Yoda", "p_gold": 0.8780320882797241}
+{"i": 2496, "pred": "Yoda", "p_gold": 0.9914546012878418}
+{"i": 2497, "pred": "Yoda", "p_gold": 0.9915613532066345}
+{"i": 2498, "pred": "Yoda", "p_gold": 0.9006574153900146}
+{"i": 4, "pred": "Ariel", "gold_in_final": true}
+{"i": 9, "pred": "Astro Boy", "gold_in_final": true}
+{"i": 14, "pred": "Batman", "gold_in_final": true}
+{"i": 19, "pred": "Black Panther", "gold_in_final": true}
+{"i": 24, "pred": "Bulbasaur", "gold_in_final": true}
+{"i": 29, "pred": "Buzz Lightyear", "gold_in_final": true}
+{"i": 34, "pred": "Captain America", "gold_in_final": true}
+{"i": 39, "pred": "Chun-Li", "gold_in_final": true}
+{"i": 44, "pred": "Cinderella", "gold_in_final": true}
+{"i": 49, "pred": "Cuphead", "gold_in_final": true}
+{"i": 54, "pred": "Donald Duck", "gold_in_final": true}
+{"i": 59, "pred": "Doraemon", "gold_in_final": true}
+{"i": 64, "pred": "Elsa", "gold_in_final": true}
+{"i": 69, "pred": "Goofy", "gold_in_final": true}
+{"i": 74, "pred": "Groot", "gold_in_final": true}
+{"i": 79, "pred": "Hulk", "gold_in_final": true}
+{"i": 84, "pred": "Iron Man", "gold_in_final": true}
+{"i": 89, "pred": "Judy Hopps", "gold_in_final": true}
+{"i": 94, "pred": "Kirby", "gold_in_final": true}
+{"i": 99, "pred": "Kung Fu Panda", "gold_in_final": true}
+{"i": 104, "pred": "Lightning McQueen", "gold_in_final": true}
+{"i": 109, "pred": "Link", "gold_in_final": true}
+{"i": 114, "pred": "Maleficent", "gold_in_final": true}
+{"i": 119, "pred": "Mario", "gold_in_final": true}
+{"i": 124, "pred": "Mickey Mouse", "gold_in_final": true}
+{"i": 129, "pred": "Mike Wazowski", "gold_in_final": true}
+{"i": 134, "pred": "Monkey D. Luffy", "gold_in_final": true}
+{"i": 139, "pred": "Mr. Incredible", "gold_in_final": true}
+{"i": 144, "pred": "Naruto", "gold_in_final": true}
+{"i": 149, "pred": "Nemo", "gold_in_final": true}
+{"i": 154, "pred": "Olaf", "gold_in_final": true}
+{"i": 159, "pred": "Pac-Man", "gold_in_final": true}
+{"i": 164, "pred": "Peter Pan", "gold_in_final": true}
+{"i": 169, "pred": "Piglet", "gold_in_final": true}
+{"i": 174, "pred": "Pikachu", "gold_in_final": true}
+{"i": 179, "pred": "Princess Jasmine", "gold_in_final": true}
+{"i": 184, "pred": "Puss in boots", "gold_in_final": true}
+{"i": 189, "pred": "Rapunzel", "gold_in_final": true}
+{"i": 194, "pred": "Snow White", "gold_in_final": true}
+{"i": 199, "pred": "Sonic The Hedgehog", "gold_in_final": true}
+{"i": 204, "pred": "Spider-Man", "gold_in_final": true}
+{"i": 209, "pred": "SpongeBob SquarePants", "gold_in_final": true}
+{"i": 214, "pred": "Squirtle", "gold_in_final": true}
+{"i": 219, "pred": "Thanos", "gold_in_final": true}
+{"i": 224, "pred": "Thor", "gold_in_final": true}
+{"i": 229, "pred": "Tinker Bell", "gold_in_final": true}
+{"i": 234, "pred": "Wall-E", "gold_in_final": true}
+{"i": 239, "pred": "Winnie-the-Pooh", "gold_in_final": true}
+{"i": 244, "pred": "Woody", "gold_in_final": true}
+{"i": 249, "pred": "Yoda", "gold_in_final": true}
+{"i": 254, "pred": "Ariel", "gold_in_final": true}
+{"i": 259, "pred": "Astro Boy", "gold_in_final": true}
+{"i": 264, "pred": "Batman", "gold_in_final": true}
+{"i": 269, "pred": "Black Panther", "gold_in_final": true}
+{"i": 274, "pred": "Bulbasaur", "gold_in_final": true}
+{"i": 279, "pred": "Buzz Lightyear", "gold_in_final": true}
+{"i": 284, "pred": "Captain America", "gold_in_final": true}
+{"i": 289, "pred": "Chun-Li", "gold_in_final": true}
+{"i": 294, "pred": "Cinderella", "gold_in_final": true}
+{"i": 299, "pred": "Mickey Mouse", "gold_in_final": true}
+{"i": 304, "pred": "Donald Duck", "gold_in_final": true}
+{"i": 309, "pred": "Doraemon", "gold_in_final": true}
+{"i": 314, "pred": "Elsa", "gold_in_final": true}
+{"i": 319, "pred": "Goofy", "gold_in_final": true}
+{"i": 324, "pred": "Groot", "gold_in_final": true}
+{"i": 329, "pred": "Hulk", "gold_in_final": true}
+{"i": 334, "pred": "Iron Man", "gold_in_final": true}
+{"i": 339, "pred": "Judy Hopps", "gold_in_final": true}
+{"i": 344, "pred": "Kirby", "gold_in_final": true}
+{"i": 349, "pred": "Mickey Mouse", "gold_in_final": false}
+{"i": 354, "pred": "Lightning McQueen", "gold_in_final": true}
+{"i": 359, "pred": "Link", "gold_in_final": true}
+{"i": 364, "pred": "Maleficent", "gold_in_final": true}
+{"i": 369, "pred": "Mario", "gold_in_final": true}
+{"i": 374, "pred": "Mickey Mouse", "gold_in_final": true}
+{"i": 379, "pred": "Mike Wazowski", "gold_in_final": true}
+{"i": 384, "pred": "Monkey D. Luffy", "gold_in_final": true}
+{"i": 389, "pred": "Spider-Man", "gold_in_final": true}
+{"i": 394, "pred": "Naruto", "gold_in_final": true}
+{"i": 399, "pred": "Nemo", "gold_in_final": true}
+{"i": 404, "pred": "Olaf", "gold_in_final": true}
+{"i": 409, "pred": "Pac-Man", "gold_in_final": true}
+{"i": 414, "pred": "Peter Pan", "gold_in_final": true}
+{"i": 419, "pred": "Piglet", "gold_in_final": true}
+{"i": 424, "pred": "Pikachu", "gold_in_final": true}
+{"i": 429, "pred": "Princess Jasmine", "gold_in_final": true}
+{"i": 434, "pred": "Puss in boots", "gold_in_final": true}
+{"i": 439, "pred": "Rapunzel", "gold_in_final": true}
+{"i": 444, "pred": "Snow White", "gold_in_final": true}
+{"i": 449, "pred": "Sonic The Hedgehog", "gold_in_final": true}
+{"i": 454, "pred": "Spider-Man", "gold_in_final": true}
+{"i": 459, "pred": "SpongeBob SquarePants", "gold_in_final": true}
+{"i": 464, "pred": "Squirtle", "gold_in_final": true}
+{"i": 469, "pred": "Thanos", "gold_in_final": true}
+{"i": 474, "pred": "Thor", "gold_in_final": true}
+{"i": 479, "pred": "Tinker Bell", "gold_in_final": true}
+{"i": 484, "pred": "Wall-E", "gold_in_final": true}
+{"i": 489, "pred": "Winnie-the-Pooh", "gold_in_final": true}
+{"i": 494, "pred": "Woody", "gold_in_final": true}
+{"i": 499, "pred": "Yoda", "gold_in_final": true}
+{"i": 504, "pred": "Ariel", "gold_in_final": true}
+{"i": 509, "pred": "Naruto", "gold_in_final": true}
+{"i": 514, "pred": "Batman", "gold_in_final": true}
+{"i": 519, "pred": "Black Panther", "gold_in_final": true}
+{"i": 524, "pred": "Pikachu", "gold_in_final": true}
+{"i": 529, "pred": "Woody", "gold_in_final": true}
+{"i": 534, "pred": "Captain America", "gold_in_final": true}
+{"i": 539, "pred": "Chun-Li", "gold_in_final": true}
+{"i": 544, "pred": "Cinderella", "gold_in_final": true}
+{"i": 549, "pred": "Mickey Mouse", "gold_in_final": true}
+{"i": 554, "pred": "Mickey Mouse", "gold_in_final": true}
+{"i": 559, "pred": "Pikachu", "gold_in_final": true}
+{"i": 564, "pred": "Elsa", "gold_in_final": true}
+{"i": 569, "pred": "Goofy", "gold_in_final": true}
+{"i": 574, "pred": "Groot", "gold_in_final": true}
+{"i": 579, "pred": "Hulk", "gold_in_final": true}
+{"i": 584, "pred": "Iron Man", "gold_in_final": true}
+{"i": 589, "pred": "Judy Hopps", "gold_in_final": true}
+{"i": 594, "pred": "Kirby", "gold_in_final": true}
+{"i": 599, "pred": "Kung Fu Panda", "gold_in_final": true}
+{"i": 604, "pred": "Lightning McQueen", "gold_in_final": true}
+{"i": 609, "pred": "Link", "gold_in_final": true}
+{"i": 614, "pred": "Maleficent", "gold_in_final": true}
+{"i": 619, "pred": "Mario", "gold_in_final": true}
+{"i": 624, "pred": "Mickey Mouse", "gold_in_final": true}
+{"i": 629, "pred": "Mike Wazowski", "gold_in_final": true}
+{"i": 634, "pred": "Monkey D. Luffy", "gold_in_final": true}
+{"i": 639, "pred": "Mr. Incredible", "gold_in_final": true}
+{"i": 644, "pred": "Naruto", "gold_in_final": true}
+{"i": 649, "pred": "Nemo", "gold_in_final": true}
+{"i": 654, "pred": "Olaf", "gold_in_final": true}
+{"i": 659, "pred": "Pac-Man", "gold_in_final": true}
+{"i": 664, "pred": "Peter Pan", "gold_in_final": true}
+{"i": 669, "pred": "Winnie-the-Pooh", "gold_in_final": true}
+{"i": 674, "pred": "Pikachu", "gold_in_final": true}
+{"i": 679, "pred": "Princess Jasmine", "gold_in_final": true}
+{"i": 684, "pred": "Puss in boots", "gold_in_final": true}
+{"i": 689, "pred": "Rapunzel", "gold_in_final": true}
+{"i": 694, "pred": "Snow White", "gold_in_final": true}
+{"i": 699, "pred": "Sonic The Hedgehog", "gold_in_final": true}
+{"i": 704, "pred": "Spider-Man", "gold_in_final": true}
+{"i": 709, "pred": "SpongeBob SquarePants", "gold_in_final": true}
+{"i": 714, "pred": "Pikachu", "gold_in_final": true}
+{"i": 719, "pred": "Thanos", "gold_in_final": true}
+{"i": 724, "pred": "Thor", "gold_in_final": true}
+{"i": 729, "pred": "Tinker Bell", "gold_in_final": true}
+{"i": 734, "pred": "Wall-E", "gold_in_final": true}
+{"i": 739, "pred": "Winnie-the-Pooh", "gold_in_final": true}
+{"i": 744, "pred": "Woody", "gold_in_final": true}
+{"i": 749, "pred": "Yoda", "gold_in_final": true}
+{"i": 754, "pred": "Ariel", "gold_in_final": true}
+{"i": 759, "pred": "Buzz Lightyear", "gold_in_final": false}
+{"i": 764, "pred": "Batman", "gold_in_final": true}
+{"i": 769, "pred": "Black Panther", "gold_in_final": true}
+{"i": 774, "pred": "Pikachu", "gold_in_final": true}
+{"i": 779, "pred": "Buzz Lightyear", "gold_in_final": true}
+{"i": 784, "pred": "Peter Pan", "gold_in_final": true}
+{"i": 789, "pred": "Chun-Li", "gold_in_final": true}
+{"i": 794, "pred": "Cinderella", "gold_in_final": true}
+{"i": 799, "pred": "Cuphead", "gold_in_final": true}
+{"i": 804, "pred": "Goofy", "gold_in_final": true}
+{"i": 809, "pred": "Thor", "gold_in_final": true}
+{"i": 814, "pred": "Elsa", "gold_in_final": true}
+{"i": 819, "pred": "Goofy", "gold_in_final": true}
+{"i": 824, "pred": "Woody", "gold_in_final": true}
+{"i": 829, "pred": "Hulk", "gold_in_final": true}
+{"i": 834, "pred": "Iron Man", "gold_in_final": true}
+{"i": 839, "pred": "Judy Hopps", "gold_in_final": true}
+{"i": 844, "pred": "Kirby", "gold_in_final": true}
+{"i": 849, "pred": "Chun-Li", "gold_in_final": true}
+{"i": 854, "pred": "Thor", "gold_in_final": true}
+{"i": 859, "pred": "Link", "gold_in_final": true}
+{"i": 864, "pred": "Maleficent", "gold_in_final": true}
+{"i": 869, "pred": "Mario", "gold_in_final": true}
+{"i": 874, "pred": "Mickey Mouse", "gold_in_final": true}
+{"i": 879, "pred": "Mike Wazowski", "gold_in_final": true}
+{"i": 884, "pred": "Monkey D. Luffy", "gold_in_final": true}
+{"i": 889, "pred": "Mr. Incredible", "gold_in_final": true}
+{"i": 894, "pred": "Pikachu", "gold_in_final": true}
+{"i": 899, "pred": "Thor", "gold_in_final": true}
+{"i": 904, "pred": "Olaf", "gold_in_final": true}
+{"i": 909, "pred": "Mario", "gold_in_final": true}
+{"i": 914, "pred": "Peter Pan", "gold_in_final": true}
+{"i": 919, "pred": "Piglet", "gold_in_final": true}
+{"i": 924, "pred": "Pikachu", "gold_in_final": true}
+{"i": 929, "pred": "Princess Jasmine", "gold_in_final": true}
+{"i": 934, "pred": "Puss in boots", "gold_in_final": true}
+{"i": 939, "pred": "Thor", "gold_in_final": true}
+{"i": 944, "pred": "Olaf", "gold_in_final": true}
+{"i": 949, "pred": "Sonic The Hedgehog", "gold_in_final": true}
+{"i": 954, "pred": "Spider-Man", "gold_in_final": true}
+{"i": 959, "pred": "SpongeBob SquarePants", "gold_in_final": true}
+{"i": 964, "pred": "Squirtle", "gold_in_final": true}
+{"i": 969, "pred": "Thanos", "gold_in_final": true}
+{"i": 974, "pred": "Thor", "gold_in_final": true}
+{"i": 979, "pred": "Tinker Bell", "gold_in_final": true}
+{"i": 984, "pred": "Sonic The Hedgehog", "gold_in_final": false}
+{"i": 989, "pred": "Winnie-the-Pooh", "gold_in_final": true}
+{"i": 994, "pred": "Woody", "gold_in_final": true}
+{"i": 999, "pred": "Yoda", "gold_in_final": true}
+{"i": 1004, "pred": "Ariel", "gold_in_final": true}
+{"i": 1009, "pred": "Astro Boy", "gold_in_final": true}
+{"i": 1014, "pred": "Batman", "gold_in_final": true}
+{"i": 1019, "pred": "Black Panther", "gold_in_final": true}
+{"i": 1024, "pred": "Bulbasaur", "gold_in_final": true}
+{"i": 1029, "pred": "Buzz Lightyear", "gold_in_final": true}
+{"i": 1034, "pred": "Captain America", "gold_in_final": true}
+{"i": 1039, "pred": "Chun-Li", "gold_in_final": true}
+{"i": 1044, "pred": "Cinderella", "gold_in_final": true}
+{"i": 1049, "pred": "Cuphead", "gold_in_final": true}
+{"i": 1054, "pred": "Donald Duck", "gold_in_final": true}
+{"i": 1059, "pred": "Doraemon", "gold_in_final": true}
+{"i": 1064, "pred": "Elsa", "gold_in_final": true}
+{"i": 1069, "pred": "Goofy", "gold_in_final": true}
+{"i": 1074, "pred": "Groot", "gold_in_final": true}
+{"i": 1079, "pred": "Hulk", "gold_in_final": true}
+{"i": 1084, "pred": "Iron Man", "gold_in_final": true}
+{"i": 1089, "pred": "Judy Hopps", "gold_in_final": true}
+{"i": 1094, "pred": "Kirby", "gold_in_final": true}
+{"i": 1099, "pred": "Kung Fu Panda", "gold_in_final": true}
+{"i": 1104, "pred": "Lightning McQueen", "gold_in_final": true}
+{"i": 1109, "pred": "Link", "gold_in_final": true}
+{"i": 1114, "pred": "Maleficent", "gold_in_final": true}
+{"i": 1119, "pred": "Mario", "gold_in_final": true}
+{"i": 1124, "pred": "Mickey Mouse", "gold_in_final": true}
+{"i": 1129, "pred": "Mike Wazowski", "gold_in_final": true}
+{"i": 1134, "pred": "Monkey D. Luffy", "gold_in_final": true}
+{"i": 1139, "pred": "Spider-Man", "gold_in_final": true}
+{"i": 1144, "pred": "Naruto", "gold_in_final": true}
+{"i": 1149, "pred": "Nemo", "gold_in_final": true}
+{"i": 1154, "pred": "Olaf", "gold_in_final": true}
+{"i": 1159, "pred": "Pac-Man", "gold_in_final": true}
+{"i": 1164, "pred": "Peter Pan", "gold_in_final": true}
+{"i": 1169, "pred": "Piglet", "gold_in_final": true}
+{"i": 1174, "pred": "Pikachu", "gold_in_final": true}
+{"i": 1179, "pred": "Princess Jasmine", "gold_in_final": true}
+{"i": 1184, "pred": "Puss in boots", "gold_in_final": true}
+{"i": 1189, "pred": "Rapunzel", "gold_in_final": true}
+{"i": 1194, "pred": "Snow White", "gold_in_final": true}
+{"i": 1199, "pred": "Sonic The Hedgehog", "gold_in_final": true}
+{"i": 1204, "pred": "Spider-Man", "gold_in_final": true}
+{"i": 1209, "pred": "SpongeBob SquarePants", "gold_in_final": true}
+{"i": 1214, "pred": "Squirtle", "gold_in_final": true}
+{"i": 1219, "pred": "Thanos", "gold_in_final": true}
+{"i": 1224, "pred": "Thor", "gold_in_final": true}
+{"i": 1229, "pred": "Tinker Bell", "gold_in_final": true}
+{"i": 1234, "pred": "Wall-E", "gold_in_final": true}
+{"i": 1239, "pred": "Winnie-the-Pooh", "gold_in_final": true}
+{"i": 1244, "pred": "Woody", "gold_in_final": true}
+{"i": 1249, "pred": "Yoda", "gold_in_final": true}
+{"i": 1254, "pred": "Ariel", "gold_in_final": true}
+{"i": 1259, "pred": "Astro Boy", "gold_in_final": true}
+{"i": 1264, "pred": "Batman", "gold_in_final": true}
+{"i": 1269, "pred": "Black Panther", "gold_in_final": true}
+{"i": 1274, "pred": "Bulbasaur", "gold_in_final": true}
+{"i": 1279, "pred": "Buzz Lightyear", "gold_in_final": true}
+{"i": 1284, "pred": "Captain America", "gold_in_final": true}
+{"i": 1289, "pred": "Chun-Li", "gold_in_final": true}
+{"i": 1294, "pred": "Cinderella", "gold_in_final": true}
+{"i": 1299, "pred": "Mickey Mouse", "gold_in_final": true}
+{"i": 1304, "pred": "Mickey Mouse", "gold_in_final": true}
+{"i": 1309, "pred": "Doraemon", "gold_in_final": true}
+{"i": 1314, "pred": "Elsa", "gold_in_final": true}
+{"i": 1319, "pred": "Goofy", "gold_in_final": true}
+{"i": 1324, "pred": "Groot", "gold_in_final": true}
+{"i": 1329, "pred": "Hulk", "gold_in_final": true}
+{"i": 1334, "pred": "Iron Man", "gold_in_final": true}
+{"i": 1339, "pred": "Judy Hopps", "gold_in_final": true}
+{"i": 1344, "pred": "Kirby", "gold_in_final": true}
+{"i": 1349, "pred": "Kung Fu Panda", "gold_in_final": true}
+{"i": 1354, "pred": "Lightning McQueen", "gold_in_final": true}
+{"i": 1359, "pred": "Link", "gold_in_final": true}
+{"i": 1364, "pred": "Maleficent", "gold_in_final": true}
+{"i": 1369, "pred": "Mario", "gold_in_final": true}
+{"i": 1374, "pred": "Mickey Mouse", "gold_in_final": true}
+{"i": 1379, "pred": "Mike Wazowski", "gold_in_final": true}
+{"i": 1384, "pred": "Monkey D. Luffy", "gold_in_final": true}
+{"i": 1389, "pred": "Mr. Incredible", "gold_in_final": true}
+{"i": 1394, "pred": "Naruto", "gold_in_final": true}
+{"i": 1399, "pred": "Nemo", "gold_in_final": true}
+{"i": 1404, "pred": "Olaf", "gold_in_final": true}
+{"i": 1409, "pred": "Pac-Man", "gold_in_final": true}
+{"i": 1414, "pred": "Peter Pan", "gold_in_final": true}
+{"i": 1419, "pred": "Piglet", "gold_in_final": true}
+{"i": 1424, "pred": "Pikachu", "gold_in_final": true}
+{"i": 1429, "pred": "Princess Jasmine", "gold_in_final": true}
+{"i": 1434, "pred": "Puss in boots", "gold_in_final": true}
+{"i": 1439, "pred": "Rapunzel", "gold_in_final": true}
+{"i": 1444, "pred": "Snow White", "gold_in_final": true}
+{"i": 1449, "pred": "Sonic The Hedgehog", "gold_in_final": true}
+{"i": 1454, "pred": "Spider-Man", "gold_in_final": true}
+{"i": 1459, "pred": "SpongeBob SquarePants", "gold_in_final": true}
+{"i": 1464, "pred": "Squirtle", "gold_in_final": true}
+{"i": 1469, "pred": "Thanos", "gold_in_final": true}
+{"i": 1474, "pred": "Thor", "gold_in_final": true}
+{"i": 1479, "pred": "Tinker Bell", "gold_in_final": true}
+{"i": 1484, "pred": "Wall-E", "gold_in_final": true}
+{"i": 1489, "pred": "Winnie-the-Pooh", "gold_in_final": true}
+{"i": 1494, "pred": "Woody", "gold_in_final": true}
+{"i": 1499, "pred": "Yoda", "gold_in_final": true}
+{"i": 1504, "pred": "Ariel", "gold_in_final": true}
+{"i": 1509, "pred": "Buzz Lightyear", "gold_in_final": true}
+{"i": 1514, "pred": "Batman", "gold_in_final": true}
+{"i": 1519, "pred": "Black Panther", "gold_in_final": true}
+{"i": 1524, "pred": "Bulbasaur", "gold_in_final": true}
+{"i": 1529, "pred": "Buzz Lightyear", "gold_in_final": true}
+{"i": 1534, "pred": "Captain America", "gold_in_final": true}
+{"i": 1539, "pred": "Chun-Li", "gold_in_final": true}
+{"i": 1544, "pred": "Cinderella", "gold_in_final": true}
+{"i": 1549, "pred": "Cuphead", "gold_in_final": true}
+{"i": 1554, "pred": "Goofy", "gold_in_final": true}
+{"i": 1559, "pred": "Thor", "gold_in_final": false}
+{"i": 1564, "pred": "Elsa", "gold_in_final": true}
+{"i": 1569, "pred": "Goofy", "gold_in_final": true}
+{"i": 1574, "pred": "Groot", "gold_in_final": true}
+{"i": 1579, "pred": "Hulk", "gold_in_final": true}
+{"i": 1584, "pred": "Iron Man", "gold_in_final": true}
+{"i": 1589, "pred": "Judy Hopps", "gold_in_final": true}
+{"i": 1594, "pred": "Link", "gold_in_final": true}
+{"i": 1599, "pred": "Naruto", "gold_in_final": true}
+{"i": 1604, "pred": "Lightning McQueen", "gold_in_final": true}
+{"i": 1609, "pred": "Link", "gold_in_final": true}
+{"i": 1614, "pred": "Batman", "gold_in_final": true}
+{"i": 1619, "pred": "Mario", "gold_in_final": true}
+{"i": 1624, "pred": "Mickey Mouse", "gold_in_final": true}
+{"i": 1629, "pred": "Mike Wazowski", "gold_in_final": true}
+{"i": 1634, "pred": "Monkey D. Luffy", "gold_in_final": true}
+{"i": 1639, "pred": "Black Panther", "gold_in_final": true}
+{"i": 1644, "pred": "Pikachu", "gold_in_final": true}
+{"i": 1649, "pred": "Nemo", "gold_in_final": true}
+{"i": 1654, "pred": "Olaf", "gold_in_final": true}
+{"i": 1659, "pred": "Mario", "gold_in_final": true}
+{"i": 1664, "pred": "Peter Pan", "gold_in_final": true}
+{"i": 1669, "pred": "Winnie-the-Pooh", "gold_in_final": true}
+{"i": 1674, "pred": "Pikachu", "gold_in_final": true}
+{"i": 1679, "pred": "Princess Jasmine", "gold_in_final": true}
+{"i": 1684, "pred": "Puss in boots", "gold_in_final": true}
+{"i": 1689, "pred": "Thor", "gold_in_final": false}
+{"i": 1694, "pred": "Olaf", "gold_in_final": true}
+{"i": 1699, "pred": "Sonic The Hedgehog", "gold_in_final": true}
+{"i": 1704, "pred": "Spider-Man", "gold_in_final": true}
+{"i": 1709, "pred": "SpongeBob SquarePants", "gold_in_final": true}
+{"i": 1714, "pred": "Squirtle", "gold_in_final": true}
+{"i": 1719, "pred": "Thanos", "gold_in_final": true}
+{"i": 1724, "pred": "Thor", "gold_in_final": true}
+{"i": 1729, "pred": "Tinker Bell", "gold_in_final": true}
+{"i": 1734, "pred": "Sonic The Hedgehog", "gold_in_final": true}
+{"i": 1739, "pred": "Winnie-the-Pooh", "gold_in_final": true}
+{"i": 1744, "pred": "Woody", "gold_in_final": true}
+{"i": 1749, "pred": "Yoda", "gold_in_final": true}
+{"i": 1754, "pred": "Ariel", "gold_in_final": true}
+{"i": 1759, "pred": "Astro Boy", "gold_in_final": true}
+{"i": 1764, "pred": "Batman", "gold_in_final": true}
+{"i": 1769, "pred": "Black Panther", "gold_in_final": true}
+{"i": 1774, "pred": "Bulbasaur", "gold_in_final": true}
+{"i": 1779, "pred": "Buzz Lightyear", "gold_in_final": true}
+{"i": 1784, "pred": "Captain America", "gold_in_final": true}
+{"i": 1789, "pred": "Chun-Li", "gold_in_final": true}
+{"i": 1794, "pred": "Cinderella", "gold_in_final": true}
+{"i": 1799, "pred": "Cuphead", "gold_in_final": true}
+{"i": 1804, "pred": "Donald Duck", "gold_in_final": true}
+{"i": 1809, "pred": "Doraemon", "gold_in_final": true}
+{"i": 1814, "pred": "Elsa", "gold_in_final": true}
+{"i": 1819, "pred": "Goofy", "gold_in_final": true}
+{"i": 1824, "pred": "Groot", "gold_in_final": true}
+{"i": 1829, "pred": "Hulk", "gold_in_final": true}
+{"i": 1834, "pred": "Iron Man", "gold_in_final": true}
+{"i": 1839, "pred": "Judy Hopps", "gold_in_final": true}
+{"i": 1844, "pred": "Kirby", "gold_in_final": true}
+{"i": 1849, "pred": "Kung Fu Panda", "gold_in_final": true}
+{"i": 1854, "pred": "Lightning McQueen", "gold_in_final": true}
+{"i": 1859, "pred": "Link", "gold_in_final": true}
+{"i": 1864, "pred": "Maleficent", "gold_in_final": true}
+{"i": 1869, "pred": "Mario", "gold_in_final": true}
+{"i": 1874, "pred": "Mickey Mouse", "gold_in_final": true}
+{"i": 1879, "pred": "Mike Wazowski", "gold_in_final": true}
+{"i": 1884, "pred": "Monkey D. Luffy", "gold_in_final": true}
+{"i": 1889, "pred": "Mr. Incredible", "gold_in_final": true}
+{"i": 1894, "pred": "Naruto", "gold_in_final": true}
+{"i": 1899, "pred": "Nemo", "gold_in_final": true}
+{"i": 1904, "pred": "Olaf", "gold_in_final": true}
+{"i": 1909, "pred": "Pac-Man", "gold_in_final": true}
+{"i": 1914, "pred": "Peter Pan", "gold_in_final": true}
+{"i": 1919, "pred": "Piglet", "gold_in_final": true}
+{"i": 1924, "pred": "Pikachu", "gold_in_final": true}
+{"i": 1929, "pred": "Princess Jasmine", "gold_in_final": true}
+{"i": 1934, "pred": "Puss in boots", "gold_in_final": true}
+{"i": 1939, "pred": "Rapunzel", "gold_in_final": true}
+{"i": 1944, "pred": "Snow White", "gold_in_final": true}
+{"i": 1949, "pred": "Sonic The Hedgehog", "gold_in_final": true}
+{"i": 1954, "pred": "Spider-Man", "gold_in_final": true}
+{"i": 1959, "pred": "SpongeBob SquarePants", "gold_in_final": true}
+{"i": 1964, "pred": "Squirtle", "gold_in_final": true}
+{"i": 1969, "pred": "Thanos", "gold_in_final": true}
+{"i": 1974, "pred": "Thor", "gold_in_final": true}
+{"i": 1979, "pred": "Tinker Bell", "gold_in_final": true}
+{"i": 1984, "pred": "Wall-E", "gold_in_final": true}
+{"i": 1989, "pred": "Winnie-the-Pooh", "gold_in_final": true}
+{"i": 1994, "pred": "Woody", "gold_in_final": true}
+{"i": 1999, "pred": "Yoda", "gold_in_final": true}
+{"i": 2004, "pred": "Ariel", "gold_in_final": true}
+{"i": 2009, "pred": "Astro Boy", "gold_in_final": true}
+{"i": 2014, "pred": "Batman", "gold_in_final": true}
+{"i": 2019, "pred": "Black Panther", "gold_in_final": true}
+{"i": 2024, "pred": "Bulbasaur", "gold_in_final": true}
+{"i": 2029, "pred": "Buzz Lightyear", "gold_in_final": true}
+{"i": 2034, "pred": "Captain America", "gold_in_final": true}
+{"i": 2039, "pred": "Chun-Li", "gold_in_final": true}
+{"i": 2044, "pred": "Cinderella", "gold_in_final": true}
+{"i": 2049, "pred": "Cuphead", "gold_in_final": true}
+{"i": 2054, "pred": "Mickey Mouse", "gold_in_final": true}
+{"i": 2059, "pred": "Doraemon", "gold_in_final": true}
+{"i": 2064, "pred": "Elsa", "gold_in_final": true}
+{"i": 2069, "pred": "Goofy", "gold_in_final": true}
+{"i": 2074, "pred": "Groot", "gold_in_final": true}
+{"i": 2079, "pred": "Hulk", "gold_in_final": true}
+{"i": 2084, "pred": "Iron Man", "gold_in_final": true}
+{"i": 2089, "pred": "Judy Hopps", "gold_in_final": true}
+{"i": 2094, "pred": "Kirby", "gold_in_final": true}
+{"i": 2099, "pred": "Kung Fu Panda", "gold_in_final": true}
+{"i": 2104, "pred": "Lightning McQueen", "gold_in_final": true}
+{"i": 2109, "pred": "Link", "gold_in_final": true}
+{"i": 2114, "pred": "Maleficent", "gold_in_final": true}
+{"i": 2119, "pred": "Mario", "gold_in_final": true}
+{"i": 2124, "pred": "Mickey Mouse", "gold_in_final": true}
+{"i": 2129, "pred": "Mike Wazowski", "gold_in_final": true}
+{"i": 2134, "pred": "Monkey D. Luffy", "gold_in_final": true}
+{"i": 2139, "pred": "Mr. Incredible", "gold_in_final": true}
+{"i": 2144, "pred": "Naruto", "gold_in_final": true}
+{"i": 2149, "pred": "Nemo", "gold_in_final": true}
+{"i": 2154, "pred": "Olaf", "gold_in_final": true}
+{"i": 2159, "pred": "Pac-Man", "gold_in_final": true}
+{"i": 2164, "pred": "Peter Pan", "gold_in_final": true}
+{"i": 2169, "pred": "Piglet", "gold_in_final": true}
+{"i": 2174, "pred": "Pikachu", "gold_in_final": true}
+{"i": 2179, "pred": "Princess Jasmine", "gold_in_final": true}
+{"i": 2184, "pred": "Puss in boots", "gold_in_final": true}
+{"i": 2189, "pred": "Rapunzel", "gold_in_final": true}
+{"i": 2194, "pred": "Snow White", "gold_in_final": true}
+{"i": 2199, "pred": "Sonic The Hedgehog", "gold_in_final": true}
+{"i": 2204, "pred": "Spider-Man", "gold_in_final": true}
+{"i": 2209, "pred": "SpongeBob SquarePants", "gold_in_final": true}
+{"i": 2214, "pred": "Squirtle", "gold_in_final": true}
+{"i": 2219, "pred": "Thanos", "gold_in_final": true}
+{"i": 2224, "pred": "Thor", "gold_in_final": true}
+{"i": 2229, "pred": "Tinker Bell", "gold_in_final": true}
+{"i": 2234, "pred": "Wall-E", "gold_in_final": true}
+{"i": 2239, "pred": "Winnie-the-Pooh", "gold_in_final": true}
+{"i": 2244, "pred": "Woody", "gold_in_final": true}
+{"i": 2249, "pred": "Yoda", "gold_in_final": true}
+{"i": 2254, "pred": "Tinker Bell", "gold_in_final": true}
+{"i": 2259, "pred": "Buzz Lightyear", "gold_in_final": true}
+{"i": 2264, "pred": "Batman", "gold_in_final": true}
+{"i": 2269, "pred": "Black Panther", "gold_in_final": true}
+{"i": 2274, "pred": "Link", "gold_in_final": true}
+{"i": 2279, "pred": "Buzz Lightyear", "gold_in_final": true}
+{"i": 2284, "pred": "Captain America", "gold_in_final": true}
+{"i": 2289, "pred": "Chun-Li", "gold_in_final": true}
+{"i": 2294, "pred": "Cinderella", "gold_in_final": true}
+{"i": 2299, "pred": "Cuphead", "gold_in_final": true}
+{"i": 2304, "pred": "Goofy", "gold_in_final": true}
+{"i": 2309, "pred": "Thor", "gold_in_final": false}
+{"i": 2314, "pred": "Elsa", "gold_in_final": true}
+{"i": 2319, "pred": "Goofy", "gold_in_final": true}
+{"i": 2324, "pred": "Groot", "gold_in_final": true}
+{"i": 2329, "pred": "Hulk", "gold_in_final": true}
+{"i": 2334, "pred": "Iron Man", "gold_in_final": true}
+{"i": 2339, "pred": "Judy Hopps", "gold_in_final": true}
+{"i": 2344, "pred": "Kirby", "gold_in_final": true}
+{"i": 2349, "pred": "Naruto", "gold_in_final": true}
+{"i": 2354, "pred": "Lightning McQueen", "gold_in_final": true}
+{"i": 2359, "pred": "Link", "gold_in_final": true}
+{"i": 2364, "pred": "Thanos", "gold_in_final": true}
+{"i": 2369, "pred": "Mario", "gold_in_final": true}
+{"i": 2374, "pred": "Mickey Mouse", "gold_in_final": true}
+{"i": 2379, "pred": "Mike Wazowski", "gold_in_final": true}
+{"i": 2384, "pred": "Monkey D. Luffy", "gold_in_final": true}
+{"i": 2389, "pred": "Thor", "gold_in_final": true}
+{"i": 2394, "pred": "Naruto", "gold_in_final": true}
+{"i": 2399, "pred": "Ariel", "gold_in_final": true}
+{"i": 2404, "pred": "Olaf", "gold_in_final": true}
+{"i": 2409, "pred": "Pac-Man", "gold_in_final": true}
+{"i": 2414, "pred": "Peter Pan", "gold_in_final": true}
+{"i": 2419, "pred": "Piglet", "gold_in_final": true}
+{"i": 2424, "pred": "Pikachu", "gold_in_final": true}
+{"i": 2429, "pred": "Princess Jasmine", "gold_in_final": true}
+{"i": 2434, "pred": "Puss in boots", "gold_in_final": true}
+{"i": 2439, "pred": "Thor", "gold_in_final": false}
+{"i": 2444, "pred": "Olaf", "gold_in_final": true}
+{"i": 2449, "pred": "Sonic The Hedgehog", "gold_in_final": true}
+{"i": 2454, "pred": "Spider-Man", "gold_in_final": true}
+{"i": 2459, "pred": "SpongeBob SquarePants", "gold_in_final": true}
+{"i": 2464, "pred": "Squirtle", "gold_in_final": true}
+{"i": 2469, "pred": "Thanos", "gold_in_final": true}
+{"i": 2474, "pred": "Thor", "gold_in_final": true}
+{"i": 2479, "pred": "Tinker Bell", "gold_in_final": true}
+{"i": 2484, "pred": "Sonic The Hedgehog", "gold_in_final": true}
+{"i": 2489, "pred": "Winnie-the-Pooh", "gold_in_final": true}
+{"i": 2494, "pred": "Woody", "gold_in_final": true}
+{"i": 2499, "pred": "Yoda", "gold_in_final": true}

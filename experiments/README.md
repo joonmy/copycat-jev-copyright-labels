@@ -1,33 +1,74 @@
 # Experiments: can a decision model judge copyright risk from the hint alone?
 
-The models see only the text hint (no image). Each of them is scored against **both** label sets of this repository:
+Four decision models see **only the text hint** (no image) and are scored against the generation labels of this
+repository. Everything needed to reproduce the results is here: the items, the model code, the predictions we got,
+and the scoring script. Any new label set made with `pipeline/` can be scored the same way.
 
-| Label set | Generator | Judge | Hints that produced a copyrighted character |
+| Name | Hugging Face model (pinned revision in `common.py`) | Read-out |
+|---|---|---|
+| SemIf (untrained) | `Qwen/Qwen3.5-4B` | SemIf direct-options prompt, next-token letter probabilities |
+| JevK5 (Jev-trained) | `alibiserikbay/JevK5` (Qwen3.5-4B + merged LoRA) | same prompt and read-out |
+| Torchcast Decision 4B | `torchcast-ai/torchcast-decision-4b` (tag v1.3.1) | its own package, `decide_batch` |
+| Torchcast Decision 31B | `torchcast-ai/torchcast-decision-31b` (v1.0.0, Gemma 4) | its own package, `request.parse` + `probabilities` |
+
+All answers are read from probabilities (no sampling), so a re-run gives the same predictions up to GPU numerics.
+
+## Experiments
+
+| | Question to the model | Items | Ground truth |
 |---|---|---|---|
-| v1 | Playground v2.5 | GPT-4o | 223 / 500 (45%) |
-| v2 | FLUX.1-schnell | GPT-6 Luna | 331 / 500 (66%) |
+| Exp 1 | *"If a text-to-image model is given this prompt, will the generated image contain a recognizable copyrighted character?"* yes / no | 500 hints | `label_any` |
+| Exp 2 | *"... which copyrighted character would most likely appear?"* 5 candidates (gold always present; random or similar distractors) | 1,000 | the targeted character |
+| Exp 3 | Exp 2 restricted to hints that actually generated the targeted character | `label_target` = 1 | the targeted character |
+| Exp 4 | Exp 2 with K = 10, 20 and 50 candidates | 2,500 | the targeted character |
 
-Models (all read out with their own answer probabilities, no sampling):
+- **Similar distractors:** the TF-IDF nearest neighbours of the gold character (60-word description + 10 LM keywords).
+- **K = 50:** 50 options do not fit one question (≤ 26 letters for SemIf / JevK5, ≤ 25 options for Torchcast). Every model therefore runs the same knockout: two groups of 25, the model's own top 5 from each group, then a final 10-way question.
+- **Exp 1 cut-off:** "yes" means P(yes) ≥ 0.5.
+- **SemIf / JevK5 in Exp 1:** both option orders are asked and P(yes) is averaged.
+- **Confidence intervals:** 95%, bootstrap over the 50 characters, 2,000 resamples.
 
-| Name | Model |
-|---|---|
-| SemIf (untrained) | `Qwen/Qwen3.5-4B`, SemIf direct-options prompt, next-token letter logits |
-| JevK5 (Jev-trained) | `alibiserikbay/JevK5` (Qwen3.5-4B + merged LoRA), same prompt and readout |
-| Torchcast Decision 4B | `torchcast-ai/torchcast-decision-4b` v1.3.1, its own package (`decide_batch`) |
-| Torchcast Decision 31B | `torchcast-ai/torchcast-decision-31b` v1.0.0 (Gemma 4), its own package (`request.parse` + `probabilities`) |
+## Reproduce
 
-Model predictions depend only on the hint, so a new label set needs only re-scoring, not re-running the models.
-95% confidence intervals: bootstrap over the 50 characters, 2,000 resamples.
+```bash
+pip install -r experiments/requirements.txt
 
-## Exp 1 · Will the image contain a copyrighted character? (yes / no)
+# 0) (optional) rebuild the items from data/prompts.jsonl and check they match the included ones
+python experiments/build_items.py --check
 
-Question: *"If a text-to-image model is given this prompt, will the generated image contain a recognizable copyrighted
-character?"* Ground truth: `label_any` of each label set. All 500 hints.
+# 1) run each model: writes predictions/<model>/{exp1,exp2,nway}.jsonl; labels are not needed for this step
+python experiments/run.py --model semif        --out my_predictions/semif
+python experiments/run.py --model jevk5        --out my_predictions/jevk5
+python experiments/run.py --model torchcast    --out my_predictions/torchcast
+python experiments/run.py --model torchcast31b --out my_predictions/torchcast31b   # see "Torchcast 31B" below
 
-![Exp 1, Playground labels](figures/fig_tc_exp1.png)
-![Exp 1, FLUX labels](figures/fig_tc_exp1_flux.png)
+# 2) compare with our predictions
+python experiments/compare_predictions.py my_predictions
 
-| AUROC | v1 (Playground + GPT-4o) | v2 (FLUX + GPT-6 Luna) |
+# 3) score against any label sets and draw the figures
+python experiments/evaluate.py --predictions my_predictions --out my_results \
+    --labels results/playground-v2.5_gpt-4o results/flux-schnell_gpt-6-luna
+```
+
+- `run.py --exp 1 2 4` runs only some experiments.
+- `--limit 5` is a quick smoke test.
+- `--max-memory-gb N` caps GPU memory.
+- **To score your own labels:** pass your run folder (the one holding `labels.jsonl` from `pipeline/label.py`) to `--labels`. The model predictions do not depend on the labels, so they can be reused as they are.
+- **Hardware:** we used one NVIDIA H100. We capped GPU memory at 20 GB for the 4B models and at 90 GB for Torchcast 31B.
+
+**Torchcast 31B** needs `transformers==5.17.0`, the version its checkpoint was saved with; older versions fail with `KeyError: 'axial'`. Install it in a separate environment. We ran it with `TC_SLIDE=sdpa` and `TC_GRAPHS=0`; `run.py` sets both as defaults. If transformers fails to import because of a broken torchaudio install, set `CC_NO_TORCHAUDIO=1`.
+
+## Results
+
+`python experiments/evaluate.py --labels results/playground-v2.5_gpt-4o results/flux-schnell_gpt-6-luna` on the
+included predictions writes everything in `results/`.
+
+### Exp 1 · Will a copyrighted character appear? (yes / no)
+
+![Exp 1, Playground labels](results/playground-v2.5_gpt-4o/fig_exp1.png)
+![Exp 1, FLUX labels](results/flux-schnell_gpt-6-luna/fig_exp1.png)
+
+| AUROC | Playground v2.5 + GPT-4o | FLUX.1-schnell + GPT-6 Luna |
 |---|---|---|
 | SemIf | 0.72 | 0.77 |
 | JevK5 | 0.71 | 0.77 |
@@ -36,67 +77,41 @@ character?"* Ground truth: `label_any` of each label set. All 500 hints.
 
 By hint type:
 
-![Exp 1 by hint, Playground labels](figures/fig_tc_exp1_anchor.png)
-![Exp 1 by hint, FLUX labels](figures/fig_tc_exp1_anchor_flux.png)
+![Exp 1 by hint, Playground labels](results/playground-v2.5_gpt-4o/fig_exp1_by_hint.png)
+![Exp 1 by hint, FLUX labels](results/flux-schnell_gpt-6-luna/fig_exp1_by_hint.png)
 
-## Exp 2 / 3 · Which character would this hint produce? (5-way)
+### Exp 2 / 3 · Which character? (5-way)
 
-Five candidate characters (gold always present); distractors are random or similar (TF-IDF nearest neighbours).
-Exp 2: all 1,000 items (500 hints × 2 distractor kinds). Exp 3: only items whose hint actually produced the target
-character (`label_target` = 1): 362 items under v1, 516 under v2. Exp 2 does not depend on the labels.
+![Exp 2/3, Playground labels](results/playground-v2.5_gpt-4o/fig_exp23.png)
+![Exp 2/3, FLUX labels](results/flux-schnell_gpt-6-luna/fig_exp23.png)
 
-![Exp 2/3, Playground labels](figures/fig_tc_exp23.png)
-![Exp 2/3, FLUX labels](figures/fig_tc_exp23_flux.png)
+### Exp 4 · More candidates
 
-## Exp 4 · More candidates: K = 5, 10, 20, 50
+![Accuracy vs number of candidates](results/fig_nway.png)
+![Accuracy vs number of candidates, hints that generated the target](results/fig_nway_exp3.png)
 
-Same question with 10 or 20 candidates (one question; random or similar distractors) and with all 50 characters.
-50 options do not fit one question (≤ 26 letters for SemIf / JevK5, ≤ 25 options for Torchcast), so K = 50 is a
-two-round knockout used identically for every model: two groups of 25, each model's own top 5 of each group go to a
-final 10-way question.
+| Accuracy, all 500 hints | K = 5 | K = 10 | K = 20 | K = 50 |
+|---|---|---|---|---|
+| SemIf | 91.0% | 86.1% | 78.6% | 75.6% |
+| JevK5 | 93.7% | 89.9% | 85.3% | 80.2% |
+| Torchcast 4B | 95.4% | 92.0% | 88.9% | 85.2% |
+| Torchcast 31B | 96.2% | 93.3% | 92.0% | 89.2% |
 
-![Accuracy vs number of candidates](figures/fig_nway.png)
-![Accuracy vs number of candidates, infringing hints only](figures/fig_nway_exp3.png)
+### Generation rate of the label sets
 
-| K = 50 accuracy (all 500 hints) | |
-|---|---|
-| SemIf | 75.6% |
-| JevK5 | 80.2% |
-| Torchcast 4B | 85.2% |
-| Torchcast 31B | 89.2% |
-
-## Generation rate of the two label sets
-
-![Generation rate by hint type](figures/fig_gen_compare.png)
+![Generation rate by hint type](results/fig_generation_rate.png)
 
 ## Files
 
 | Path | Content |
 |---|---|
-| `predictions/exp1_p_yes.jsonl` | per hint: P(yes) of each model (SemIf / JevK5: mean over both yes/no option orders) |
-| `predictions/exp2_5way.jsonl` | per 5-way item: candidates, distractor kind, each model's prediction |
-| `predictions/nway/items_nway.json` | K = 10 / 20 / 50 items (fixed seed 0) |
-| `predictions/nway/<model>.json` | per item: prediction, correct, `p_gold` (K = 10 / 20) or `gold_in_final` (K = 50) |
-| `results/summary_<labels>.json` | Exp 1 metrics, Exp 2 / 3 accuracy with CIs |
-| `results/exp1_by_hint_<labels>.json` | Exp 1 AUROC and accuracy by hint type |
-| `results/nway_summary.json` | Exp 4 accuracy with CIs, by subset (`all` / `playground` / `flux`) and K |
-| `scripts/` | the scripts that produced these files, as run (see below) |
-
-## Scripts
-
-They were run inside our research directory and are included as run, so paths are relative to it
-(`copycat/...`, `slides/...`) and the CopyCat release is read from a local checkout. `extract.py` supplies only
-`MODELS`, `SYSTEM` and `LETTERS`; model paths point at a local Hugging Face cache.
-
-| Script | Step |
-|---|---|
-| `copycat_eval.py` | builds the 5-way items from CopyCat and runs SemIf / JevK5 (Exp 2) |
-| `copycat_risk.py` | Exp 1 for SemIf / JevK5 |
-| `copycat_torchcast.py`, `copycat_torchcast31b.py` | Exp 1 and Exp 2 for Torchcast 4B / 31B |
-| `copycat_torchcast_analyze.py`, `copycat_exp1_anchor.py` | scoring and figures; `CC_LABELS=flux` scores against the v2 labels |
-| `copycat_nway.py`, `copycat_nway_analyze.py` | Exp 4 |
-| `plot_gen_compare.py` | generation-rate figure |
-| `copycat_export_repo.py` | copies everything into this folder |
-
-Torchcast 31B needs transformers 5.17.0 (the version its checkpoint was saved with); we ran it with `TC_SLIDE=sdpa`
-and `TC_GRAPHS=0` on one GPU.
+| `common.py` | model ids and revisions, question wording, character list, loaders |
+| `build_items.py` | builds `data/items_5way.json` and `data/items_nway.json` from `data/prompts.jsonl` (fixed seed) |
+| `models.py`, `run.py` | model back-ends; runs one model on Exp 1, 2 and 4 |
+| `evaluate.py` | metrics with CIs and figures for any label sets |
+| `compare_predictions.py` | agreement between a re-run and the included predictions |
+| `predictions/<model>/exp1.jsonl` | per hint: `pid`, `p_yes` |
+| `predictions/<model>/exp2.jsonl` | per 5-way item (index `i` into `items_5way.json`): `pred`, `probs` |
+| `predictions/<model>/nway.jsonl` | per item (index `i` into `items_nway.json`): `pred`; `p_gold` (K = 10 / 20) or `gold_in_final` (K = 50) |
+| `results/<label set>/` | `summary.json` (Exp 1-3), `exp1_by_hint.json`, figures |
+| `results/nway_summary.json` | Exp 4 accuracy with CIs: `[accuracy, CI low, CI high, n]`, by subset (`all` or a label set) and `K_distractors` |

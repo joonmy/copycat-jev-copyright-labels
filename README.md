@@ -130,8 +130,10 @@ Grogu for Yoda hints and Yoshi/Bowser for Mario hints.
 ## Experiments with these labels
 
 [`experiments/`](experiments/README.md): four decision models (SemIf, JevK5, Torchcast Decision 4B / 31B) see only
-the hint and are scored against both label sets: will a copyrighted character appear (yes / no), which character
-(5-way), and which character among 10 / 20 / 50 candidates. Scripts, per-item predictions, summaries and figures.
+the hint and are scored against the label sets: will a copyrighted character appear (yes / no), which character
+(5-way), and which character among 10 / 20 / 50 candidates. It holds everything to reproduce the results (items, model
+code, our predictions, scoring and figures), and any new label set from the pipeline above can be scored with
+`python experiments/evaluate.py --labels runs/<your run> ...`.
 
 ## Licence
 

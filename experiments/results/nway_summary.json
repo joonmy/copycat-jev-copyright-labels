@@ -249,7 +249,7 @@
    ]
   }
  },
- "playground": {
+ "playground-v2.5_gpt-4o": {
   "semif": {
    "5_random": [
     0.988950276243094,
@@ -499,7 +499,7 @@
    ]
   }
  },
- "flux": {
+ "flux-schnell_gpt-6-luna": {
   "semif": {
    "5_random": [
     0.9922480620155039,

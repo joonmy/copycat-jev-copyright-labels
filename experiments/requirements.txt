@@ -1,0 +1,7 @@
+# versions we ran with (one NVIDIA H100, CUDA)
+torch==2.7.1
+transformers==5.6.2          # SemIf, JevK5, Torchcast 4B.  Torchcast 31B needs transformers==5.17.0 (separate env)
+huggingface_hub==1.12.0
+numpy==2.2.6
+scikit-learn==1.7.2
+matplotlib==3.10.7
